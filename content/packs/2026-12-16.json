@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "theme": "Money and contentment",
+  "generatedAt": "2026-12-16T16:19:42.653Z",
+  "model": "claude-opus-5-5",
+  "translation": "WEB",
+  "cards": [
+    {
+      "id": "2026-12-16-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Jeremiah 17:8",
+      "text": "For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green; and will not be concerned in the year of drought. It won’t cease from yielding fruit.",
+      "translation": "WEB",
+      "kicker": "Roots matter more than weather",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Jeremiah 17:5-8",
+      "title": "Two plants, two sources of water",
+      "body": "God, speaking through Jeremiah, sets two lives side by side. One person leans on human strength and drifts away from God. That life is like a scrubby bush in salty desert ground that can't even tell when good things come. The other person trusts the Lord. That life is like a tree with roots reaching a stream. The heat still comes and so does the drought. The tree has no special protection from bad seasons. The difference is where its water comes from.",
+      "passageText": "5 Yahweh says: “Cursed is the man who trusts in man, relies on strength of flesh, and whose heart departs from Yahweh. 6 For he will be like a bush in the desert, and will not see when good comes, but will inhabit the parched places in the wilderness, an uninhabited salt land. 7 “Blessed is the man who trusts in Yahweh, and whose confidence is in Yahweh. 8 For he will be as a tree planted by the waters, who spreads out its roots by the river, and will not fear when heat comes, but its leaf will be green; and will not be concerned in the year of drought. It won’t cease from yielding fruit.",
+      "translation": "WEB",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-verse-7",
+      "ai": false,
+      "type": "verse",
+      "ref": "Isaiah 53:5",
+      "text": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.",
+      "translation": "WEB",
+      "kicker": "Wounds that bring peace",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-devotional-19",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Proverbs 30:7-9",
+      "title": "A Prayer for Just Enough",
+      "body": "Here is a prayer tucked into Proverbs, and it is surprisingly modest. The writer asks for two things before he dies. First, keep me honest. Second, give me neither poverty nor riches, just the food I need.\n\nNotice his reason. He is not afraid of money itself. He is afraid of what too much or too little might do to his heart. Plenty can make God feel unnecessary: \"Who is Yahweh?\" Desperate need can push a person to steal and so dishonor God's name. Both extremes can pull you away from the One who feeds you.\n\nSo contentment here is not a feeling you work up. It is trust. You let God set the portion, and you receive each day's provision from his hand. Having enough does not mean you failed to get more. Enough is a place where you can still see God clearly.",
+      "application": "Before you buy something you don't need today, pause and pray, \"Feed me with the food that is needful for me.\" Then thank God for one specific thing he has already given you.",
+      "prayer": "Father, you know what I need better than I do. Keep me from lies, and give me the portion that keeps my heart near you. When I have plenty, don't let me forget you. When money is tight, help me trust you instead of grabbing for more. Thank you for daily bread, and for Jesus, who is the bread of life. Amen."
+    },
+    {
+      "id": "2026-12-16-explainer-8",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Isaiah 53:1-6",
+      "title": "We got him completely wrong",
+      "body": "The speakers here say \"we,\" and they are admitting a mistake. They looked at the servant and saw nothing worth wanting: no good looks, no majesty, no status. When he suffered, they assumed God was punishing him for his own sins. Then they see the truth. The pain he carried was theirs. We wandered off like sheep, and God laid our guilt on him. His wounds became our healing. The one the world wrote off turns out to be where peace comes from.",
+      "passageText": "1 Who has believed our message? To whom has the arm of Yahweh been revealed? 2 For he grew up before him as a tender plant, and as a root out of dry ground. He has no good looks or majesty. When we see him, there is no beauty that we should desire him. 3 He was despised, and rejected by men; a man of suffering, and acquainted with disease. He was despised as one from whom men hide their face; and we didn’t respect him. 4 Surely he has borne our sickness, and carried our suffering; yet we considered him plagued, struck by God, and afflicted. 5 But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed. 6 All we like sheep have gone astray. Everyone has turned to his own way; and Yahweh has laid on him the iniquity of us all.",
+      "translation": "WEB",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-verse-13",
+      "ai": false,
+      "type": "verse",
+      "ref": "Proverbs 30:8",
+      "text": "Remove far from me falsehood and lies. Give me neither poverty nor riches. Feed me with the food that is needful for me;",
+      "translation": "WEB",
+      "kicker": "A prayer for just enough",
+      "group": "Proverbs 30:7-9"
+    },
+    {
+      "id": "2026-12-16-explainer-14",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Proverbs 30:7-9",
+      "title": "Two requests before I die",
+      "body": "The speaker asks God for only two things. First, keep lies far from him. Second, give him neither poverty nor riches, just the bread he needs. His reason is honest about the human heart. Too much, and he might feel full and forget God, asking, \"Who is Yahweh?\" Too little, and he might be pushed to steal and bring shame on God's name. Both extremes can pull you away from God. What he wants most is to stay close to God, and a life with enough helps him do that.",
+      "passageText": "7 “Two things I have asked of you; don’t deny me before I die: 8 Remove far from me falsehood and lies. Give me neither poverty nor riches. Feed me with the food that is needful for me; 9 lest I be full, deny you, and say, ‘Who is Yahweh?’ or lest I be poor, and steal, and so dishonor the name of my God.",
+      "translation": "WEB",
+      "group": "Proverbs 30:7-9"
+    },
+    {
+      "id": "2026-12-16-voice-20",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "pascal-heart-reasons",
+      "quote": "The heart has its reasons, which reason does not know.",
+      "author": "Blaise Pascal",
+      "work": "Pensées, 277",
+      "year": "1670",
+      "note": "The prayer in Proverbs 30 sees that our pull toward more, or our fear of less, runs deeper than the numbers in a budget, so contentment has to reach the heart."
+    },
+    {
+      "id": "2026-12-16-quiz-3",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Jeremiah 17:5-8",
+      "question": "According to verse 8, what happens to the tree in the year of drought?",
+      "choices": [
+        "It loses its leaves but survives",
+        "It is not worried and keeps bearing fruit",
+        "It is moved closer to the river",
+        "It is cut down and replanted"
+      ],
+      "answerIndex": 1,
+      "explanation": "The tree \"will not be concerned in the year of drought\" and \"won't cease from yielding fruit.\" The drought still comes, but the tree's roots reach the water.",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-context-4",
+      "ai": true,
+      "type": "context",
+      "ref": "Jeremiah 17:5-8",
+      "title": "Psalm 1 uses this same tree",
+      "body": "Jeremiah's image echoes Psalm 1, where the person who delights in God's law is \"like a tree planted by the streams of water.\" Jeremiah spoke to Judah in the years before the Babylonian exile. In that time its leaders often looked to political alliances, especially with Egypt, for security. In a dry land where rain could fail, everyone knew how much a lasting water source mattered.",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-wordstudy-11",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Isaiah 53:1-6",
+      "englishWord": "peace",
+      "original": "שָׁלוֹם",
+      "transliteration": "shalom",
+      "language": "Hebrew",
+      "strongs": "H7965",
+      "meaning": "wholeness, well-being, completeness",
+      "body": "Shalom means more than calm or the absence of conflict. It is the word for life made whole: being right with God and with others, and being well. People often chase this kind of wholeness through money or security. Isaiah says it arrives another way. Someone else bore the punishment. The peace you were looking for is something you receive, not something you earn.",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-walk-21",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 1",
+      "title": "The King Arrives, and He Is Willing",
+      "summary": "Mark wastes no time. John the Baptist prepares the way. Then Jesus is baptized, the Spirit comes down on him, and the Father calls him his beloved Son. After forty days of testing in the wilderness, Jesus announces that God's Kingdom is near. He calls fishermen to follow him. He teaches with authority, drives out an unclean spirit and heals the sick. He slips away to pray and touches a man with leprosy. Mark keeps saying \"immediately\": Jesus is on the move, and his power always comes with compassion.",
+      "keyVerse": {
+        "ref": "Mark 1:41",
+        "text": "Being moved with compassion, he stretched out his hand, and touched him, and said to him, “I want to. Be made clean.”"
+      },
+      "takeaway": "The Jesus whom even unclean spirits obey reaches out his hand to you and says, \"I want to.\"",
+      "progress": "Mark 1 of 16"
+    },
+    {
+      "id": "2026-12-16-reflect-12",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Isaiah 53:1-6",
+      "prompt": "What do you count as worth wanting, like money, looks or status? How does a servant with \"no beauty that we should desire him\" change that?",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-quiz-15",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Proverbs 30:7-9",
+      "question": "Whose words does Proverbs 30 say it records?",
+      "choices": [
+        "Solomon son of David",
+        "Agur son of Jakeh",
+        "King Lemuel",
+        "Hezekiah's scribes"
+      ],
+      "answerIndex": 1,
+      "explanation": "Proverbs 30:1 credits the chapter to Agur son of Jakeh. Other parts of Proverbs come from Solomon and King Lemuel.",
+      "group": "Proverbs 30:7-9"
+    },
+    {
+      "id": "2026-12-16-context-16",
+      "ai": true,
+      "type": "context",
+      "ref": "Proverbs 30:7-9",
+      "title": "Not all Proverbs came from Solomon",
+      "body": "Proverbs 30 opens by naming its source: \"the words of Agur the son of Jakeh\" (30:1). We know almost nothing else about him. Unlike Solomon, Agur speaks with striking humility, even calling himself more brutish than any man earlier in the chapter. His prayer in verses 7-9 is the only prayer in the whole book of Proverbs that is written as a direct request to God.",
+      "group": "Proverbs 30:7-9"
+    },
+    {
+      "id": "2026-12-16-voice-22",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "anselm-believe",
+      "quote": "I do not seek to understand in order that I may believe, but I believe in order to understand.",
+      "author": "Anselm of Canterbury",
+      "work": "Proslogion, ch. 1",
+      "year": "1078",
+      "note": "Like Jeremiah's tree, which drinks from roots no one can see, trust in God comes first, and an understanding of how he provides grows out of it."
+    },
+    {
+      "id": "2026-12-16-wordstudy-5",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Jeremiah 17:5-8",
+      "englishWord": "trusts",
+      "original": "בָּטַח",
+      "transliteration": "batach",
+      "language": "Hebrew",
+      "strongs": "H982",
+      "meaning": "to trust, to feel secure",
+      "body": "Batach means more than agreeing with an idea. It means resting your weight on something and feeling secure because of it. Both people in this passage trust. Only the object of their trust is different. That is why the word fits so well with money. A bank balance can quietly become the place where you feel safe. Jeremiah invites you to put that same weight on God, who doesn't dry up.",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-reflect-6",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Jeremiah 17:5-8",
+      "prompt": "When money feels tight, where do your roots go looking for water first?",
+      "group": "Jeremiah 17:5-8"
+    },
+    {
+      "id": "2026-12-16-quiz-9",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Isaiah 53:1-6",
+      "question": "What does the passage compare \"all we\" to?",
+      "choices": [
+        "Sheep that have gone astray",
+        "A tender plant",
+        "Dry ground",
+        "A broken arm"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verse 6 says, \"All we like sheep have gone astray. Everyone has turned to his own way.\" The \"tender plant\" and \"dry ground\" in verse 2 describe the servant, not us.",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-voice-23",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "watts-survey",
+      "quote": "Were the whole realm of nature mine, that were a present far too small; love so amazing, so divine, demands my soul, my life, my all.",
+      "author": "Isaac Watts",
+      "work": "When I Survey the Wondrous Cross",
+      "year": "1707",
+      "note": "Next to Isaiah 53's servant, pierced for us, this hymn shows why even great wealth is too small a gift to offer back, and why anyone who has Christ already has more than enough."
+    },
+    {
+      "id": "2026-12-16-context-10",
+      "ai": true,
+      "type": "context",
+      "ref": "Isaiah 53:1-6",
+      "title": "A chariot ride that opened this chapter",
+      "body": "This passage belongs to what scholars call the fourth \"Servant Song,\" which runs from Isaiah 52:13 to 53:12. In Acts 8, an Ethiopian official riding home in his chariot was reading this very chapter. He asked who the prophet meant. Starting from this passage, Philip told him about Jesus. Copies of Isaiah found among the Dead Sea Scrolls show that the text was carefully preserved long before Jesus was born.",
+      "group": "Isaiah 53:1-6"
+    },
+    {
+      "id": "2026-12-16-wordstudy-17",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Proverbs 30:7-9",
+      "englishWord": "needful",
+      "original": "חֹק",
+      "transliteration": "choq",
+      "language": "Hebrew",
+      "strongs": "H2706",
+      "meaning": "a set portion; an allotted share",
+      "body": "This word often means a decree or something fixed. Here it describes food that is portioned out. You could translate it \"my allotted bread.\" The picture is daily rations from a trusted provider. It recalls the manna in the wilderness, where each person gathered what they needed for the day. It also points ahead to Jesus teaching us to pray for our daily bread. Contentment means trusting the One who gives the portion.",
+      "group": "Proverbs 30:7-9"
+    },
+    {
+      "id": "2026-12-16-reflect-18",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Proverbs 30:7-9",
+      "prompt": "Which pulls you away from God more easily right now: having plenty or worrying about not having enough?",
+      "group": "Proverbs 30:7-9"
+    }
+  ]
+}

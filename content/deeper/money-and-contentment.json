@@ -1,0 +1,104 @@
+{
+  "theme": "Money and contentment",
+  "slug": "money-and-contentment",
+  "updatedAt": "2026-12-16T16:20:17.107Z",
+  "sets": [
+    {
+      "date": "2026-12-16",
+      "cards": [
+        {
+          "id": "2026-12-16-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Deuteronomy 8:11-18 · Ecclesiastes 5:10-15 · Luke 12:13-21",
+          "title": "Remembering the Giver, Not Guarding the Gifts",
+          "body": "Scripture never calls money evil in itself. It keeps asking what money does to your heart. In Deuteronomy, Israel is about to move from desert manna to full barns, and God warns that plenty can lead to forgetfulness and pride. Ecclesiastes looks honestly at life \"under the sun.\" Loving money never fills you, it can cost you sleep, and you leave this world empty-handed. Jesus brings it to a point. Life is not made of possessions, and the real question is whether you are rich toward God. Across the whole story, contentment grows from remembering the One who gives, not from holding tight to what he gives.",
+          "group": "deeper:2026-12-16"
+        },
+        {
+          "id": "2026-12-16-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Deuteronomy 8:18",
+          "text": "But you shall remember Yahweh your God, for it is he who gives you power to get wealth; that he may establish his covenant which he swore to your fathers, as it is today.",
+          "translation": "WEB",
+          "group": "deeper:Deuteronomy 8:11-18"
+        },
+        {
+          "id": "2026-12-16-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Deuteronomy 8:11-18",
+          "title": "When Full Barns Make Forgetful Hearts",
+          "body": "These words are spoken to people who once ate manna one day at a time. The danger God names is not poverty but plenty: fine houses, growing flocks and the quiet thought, \"My power got me this.\" The cure is memory. Remember the God who brought you out of slavery, gave you water from a rock and fed you in the desert. Even your ability to earn is his gift. Here contentment starts with gratitude to the Giver.",
+          "passageText": "11 Beware lest you forget Yahweh your God, in not keeping his commandments, and his ordinances, and his statutes, which I command you today; 12 lest, when you have eaten and are full, and have built fine houses, and lived in them; 13 and when your herds and your flocks multiply, and your silver and your gold is multiplied, and all that you have is multiplied; 14 then your heart might be lifted up, and you forget Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage; 15 who led you through the great and terrible wilderness, with venomous snakes and scorpions, and thirsty ground where there was no water; who poured water for you out of the rock of flint; 16 who fed you in the wilderness with manna, which your fathers didn’t know; that he might humble you, and that he might prove you, to do you good at your latter end: 17 and lest you say in your heart, “My power and the might of my hand has gotten me this wealth.” 18 But you shall remember Yahweh your God, for it is he who gives you power to get wealth; that he may establish his covenant which he swore to your fathers, as it is today.",
+          "translation": "WEB",
+          "group": "deeper:Deuteronomy 8:11-18"
+        },
+        {
+          "id": "2026-12-16-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Ecclesiastes 5:10",
+          "text": "He who loves silver shall not be satisfied with silver; nor he who loves abundance, with increase: this also is vanity.",
+          "translation": "WEB",
+          "group": "deeper:Ecclesiastes 5:10-15"
+        },
+        {
+          "id": "2026-12-16-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Ecclesiastes 5:10-15",
+          "title": "More Never Becomes Enough",
+          "body": "The Teacher speaks like someone who has tried it. If you love silver, silver will not satisfy you. As goods grow, so does the number of people who use them up, and the owner mostly just looks on. The worker sleeps well while the rich man lies awake. Then comes the hardest line: we leave as we arrived, naked and carrying nothing. This passage adds blunt realism. Money cannot give what it promises, and it cannot follow you past death.",
+          "passageText": "10 He who loves silver shall not be satisfied with silver; nor he who loves abundance, with increase: this also is vanity. 11 When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes? 12 The sleep of a laboring man is sweet, whether he eats little or much; but the abundance of the rich will not allow him to sleep. 13 There is a grievous evil which I have seen under the sun: wealth kept by its owner to his harm. 14 Those riches perish by misfortune, and if he has fathered a son, there is nothing in his hand. 15 As he came out of his mother’s womb, naked shall he go again as he came, and shall take nothing for his labor, which he may carry away in his hand.",
+          "translation": "WEB",
+          "group": "deeper:Ecclesiastes 5:10-15"
+        },
+        {
+          "id": "2026-12-16-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Luke 12:21",
+          "text": "So is he who lays up treasure for himself, and is not rich toward God.”",
+          "translation": "WEB",
+          "group": "deeper:Luke 12:13-21"
+        },
+        {
+          "id": "2026-12-16-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Luke 12:13-21",
+          "title": "The Farmer Who Talked Only to Himself",
+          "body": "A man asks Jesus to settle a family quarrel over money. Jesus refuses to act as judge and names the deeper problem: covetousness, the grasping desire for more. The farmer in his parable is not a thief. He simply makes plans for himself alone and talks only to his own soul. God calls him foolish, because his life ends that night. Jesus adds what the other passages only hint at. The answer to hoarding is to be rich toward God, with your treasure found in him.",
+          "passageText": "13 One of the multitude said to him, “Teacher, tell my brother to divide the inheritance with me.” 14 But he said to him, “Man, who made me a judge or an arbitrator over you?” 15 He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.” 16 He spoke a parable to them, saying, “The ground of a certain rich man produced abundantly. 17 He reasoned within himself, saying, ‘What will I do, because I don’t have room to store my crops?’ 18 He said, ‘This is what I will do. I will pull down my barns, and build bigger ones, and there I will store all my grain and my goods. 19 I will tell my soul, “Soul, you have many goods laid up for many years. Take your ease, eat, drink, be merry.”’ 20 “But God said to him, ‘You foolish one, tonight your soul is required of you. The things which you have prepared—whose will they be?’ 21 So is he who lays up treasure for himself, and is not rich toward God.”",
+          "translation": "WEB",
+          "group": "deeper:Luke 12:13-21"
+        },
+        {
+          "id": "2026-12-16-deeper-quiz-8",
+          "ai": true,
+          "type": "quiz",
+          "question": "What does Luke 12 add to the theme that Deuteronomy 8 and Ecclesiastes 5 only hint at?",
+          "choices": [
+            "Owning wealth is sinful in itself",
+            "A clear alternative: being rich toward God",
+            "Hard work always brings lasting reward",
+            "Inheritances must be split equally"
+          ],
+          "answerIndex": 1,
+          "explanation": "Deuteronomy warns against forgetting God, and Ecclesiastes shows that wealth cannot satisfy. Jesus names the better way: a life that is rich toward God instead of storing up treasure only for yourself.",
+          "group": "deeper:2026-12-16"
+        },
+        {
+          "id": "2026-12-16-deeper-reflect-9",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "Where are you tempted to think, \\\"My own hands got me this\\\"? What would remembering God as the Giver change there?",
+          "group": "deeper:2026-12-16"
+        }
+      ]
+    }
+  ]
+}
