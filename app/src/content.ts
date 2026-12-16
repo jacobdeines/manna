@@ -1,3 +1,4 @@
+import { Platform } from "react-native";
 import { CONTENT_BASE_URL } from "./config";
 import { byNewest } from "./mix";
 import { cacheDeeper, cachePack, loadCachedPacks, loadDeeper, loadThemeIndex, storeThemeIndex } from "./storage";
@@ -7,7 +8,11 @@ import type { Card, DeeperFile, Pack, PackIndex, ThemeIndex, Topic } from "./typ
 const seedPack = require("../assets/seed-pack.json") as Pack;
 
 async function getJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { headers: { "Cache-Control": "no-cache" } });
+  // In a browser a Cache-Control request header triggers a CORS preflight, which GitHub's raw host rejects.
+  const res = await fetch(
+    url,
+    Platform.OS === "web" ? { cache: "no-cache" } : { headers: { "Cache-Control": "no-cache" } },
+  );
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return (await res.json()) as T;
 }

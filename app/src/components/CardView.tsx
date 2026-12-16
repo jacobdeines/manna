@@ -10,10 +10,10 @@ import {
   Pressable,
   ScrollView,
   StyleSheet,
-  Text,
   View,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Fit, Text } from "./Fit";
 import { colors, gradientFor, sans, serif, typeLabel } from "../theme";
 import type {
   Card,
@@ -85,6 +85,10 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
   const gradient = gradientFor(item.kind === "card" ? item.card : { type: item.kind, id: item.key });
   const theme = item.kind === "card" && onOpenTheme ? item.theme : undefined;
   const contentWidth = width - 48 - 56; // side padding plus the action rail
+  // The footer's height varies (theme chip, long refs that wrap), so measure it and keep text clear of it.
+  const [footerH, setFooterH] = useState(0);
+  const footerSpace = footerH || (theme ? 92 : 60);
+  const paged = card?.type === "explainer" || card?.type === "devotional";
 
   return (
     <View style={{ width, height }}>
@@ -95,22 +99,28 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
           styles.inner,
           {
             paddingTop: insets.top + 64,
-            paddingBottom: insets.bottom + (theme ? 116 : 84),
+            paddingBottom: insets.bottom + (card ? 24 + footerSpace + 16 : 84),
             // Only cards have the save/share rail on the right; headers use the full width.
             paddingRight: card ? 80 : 24,
           },
         ]}
       >
-        {item.kind === "day" && (
-          <DayBody date={item.date} theme={item.theme} count={item.count} isToday={item.isToday} />
+        {paged && card ? (
+          <Body card={card} width={width} contentWidth={contentWidth} />
+        ) : (
+          <Fit>
+            {item.kind === "day" && (
+              <DayBody date={item.date} theme={item.theme} count={item.count} isToday={item.isToday} />
+            )}
+            {item.kind === "mix" && <MixBody isToday={item.isToday} />}
+            {item.kind === "theme" && (
+              <ThemeBody theme={item.theme} count={item.count} days={item.days} deeper={item.deeper} />
+            )}
+            {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
+            {item.kind === "end" && <EndBody />}
+            {card && <Body card={card} width={width} contentWidth={contentWidth} />}
+          </Fit>
         )}
-        {item.kind === "mix" && <MixBody isToday={item.isToday} />}
-        {item.kind === "theme" && (
-          <ThemeBody theme={item.theme} count={item.count} days={item.days} deeper={item.deeper} />
-        )}
-        {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
-        {item.kind === "end" && <EndBody />}
-        {card && <Body card={card} width={width} contentWidth={contentWidth} />}
       </Pressable>
 
       {card && (
@@ -129,6 +139,7 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
             bottom={insets.bottom + 24}
             theme={theme}
             onOpenTheme={theme && onOpenTheme ? () => onOpenTheme(theme) : undefined}
+            onHeight={setFooterH}
           />
           <Animated.View
             pointerEvents="none"
@@ -161,15 +172,20 @@ function RailButton({ icon, label, color = colors.text, onPress }: {
   );
 }
 
-function Footer({ card, bottom, theme, onOpenTheme }: {
+function Footer({ card, bottom, theme, onOpenTheme, onHeight }: {
   card: Card;
   bottom: number;
   theme?: string;
   onOpenTheme?: () => void;
+  onHeight: (h: number) => void;
 }) {
   const ref = "ref" in card ? card.ref : undefined;
   return (
-    <View style={[styles.footer, { bottom }]} pointerEvents="box-none">
+    <View
+      style={[styles.footer, { bottom }]}
+      pointerEvents="box-none"
+      onLayout={(e) => onHeight(Math.ceil(e.nativeEvent.layout.height))}
+    >
       {theme && onOpenTheme ? (
         <Pressable
           onPress={onOpenTheme}
@@ -247,6 +263,8 @@ function VerseBody({ card }: { card: VerseCard }) {
 /** Horizontally swipeable pages inside one card, like a carousel post. */
 function Pages({ width, labels, children }: { width: number; labels: string[]; children: React.ReactNode }) {
   const [page, setPage] = useState(0);
+  // Pages must know their height, or long text grows past the card instead of fitting or scrolling.
+  const [pageH, setPageH] = useState(0);
   const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const pages = React.Children.toArray(children);
   const onScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) =>
@@ -272,17 +290,13 @@ function Pages({ width, labels, children }: { width: number; labels: string[]; c
         onMomentumScrollEnd={onScroll}
         onScroll={Platform.OS === "web" ? onScroll : undefined}
         scrollEventThrottle={64}
+        style={{ flex: 1 }}
+        onLayout={(e) => setPageH(Math.floor(e.nativeEvent.layout.height))}
       >
         {pages.map((child, i) => (
-          <ScrollView
-            key={i}
-            style={{ width }}
-            contentContainerStyle={{ paddingHorizontal: 24, paddingRight: 80, paddingBottom: 12, flexGrow: 1, justifyContent: "center" }}
-            nestedScrollEnabled
-            showsVerticalScrollIndicator={false}
-          >
-            {child}
-          </ScrollView>
+          <View key={i} style={{ width, height: pageH || undefined, paddingHorizontal: 24, paddingRight: 80, paddingBottom: 12 }}>
+            {pageH ? <Fit>{child}</Fit> : null}
+          </View>
         ))}
       </ScrollView>
       {page === 0 && labels.length > 1 ? (
@@ -549,7 +563,7 @@ function EndBody() {
 
 const styles = StyleSheet.create({
   inner: { flex: 1, paddingHorizontal: 24, paddingRight: 80, userSelect: "none" },
-  center: { flex: 1, justifyContent: "center" },
+  center: {},
   kicker: { color: colors.gold, fontFamily: sans, fontSize: 14, letterSpacing: 1.2, marginBottom: 22, textTransform: "uppercase" },
   verse: { color: colors.text, fontFamily: serif, fontWeight: Platform.OS === "android" ? "400" : "500" },
   verseRef: { color: colors.muted, fontFamily: sans, fontSize: 15, marginTop: 24, letterSpacing: 0.4 },
