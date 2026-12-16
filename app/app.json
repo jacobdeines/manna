@@ -25,7 +25,10 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "contentBaseUrl": "https://raw.githubusercontent.com/jacobdeines/manna/main/content"
+      "contentBaseUrl": "https://raw.githubusercontent.com/jacobdeines/manna/main/content",
+      "eas": {
+        "projectId": "835d8492-e01f-4bf4-9a91-f44602e76cfc"
+      }
     },
     "plugins": [
       "expo-font"
