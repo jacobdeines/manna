@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "date": "seed",
+  "theme": "Daily bread",
+  "generatedAt": "",
+  "model": "hand-written seed",
+  "translation": "WEB",
+  "cards": [
+    { "id": "seed-1", "ai": false, "type": "verse", "ref": "Exodus 16:15", "text": "", "translation": "WEB", "kicker": "Its name means \"What is it?\"" },
+    {
+      "id": "seed-2", "ai": true, "type": "explainer", "ref": "Exodus 16:11-18", "translation": "WEB", "passageText": "",
+      "title": "Enough for today",
+      "body": "A few weeks out of Egypt, Israel is hungry in the wilderness and grumbling. God answers with bread that appears on the ground every morning rather than a stockpile. Everyone gathers what they need. Whoever gathers much has nothing left over, and whoever gathers little has no lack. Day by day, a nation of former slaves learns that the God who rescued them can be trusted with tomorrow too."
+    },
+    {
+      "id": "seed-3", "ai": false, "type": "voice", "voiceId": "augustine-restless",
+      "quote": "", "author": "", "work": "",
+      "note": "The crowds chased Jesus for more bread; Augustine names the deeper hunger underneath."
+    },
+    {
+      "id": "seed-4", "ai": true, "type": "quiz", "ref": "Exodus 16",
+      "question": "What happened to manna that people kept overnight (except before the Sabbath)?",
+      "choices": ["It bred worms and stank", "It turned hard as stone", "It doubled in size", "It melted into honey"],
+      "answerIndex": 0,
+      "explanation": "Exodus 16:20. The bread couldn't be hoarded; it could only be received, one day at a time."
+    },
+    {
+      "id": "seed-5", "ai": true, "type": "devotional", "ref": "Exodus 16:11-18",
+      "title": "Bread you can't stockpile",
+      "body": "Israel couldn't save manna for later. Every morning they had to go out and gather again, trusting that God would show up the way he did yesterday. That's uncomfortable. Most of us would rather have a full pantry, a full bank account and a plan for every possibility. But God was teaching his people something better than self-sufficiency: daily dependence on a faithful Father.\n\nJesus taught us to pray the same way: \"Give us today our daily bread.\" Not this year's bread. Today's. Later he went further and said, \"I am the bread of life.\" The point of the manna was never only the bread. It was the God who gave it, and who keeps on giving.\n\nWhatever today holds, there is enough grace for today. Tomorrow's grace will be there tomorrow.",
+      "application": "Before you open any other app tomorrow morning, take sixty seconds to ask God for today's bread, and name one way he provided yesterday.",
+      "prayer": "Father, you fed your people in the wilderness one morning at a time. Teach me to trust you the same way. Give me what I need today, keep me from hoarding worry about tomorrow, and help me find in Jesus the bread that truly satisfies. Amen."
+    },
+    { "id": "seed-6", "ai": false, "type": "verse", "ref": "Lamentations 3:23", "text": "", "translation": "WEB", "kicker": "Written in the ruins" },
+    {
+      "id": "seed-7", "ai": true, "type": "context", "ref": "Exodus 16",
+      "title": "Hoarded manna went bad",
+      "body": "Right after this passage, some people kept manna overnight against Moses' instructions, and by morning it was full of worms and stank (16:19-20). Only on the sixth day could a double portion be kept, so the Sabbath could be a day of rest (16:22-26). The bread itself was the lesson: it could not be saved up, only received."
+    },
+    {
+      "id": "seed-8", "ai": true, "type": "explainer", "ref": "Lamentations 3:19-26", "translation": "WEB", "passageText": "",
+      "title": "Hope from the rubble",
+      "body": "Lamentations is a set of poems mourning Jerusalem's destruction by Babylon. In the middle of the book, the poet stops describing the ruin and calls something to mind: the Lord's loving kindness never runs out, and his mercies are new every morning. He doesn't skip the pain; he names it first (vv. 19-20). Hope here isn't a mood. It's a choice to remember who God is, and to wait for him quietly."
+    },
+    {
+      "id": "seed-9", "ai": true, "type": "wordstudy", "ref": "Exodus 16:31",
+      "englishWord": "manna", "original": "מָן", "transliteration": "man", "language": "Hebrew", "strongs": "H4478",
+      "meaning": "manna; \"What is it?\"",
+      "body": "When Israel first saw the flakes on the ground they asked, \"What is it?\" (Hebrew man hu). The name stuck: \"The house of Israel called its name Manna\" (16:31). Their daily food was named after a question, a reminder that God's provision often arrives in forms we don't recognize at first."
+    },
+    {
+      "id": "seed-10", "ai": true, "type": "walk", "ref": "Mark 1",
+      "title": "The beginning of the good news",
+      "summary": "Mark wastes no time. John the Baptist prepares the way, Jesus is baptized and the Father calls him his beloved Son, and after forty days in the wilderness Jesus announces that God's Kingdom has come near. Then it's action: calling fishermen, teaching with authority, driving out an unclean spirit, healing Simon's mother-in-law and touching a man with leprosy. Mark's favorite word, \"immediately,\" sets the pace.",
+      "keyVerse": { "ref": "Mark 1:15", "text": "" },
+      "takeaway": "The Kingdom has come near in Jesus, and the right response is to turn and trust him.",
+      "progress": "Mark 1 of 16"
+    },
+    {
+      "id": "seed-11", "ai": false, "type": "voice", "voiceId": "lawrence-kitchen",
+      "quote": "", "author": "", "work": "",
+      "note": "Daily bread isn't only for quiet moments; God can be found in the ordinary clatter of today."
+    },
+    {
+      "id": "seed-12", "ai": true, "type": "context", "ref": "Lamentations 3",
+      "title": "An alphabet of grief",
+      "body": "Lamentations 1-4 are acrostic poems: each stanza begins with the next letter of the Hebrew alphabet. Chapter 3 intensifies the pattern, giving each of the 22 letters three lines in a row, which is why it has 66 verses. The form gives shape to sorrow, grieving from A to Z, and puts this burst of hope right at the poem's center."
+    },
+    {
+      "id": "seed-13", "ai": true, "type": "wordstudy", "ref": "Lamentations 3:22",
+      "englishWord": "loving kindnesses", "original": "חֶסֶד", "transliteration": "chesed", "language": "Hebrew", "strongs": "H2617",
+      "meaning": "steadfast, covenant love",
+      "body": "Chesed is loyal love that keeps its promises. Translators reach for \"mercy,\" \"kindness,\" \"steadfast love\" and \"lovingkindness\" because no single English word holds it. Here it is plural: not one act of faithfulness but a fresh supply, morning after morning."
+    },
+    {
+      "id": "seed-14", "ai": true, "type": "quiz", "ref": "Lamentations 3:19-26",
+      "question": "According to the poet, what is \"new every morning\"?",
+      "choices": ["The Lord's loving kindness and compassion", "The walls of Jerusalem", "The people's strength", "The harvest"],
+      "answerIndex": 0,
+      "explanation": "Verses 22-23: God's loving kindnesses and compassion don't fail. They are new every morning."
+    },
+    { "id": "seed-15", "ai": false, "type": "verse", "ref": "John 6:35", "text": "", "translation": "WEB", "kicker": "The bread that doesn't run out" },
+    {
+      "id": "seed-16", "ai": true, "type": "explainer", "ref": "John 6:35-40", "translation": "WEB", "passageText": "",
+      "title": "Bread that lasts",
+      "body": "The day before, Jesus fed five thousand people, and the crowd has followed him hoping for more. They even bring up the manna their ancestors ate in the wilderness (6:31). Jesus answers that he himself is the true bread from heaven. Manna kept Israel alive one day at a time; Jesus gives life that lasts forever. And he promises that anyone who comes to him will not be turned away."
+    },
+    {
+      "id": "seed-17", "ai": true, "type": "reflect", "ref": "Exodus 16:11-18",
+      "prompt": "What are you trying to store up right now because you're not sure God will provide tomorrow?"
+    },
+    {
+      "id": "seed-18", "ai": true, "type": "context", "ref": "John 6:35",
+      "title": "The first of seven \"I am\" sayings",
+      "body": "In John's Gospel Jesus describes himself with seven \"I am\" pictures: the bread of life, the light of the world, the door, the good shepherd, the resurrection and the life, the way and the truth and the life, and the true vine. Many readers hear an echo of the name God gave Moses at the burning bush: \"I AM\" (Exodus 3:14)."
+    },
+    {
+      "id": "seed-19", "ai": false, "type": "voice", "voiceId": "westminster-q1",
+      "quote": "", "author": "", "work": "",
+      "note": "Bread keeps us alive; this is what we are alive for."
+    },
+    {
+      "id": "seed-20", "ai": true, "type": "wordstudy", "ref": "John 6:35",
+      "englishWord": "life", "original": "ζωή", "transliteration": "zōē", "language": "Greek", "strongs": "G2222",
+      "meaning": "life, especially the life God gives",
+      "body": "John uses zōē for more than staying alive. It is the life of God himself, often paired with \"eternal\" (6:40). It begins now for those who trust Jesus, and death doesn't end it: \"I will raise him up at the last day.\""
+    },
+    {
+      "id": "seed-21", "ai": true, "type": "quiz", "ref": "John 6:31",
+      "question": "Just before Jesus said \"I am the bread of life,\" what did the crowd bring up?",
+      "choices": ["The manna their ancestors ate in the wilderness", "The fall of Jericho", "Noah's ark", "Solomon's temple"],
+      "answerIndex": 0,
+      "explanation": "John 6:31. Jesus takes their example and points past it to himself, the true bread from heaven."
+    },
+    {
+      "id": "seed-22", "ai": true, "type": "reflect", "ref": "John 6:35",
+      "prompt": "What are you hungry for right now, and what have you been feeding that hunger with?"
+    },
+    {
+      "id": "seed-23", "ai": true, "type": "reflect", "ref": "Lamentations 3:21",
+      "prompt": "What would it look like to call to mind one thing about God's character this morning, before checking your phone?"
+    }
+  ]
+}

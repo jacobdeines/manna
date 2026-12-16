@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "date": "seed",
+  "theme": "Daily bread",
+  "generatedAt": "2026-12-07T04:03:02.620Z",
+  "model": "hand-written seed",
+  "translation": "WEB",
+  "cards": [
+    {
+      "id": "seed-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Exodus 16:15",
+      "text": "When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which Yahweh has given you to eat.”",
+      "translation": "WEB",
+      "kicker": "Its name means \"What is it?\""
+    },
+    {
+      "id": "seed-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Exodus 16:11-18",
+      "translation": "WEB",
+      "passageText": "11 Yahweh spoke to Moses, saying, 12 “I have heard the murmurings of the children of Israel. Speak to them, saying, ‘At evening you shall eat meat, and in the morning you shall be filled with bread: and you shall know that I am Yahweh your God.’” 13 In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp. 14 When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground. 15 When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which Yahweh has given you to eat.” 16 This is the thing which Yahweh has commanded: “Gather of it everyone according to his eating; an omer a head, according to the number of your persons, you shall take it, every man for those who are in his tent.” 17 The children of Israel did so, and gathered some more, some less. 18 When they measured it with an omer, he who gathered much had nothing over, and he who gathered little had no lack. They gathered every man according to his eating.",
+      "title": "Enough for today",
+      "body": "A few weeks out of Egypt, Israel is hungry in the wilderness and grumbling. God answers with bread that appears on the ground every morning rather than a stockpile. Everyone gathers what they need. Whoever gathers much has nothing left over, and whoever gathers little has no lack. Day by day, a nation of former slaves learns that the God who rescued them can be trusted with tomorrow too."
+    },
+    {
+      "id": "seed-3",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "augustine-restless",
+      "quote": "You have made us for yourself, O Lord, and our heart is restless until it rests in you.",
+      "author": "Augustine of Hippo",
+      "work": "Confessions, Book I.1",
+      "note": "The crowds chased Jesus for more bread; Augustine names the deeper hunger underneath.",
+      "year": "c. 400"
+    },
+    {
+      "id": "seed-4",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Exodus 16",
+      "question": "What happened to manna that people kept overnight (except before the Sabbath)?",
+      "choices": [
+        "It bred worms and stank",
+        "It turned hard as stone",
+        "It doubled in size",
+        "It melted into honey"
+      ],
+      "answerIndex": 0,
+      "explanation": "Exodus 16:20. The bread couldn't be hoarded; it could only be received, one day at a time."
+    },
+    {
+      "id": "seed-5",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Exodus 16:11-18",
+      "title": "Bread you can't stockpile",
+      "body": "Israel couldn't save manna for later. Every morning they had to go out and gather again, trusting that God would show up the way he did yesterday. That's uncomfortable. Most of us would rather have a full pantry, a full bank account and a plan for every possibility. But God was teaching his people something better than self-sufficiency: daily dependence on a faithful Father.\n\nJesus taught us to pray the same way: \"Give us today our daily bread.\" Not this year's bread. Today's. Later he went further and said, \"I am the bread of life.\" The point of the manna was never only the bread. It was the God who gave it, and who keeps on giving.\n\nWhatever today holds, there is enough grace for today. Tomorrow's grace will be there tomorrow.",
+      "application": "Before you open any other app tomorrow morning, take sixty seconds to ask God for today's bread, and name one way he provided yesterday.",
+      "prayer": "Father, you fed your people in the wilderness one morning at a time. Teach me to trust you the same way. Give me what I need today, keep me from hoarding worry about tomorrow, and help me find in Jesus the bread that truly satisfies. Amen."
+    },
+    {
+      "id": "seed-6",
+      "ai": false,
+      "type": "verse",
+      "ref": "Lamentations 3:23",
+      "text": "They are new every morning. Great is your faithfulness.",
+      "translation": "WEB",
+      "kicker": "Written in the ruins"
+    },
+    {
+      "id": "seed-7",
+      "ai": true,
+      "type": "context",
+      "ref": "Exodus 16",
+      "title": "Hoarded manna went bad",
+      "body": "Right after this passage, some people kept manna overnight against Moses' instructions, and by morning it was full of worms and stank (16:19-20). Only on the sixth day could a double portion be kept, so the Sabbath could be a day of rest (16:22-26). The bread itself was the lesson: it could not be saved up, only received."
+    },
+    {
+      "id": "seed-8",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Lamentations 3:19-26",
+      "translation": "WEB",
+      "passageText": "19 Remember my affliction and my misery, the wormwood and the bitterness. 20 My soul still remembers them, and is bowed down within me. 21 This I recall to my mind; therefore I have hope. 22 It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail. 23 They are new every morning. Great is your faithfulness. 24 “Yahweh is my portion,” says my soul. “Therefore I will hope in him.” 25 Yahweh is good to those who wait for him, to the soul who seeks him. 26 It is good that a man should hope and quietly wait for the salvation of Yahweh.",
+      "title": "Hope from the rubble",
+      "body": "Lamentations is a set of poems mourning Jerusalem's destruction by Babylon. In the middle of the book, the poet stops describing the ruin and calls something to mind: the Lord's loving kindness never runs out, and his mercies are new every morning. He doesn't skip the pain; he names it first (vv. 19-20). Hope here isn't a mood. It's a choice to remember who God is, and to wait for him quietly."
+    },
+    {
+      "id": "seed-9",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Exodus 16:31",
+      "englishWord": "manna",
+      "original": "מָן",
+      "transliteration": "man",
+      "language": "Hebrew",
+      "strongs": "H4478",
+      "meaning": "manna; \"What is it?\"",
+      "body": "When Israel first saw the flakes on the ground they asked, \"What is it?\" (Hebrew man hu). The name stuck: \"The house of Israel called its name Manna\" (16:31). Their daily food was named after a question, a reminder that God's provision often arrives in forms we don't recognize at first."
+    },
+    {
+      "id": "seed-10",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 1",
+      "title": "The beginning of the good news",
+      "summary": "Mark wastes no time. John the Baptist prepares the way, Jesus is baptized and the Father calls him his beloved Son, and after forty days in the wilderness Jesus announces that God's Kingdom has come near. Then it's action: calling fishermen, teaching with authority, driving out an unclean spirit, healing Simon's mother-in-law and touching a man with leprosy. Mark's favorite word, \"immediately,\" sets the pace.",
+      "keyVerse": {
+        "ref": "Mark 1:15",
+        "text": "and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”"
+      },
+      "takeaway": "The Kingdom has come near in Jesus, and the right response is to turn and trust him.",
+      "progress": "Mark 1 of 16"
+    },
+    {
+      "id": "seed-11",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "lawrence-kitchen",
+      "quote": "The time of business does not with me differ from the time of prayer; and in the noise and clatter of my kitchen, while several persons are at the same time calling for different things, I possess God in as great tranquillity as if I were upon my knees.",
+      "author": "Brother Lawrence",
+      "work": "The Practice of the Presence of God, Fourth Conversation",
+      "note": "Daily bread isn't only for quiet moments; God can be found in the ordinary clatter of today.",
+      "year": "1692"
+    },
+    {
+      "id": "seed-12",
+      "ai": true,
+      "type": "context",
+      "ref": "Lamentations 3",
+      "title": "An alphabet of grief",
+      "body": "Lamentations 1-4 are acrostic poems: each stanza begins with the next letter of the Hebrew alphabet. Chapter 3 intensifies the pattern, giving each of the 22 letters three lines in a row, which is why it has 66 verses. The form gives shape to sorrow, grieving from A to Z, and puts this burst of hope right at the poem's center."
+    },
+    {
+      "id": "seed-13",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Lamentations 3:22",
+      "englishWord": "loving kindnesses",
+      "original": "חֶסֶד",
+      "transliteration": "chesed",
+      "language": "Hebrew",
+      "strongs": "H2617",
+      "meaning": "steadfast, covenant love",
+      "body": "Chesed is loyal love that keeps its promises. Translators reach for \"mercy,\" \"kindness,\" \"steadfast love\" and \"lovingkindness\" because no single English word holds it. Here it is plural: not one act of faithfulness but a fresh supply, morning after morning."
+    },
+    {
+      "id": "seed-14",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Lamentations 3:19-26",
+      "question": "According to the poet, what is \"new every morning\"?",
+      "choices": [
+        "The Lord's loving kindness and compassion",
+        "The walls of Jerusalem",
+        "The people's strength",
+        "The harvest"
+      ],
+      "answerIndex": 0,
+      "explanation": "Verses 22-23: God's loving kindnesses and compassion don't fail. They are new every morning."
+    },
+    {
+      "id": "seed-15",
+      "ai": false,
+      "type": "verse",
+      "ref": "John 6:35",
+      "text": "Jesus said to them, “I am the bread of life. He who comes to me will not be hungry, and he who believes in me will never be thirsty.",
+      "translation": "WEB",
+      "kicker": "The bread that doesn't run out"
+    },
+    {
+      "id": "seed-16",
+      "ai": true,
+      "type": "explainer",
+      "ref": "John 6:35-40",
+      "translation": "WEB",
+      "passageText": "35 Jesus said to them, “I am the bread of life. He who comes to me will not be hungry, and he who believes in me will never be thirsty. 36 But I told you that you have seen me, and yet you don’t believe. 37 All those whom the Father gives me will come to me. He who comes to me I will in no way throw out. 38 For I have come down from heaven, not to do my own will, but the will of him who sent me. 39 This is the will of my Father who sent me, that of all he has given to me I should lose nothing, but should raise him up at the last day. 40 This is the will of the one who sent me, that everyone who sees the Son, and believes in him, should have eternal life; and I will raise him up at the last day.”",
+      "title": "Bread that lasts",
+      "body": "The day before, Jesus fed five thousand people, and the crowd has followed him hoping for more. They even bring up the manna their ancestors ate in the wilderness (6:31). Jesus answers that he himself is the true bread from heaven. Manna kept Israel alive one day at a time; Jesus gives life that lasts forever. And he promises that anyone who comes to him will not be turned away."
+    },
+    {
+      "id": "seed-17",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Exodus 16:11-18",
+      "prompt": "What are you trying to store up right now because you're not sure God will provide tomorrow?"
+    },
+    {
+      "id": "seed-18",
+      "ai": true,
+      "type": "context",
+      "ref": "John 6:35",
+      "title": "The first of seven \"I am\" sayings",
+      "body": "In John's Gospel Jesus describes himself with seven \"I am\" pictures: the bread of life, the light of the world, the door, the good shepherd, the resurrection and the life, the way and the truth and the life, and the true vine. Many readers hear an echo of the name God gave Moses at the burning bush: \"I AM\" (Exodus 3:14)."
+    },
+    {
+      "id": "seed-19",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "westminster-q1",
+      "quote": "What is the chief end of man? Man's chief end is to glorify God, and to enjoy him for ever.",
+      "author": "The Westminster Shorter Catechism",
+      "work": "Question 1",
+      "note": "Bread keeps us alive; this is what we are alive for.",
+      "year": "1647"
+    },
+    {
+      "id": "seed-20",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "John 6:35",
+      "englishWord": "life",
+      "original": "ζωή",
+      "transliteration": "zōē",
+      "language": "Greek",
+      "strongs": "G2222",
+      "meaning": "life, especially the life God gives",
+      "body": "John uses zōē for more than staying alive. It is the life of God himself, often paired with \"eternal\" (6:40). It begins now for those who trust Jesus, and death doesn't end it: \"I will raise him up at the last day.\""
+    },
+    {
+      "id": "seed-21",
+      "ai": true,
+      "type": "quiz",
+      "ref": "John 6:31",
+      "question": "Just before Jesus said \"I am the bread of life,\" what did the crowd bring up?",
+      "choices": [
+        "The manna their ancestors ate in the wilderness",
+        "The fall of Jericho",
+        "Noah's ark",
+        "Solomon's temple"
+      ],
+      "answerIndex": 0,
+      "explanation": "John 6:31. Jesus takes their example and points past it to himself, the true bread from heaven."
+    },
+    {
+      "id": "seed-22",
+      "ai": true,
+      "type": "reflect",
+      "ref": "John 6:35",
+      "prompt": "What are you hungry for right now, and what have you been feeding that hunger with?"
+    },
+    {
+      "id": "seed-23",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Lamentations 3:21",
+      "prompt": "What would it look like to call to mind one thing about God's character this morning, before checking your phone?"
+    }
+  ]
+}

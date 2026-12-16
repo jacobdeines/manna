@@ -1,0 +1,13 @@
+node_modules/
+generator/.dry-run/
+.expo/
+dist/
+web-build/
+*.log
+.env
+.env.*
+!.env.example
+*.apk
+*.aab
+*.ipa
+.DS_Store

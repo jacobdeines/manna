@@ -1,0 +1,140 @@
+// Pack format shared with the app. Keep in sync with app/src/types.ts.
+
+interface CardBase {
+  id: string;
+  /** true when the card's prose was written by an AI model (scripture text and historic quotes never are). */
+  ai: boolean;
+  /** Cards about the same passage share a group, so the mixed feed keeps them together. */
+  group?: string;
+  /** Replaces the card type's usual label (e.g. "Across Scripture" instead of "Did you know"). */
+  label?: string;
+}
+
+export interface VerseCard extends CardBase {
+  type: "verse";
+  ref: string;
+  text: string;
+  translation: string;
+  kicker?: string;
+}
+
+export interface ExplainerCard extends CardBase {
+  type: "explainer";
+  ref: string;
+  title: string;
+  body: string;
+  passageText: string;
+  translation: string;
+}
+
+export interface ContextCard extends CardBase {
+  type: "context";
+  ref: string;
+  title: string;
+  body: string;
+}
+
+export interface DevotionalCard extends CardBase {
+  type: "devotional";
+  ref: string;
+  title: string;
+  body: string;
+  application: string;
+  prayer: string;
+}
+
+export interface VoiceCard extends CardBase {
+  type: "voice";
+  voiceId: string;
+  quote: string;
+  author: string;
+  work: string;
+  year?: string;
+  note?: string;
+}
+
+export interface WordStudyCard extends CardBase {
+  type: "wordstudy";
+  ref: string;
+  englishWord: string;
+  original: string;
+  transliteration: string;
+  language: string;
+  strongs?: string;
+  meaning: string;
+  body: string;
+}
+
+export interface QuizCard extends CardBase {
+  type: "quiz";
+  ref?: string;
+  question: string;
+  choices: string[];
+  answerIndex: number;
+  explanation: string;
+}
+
+export interface ReflectCard extends CardBase {
+  type: "reflect";
+  ref?: string;
+  prompt: string;
+}
+
+export interface WalkCard extends CardBase {
+  type: "walk";
+  ref: string;
+  title: string;
+  summary: string;
+  keyVerse: { ref: string; text: string };
+  takeaway: string;
+  progress: string;
+}
+
+export type Card =
+  | VerseCard
+  | ExplainerCard
+  | ContextCard
+  | DevotionalCard
+  | VoiceCard
+  | WordStudyCard
+  | QuizCard
+  | ReflectCard
+  | WalkCard;
+
+export interface Pack {
+  version: 1;
+  date: string;
+  theme: string;
+  generatedAt: string;
+  model: string;
+  translation: string;
+  cards: Card[];
+}
+
+export interface PackIndex {
+  updatedAt: string;
+  packs: { date: string; theme: string; cardCount: number }[];
+}
+
+/** Extra cards for one theme that appear only when a reader opens that topic. */
+export interface DeeperFile {
+  theme: string;
+  slug: string;
+  updatedAt: string;
+  /** One set per day the theme came up, newest first. */
+  sets: { date: string; cards: Card[] }[];
+}
+
+/** Every theme the feed has covered, with every day it came up (themes.json). */
+export interface ThemeIndex {
+  updatedAt: string;
+  themes: {
+    theme: string;
+    slug: string;
+    /** Days with a pack on this theme, newest first. */
+    dates: string[];
+    cardCount: number;
+    /** Cards in deeper/<slug>.json. */
+    deeperCount: number;
+  }[];
+}

@@ -1,0 +1,24 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "translation": "web",
+  "tradition": "historic, creedal Christianity (Apostles' and Nicene Creeds), written from a broadly Protestant / evangelical perspective that is respectful of the wider church",
+  "catalogPassagesPerDay": 2,
+  "aiSuggestedPassagesPerDay": 1,
+  "voicesPerDay": 3,
+  "cooldownDays": {
+    "passage": 90,
+    "voice": 45,
+    "theme": 30
+  },
+  "chapterWalk": {
+    "enabled": true,
+    "start": { "book": "Mark", "chapter": 1 }
+  },
+  "deeper": {
+    "enabled": true,
+    "passages": 3
+  },
+  "recentTitlesForPrompt": 40,
+  "packsInIndex": 60
+}

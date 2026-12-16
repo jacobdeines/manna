@@ -1,0 +1,93 @@
+# Manna
+
+A free, scroll-style Bible app for Android and iOS. Full-screen cards you swipe through like a short-video feed: Scripture, plain-language explanations, historical background, Greek and Hebrew word studies, quick quizzes, a daily devotional, a chapter-a-day walk through the whole Bible, and quotes from historic Christian voices.
+
+New content arrives every morning ("manna": enough for today, fresh tomorrow).
+
+```
+manna/
+├── app/          Expo (React Native) app: Android, iOS and web from one codebase
+├── generator/    Nightly content generator (Node + Claude API)
+├── content/      Published packs: index.json, themes.json, packs/<date>.json, deeper/<topic>.json, state/history.json
+└── .github/workflows/daily-pack.yml   Runs the generator every night and commits the pack
+```
+
+## How the content works
+
+Each night the generator builds one **pack** (about 25 cards):
+
+| Card | Source |
+|---|---|
+| Scripture verse, full passage, key verses | Fetched from [bible-api.com](https://bible-api.com), World English Bible (public domain). Never written by AI. |
+| Voices of the church | Hand-curated, verified public-domain quotes in `generator/data/voices.json`. AI only adds a one-line note connecting the quote to the day. |
+| Explainer, background, word study, quiz, reflection, devotional, chapter summary | Written by Claude from the real passage text, labeled **AI-assisted** in the app. |
+
+**Avoiding repeats.** `content/state/history.json` records when each theme, passage and quote was last used. Each one has a cooldown (`generator/config.json → cooldownDays`). Items off cooldown are picked first (never-used ones before the rest); when everything is on cooldown, the least recently used come back first, so the library cycles around on its own. With the defaults:
+
+- 60 themes, each at most once a month.
+- About 190 catalog passages, 2 per day, so the catalog cycles roughly every 3 months.
+- 1 extra passage per day suggested by Claude for the theme. It's checked against the real text and the cooldown list, which keeps the pool growing beyond the catalog.
+- A chapter-a-day walk (starting in Mark by default) that wraps from Revelation 22 back to Genesis 1, about 3¼ years per lap.
+- The last 40 titles are passed to the model so it doesn't reuse an angle.
+
+**How the feed is ordered.** The app shows the newest pack first, complete and in order. After it comes an endless mix of passage groups from earlier days: unread ones first, recent days slightly favored, and topics taking turns. A card's topic chip, or the Topics screen (stacked-cards icon, top right), opens one topic's own feed.
+
+**Going deeper.** Each night the generator also writes 6–10 "go deeper" cards for the day's theme into `content/deeper/<topic>.json`: a few passages that trace the theme from the Old Testament to the New, with an overview, a quiz and a reflection. They appear only in that topic's feed, and each time the theme comes back (about every two months) the file gains a new set. `content/themes.json` lists every theme with every day it came up, so a topic's feed can reach its whole history, not just the last 60 days in `index.json`. Turn this off with `deeper.enabled` in `generator/config.json`.
+
+**Theological guardrails** live in the system prompt in `generator/src/claude.ts` and the `tradition` setting in `config.json`. They tell the model to stay within historic creedal orthodoxy, avoid taking sides on intra-Christian debates, never invent quotes or verses, and only state well-established scholarship. Edit `tradition` to match your church background.
+
+## Run the app on your phone (no build needed)
+
+1. Install **Expo Go** from the Play Store (or App Store).
+2. On this PC:
+   ```powershell
+   cd app
+   npm install
+   npx expo start
+   ```
+3. Scan the QR code with Expo Go. The phone and PC need to be on the same Wi-Fi.
+
+`npx expo start --web` opens it in a browser instead.
+
+## Turn on nightly content
+
+1. Create a **public** GitHub repo (the app reads packs from raw.githubusercontent.com) and push this folder.
+2. In the repo: **Settings → Secrets and variables → Actions → New repository secret**, name `ANTHROPIC_API_KEY`. Get a key at console.anthropic.com.
+3. Set `expo.extra.contentBaseUrl` in `app/app.json` to
+   `https://raw.githubusercontent.com/<your-user>/<repo>/main/content`.
+4. Run the workflow once by hand (**Actions → Daily manna → Run workflow**). After that it runs every night at 08:15 UTC.
+
+Generate locally instead:
+
+```powershell
+cd generator
+npm install
+$env:ANTHROPIC_API_KEY = "sk-ant-..."   # or: ant auth login
+npm run generate                 # today's pack
+npm run generate -- --date 2026-12-25 --force
+npm run generate:dry             # whole pipeline with placeholder text, no API calls (writes to generator/.dry-run)
+npm run serve                    # serve ../content on http://localhost:8090 (add -- --dry for dry-run packs)
+```
+
+To point the app at a local server, set `contentBaseUrl` to `http://<your-PC's-LAN-IP>:8090` and restart Expo with `npx expo start --clear`. The app config is baked into the bundle, so a plain restart keeps the old value.
+
+**Cost.** Each pack is 7–8 Claude calls (5–6 for the daily cards, 2 for the go-deeper cards). On the default `claude-opus-5-5` model that's roughly $0.30–0.70 a day. Change `model` in `generator/config.json` to `claude-sonnet-5-5` or `claude-haiku-5-5` to cut that.
+
+## Install it as a real app (APK)
+
+Expo Go is fine for daily use. For a standalone install:
+
+```powershell
+npm install -g eas-cli
+cd app
+eas build -p android --profile preview   # builds an installable APK in Expo's cloud (free tier)
+```
+
+iOS works from the same code. Installing on an iPhone without the App Store needs an Apple Developer account ($99/yr). Expo Go on iOS works without one.
+
+## Extending
+
+- **More voices:** add verified quotes to `generator/data/voices.json`, with a precise source (work, chapter or section). Public-domain sources include Spurgeon's *Morning and Evening*, Matthew Henry's commentary, Augustine, Calvin, Bunyan, à Kempis and the historic catechisms and creeds (most are on ccel.org).
+- **More passages / themes:** edit `generator/data/passages.json` and `themes.json`.
+- **Translation:** `translation` in `config.json` (`web` or `kjv`).
+- **Seed pack:** `generator/seed/seed-draft.json` is the hand-written pack bundled into the app for first launch and offline use. `npm run seed` fills in its scripture text and writes `app/assets/seed-pack.json`.

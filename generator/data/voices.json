@@ -1,0 +1,149 @@
+[
+  {
+    "id": "augustine-restless",
+    "quote": "You have made us for yourself, O Lord, and our heart is restless until it rests in you.",
+    "author": "Augustine of Hippo",
+    "work": "Confessions, Book I.1",
+    "year": "c. 400"
+  },
+  {
+    "id": "augustine-late",
+    "quote": "Late have I loved you, O Beauty ever ancient, ever new, late have I loved you!",
+    "author": "Augustine of Hippo",
+    "work": "Confessions, Book X.27",
+    "year": "c. 400"
+  },
+  {
+    "id": "augustine-tolle-lege",
+    "quote": "Take up and read; take up and read.",
+    "author": "Augustine of Hippo",
+    "work": "Confessions, Book VIII.12 (the child's voice in the garden)",
+    "year": "c. 400"
+  },
+  {
+    "id": "athanasius-incarnation",
+    "quote": "He was made man that we might be made God.",
+    "author": "Athanasius of Alexandria",
+    "work": "On the Incarnation, 54",
+    "year": "c. 318"
+  },
+  {
+    "id": "irenaeus-glory",
+    "quote": "The glory of God is a living man; and the life of man consists in beholding God.",
+    "author": "Irenaeus of Lyons",
+    "work": "Against Heresies, IV.20.7",
+    "year": "c. 180"
+  },
+  {
+    "id": "anselm-believe",
+    "quote": "I do not seek to understand in order that I may believe, but I believe in order to understand.",
+    "author": "Anselm of Canterbury",
+    "work": "Proslogion, ch. 1",
+    "year": "1078"
+  },
+  {
+    "id": "patrick-breastplate",
+    "quote": "Christ with me, Christ before me, Christ behind me, Christ in me, Christ beneath me, Christ above me.",
+    "author": "Attributed to Patrick of Ireland",
+    "work": "St. Patrick's Breastplate (Kuno Meyer translation)",
+    "year": "traditional"
+  },
+  {
+    "id": "julian-all-shall-be-well",
+    "quote": "All shall be well, and all shall be well, and all manner of thing shall be well.",
+    "author": "Julian of Norwich",
+    "work": "Revelations of Divine Love, ch. 27",
+    "year": "c. 1395"
+  },
+  {
+    "id": "kempis-proposes",
+    "quote": "Man proposes, but God disposes.",
+    "author": "Thomas à Kempis",
+    "work": "The Imitation of Christ, Book I, ch. 19",
+    "year": "c. 1420"
+  },
+  {
+    "id": "luther-thesis-1",
+    "quote": "When our Lord and Master Jesus Christ said, 'Repent', he willed the entire life of believers to be one of repentance.",
+    "author": "Martin Luther",
+    "work": "The Ninety-Five Theses, Thesis 1",
+    "year": "1517"
+  },
+  {
+    "id": "luther-fortress",
+    "quote": "A mighty fortress is our God, a bulwark never failing; our helper he, amid the flood of mortal ills prevailing.",
+    "author": "Martin Luther (tr. Frederick H. Hedge)",
+    "work": "A Mighty Fortress Is Our God",
+    "year": "1529"
+  },
+  {
+    "id": "calvin-two-parts",
+    "quote": "Nearly all the wisdom we possess, that is to say, true and sound wisdom, consists of two parts: the knowledge of God and of ourselves.",
+    "author": "John Calvin",
+    "work": "Institutes of the Christian Religion, I.1.1",
+    "year": "1559"
+  },
+  {
+    "id": "heidelberg-q1",
+    "quote": "What is thy only comfort in life and death? That I with body and soul, both in life and death, am not my own, but belong unto my faithful Saviour Jesus Christ.",
+    "author": "The Heidelberg Catechism",
+    "work": "Question and Answer 1",
+    "year": "1563"
+  },
+  {
+    "id": "westminster-q1",
+    "quote": "What is the chief end of man? Man's chief end is to glorify God, and to enjoy him for ever.",
+    "author": "The Westminster Shorter Catechism",
+    "work": "Question 1",
+    "year": "1647"
+  },
+  {
+    "id": "bcp-collect-purity",
+    "quote": "Almighty God, unto whom all hearts be open, all desires known, and from whom no secrets are hid: Cleanse the thoughts of our hearts by the inspiration of thy Holy Spirit, that we may perfectly love thee, and worthily magnify thy holy Name.",
+    "author": "The Book of Common Prayer",
+    "work": "The Collect for Purity",
+    "year": "1549"
+  },
+  {
+    "id": "pascal-heart-reasons",
+    "quote": "The heart has its reasons, which reason does not know.",
+    "author": "Blaise Pascal",
+    "work": "Pensées, 277",
+    "year": "1670"
+  },
+  {
+    "id": "bunyan-down",
+    "quote": "He that is down needs fear no fall, he that is low, no pride; he that is humble ever shall have God to be his guide.",
+    "author": "John Bunyan",
+    "work": "The Pilgrim's Progress, Part II (the shepherd boy's song)",
+    "year": "1684"
+  },
+  {
+    "id": "lawrence-kitchen",
+    "quote": "The time of business does not with me differ from the time of prayer; and in the noise and clatter of my kitchen, while several persons are at the same time calling for different things, I possess God in as great tranquillity as if I were upon my knees.",
+    "author": "Brother Lawrence",
+    "work": "The Practice of the Presence of God, Fourth Conversation",
+    "year": "1692"
+  },
+  {
+    "id": "watts-survey",
+    "quote": "Were the whole realm of nature mine, that were a present far too small; love so amazing, so divine, demands my soul, my life, my all.",
+    "author": "Isaac Watts",
+    "work": "When I Survey the Wondrous Cross",
+    "year": "1707"
+  },
+  {
+    "id": "wesley-aldersgate",
+    "quote": "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone, for salvation.",
+    "author": "John Wesley",
+    "work": "Journal, May 24, 1738",
+    "year": "1738"
+  },
+  {
+    "id": "newton-amazing-grace",
+    "quote": "Amazing grace! how sweet the sound that saved a wretch like me! I once was lost, but now am found, was blind, but now I see.",
+    "author": "John Newton",
+    "work": "Amazing Grace (Olney Hymns)",
+    "year": "1779"
+  }
+]

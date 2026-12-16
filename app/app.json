@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Manna",
+    "slug": "manna",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B0F",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.github.jacobdeines.manna"
+    },
+    "android": {
+      "package": "io.github.jacobdeines.manna",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B0F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "contentBaseUrl": "https://raw.githubusercontent.com/jacobdeines/manna/main/content"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
