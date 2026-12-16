@@ -52,7 +52,9 @@ Each night the generator builds one **pack** (about 25 cards):
 ## Turn on nightly content
 
 1. Create a **public** GitHub repo (the app reads packs from raw.githubusercontent.com) and push this folder.
-2. In the repo: **Settings → Secrets and variables → Actions → New repository secret**, name `ANTHROPIC_API_KEY`. Get a key at console.anthropic.com.
+2. Give the nightly job a way to reach Claude, as a repository secret (**Settings → Secrets and variables → Actions**, or `gh secret set <NAME>`):
+   - **With a Claude subscription (default, for personal use):** run `npx @anthropic-ai/claude-code setup-token`, sign in, and save the token it prints as `CLAUDE_CODE_OAUTH_TOKEN`. The token lasts a year. Generation then counts against your subscription's usage limits instead of costing extra.
+   - **With the Claude API (if you publish the app for other people):** set `"backend": "api"` in `generator/config.json`, save a Console API key as `ANTHROPIC_API_KEY`, and pass it to the "Generate" step in `.github/workflows/daily-pack.yml` instead of the token. Anthropic's terms reserve subscription sign-in for your own use; products serving other people should use an API key.
 3. Set `expo.extra.contentBaseUrl` in `app/app.json` to
    `https://raw.githubusercontent.com/<your-user>/<repo>/main/content`.
 4. Run the workflow once by hand (**Actions → Daily manna → Run workflow**). After that it runs every night at 08:15 UTC.
@@ -62,8 +64,9 @@ Generate locally instead:
 ```powershell
 cd generator
 npm install
-$env:ANTHROPIC_API_KEY = "sk-ant-..."   # or: ant auth login
+npm install -g @anthropic-ai/claude-code   # the default backend runs Claude Code, signed in with your subscription
 npm run generate                 # today's pack
+npm run generate -- --backend api   # or bill the Claude API (needs ANTHROPIC_API_KEY)
 npm run generate -- --date 2026-12-25 --force
 npm run generate:dry             # whole pipeline with placeholder text, no API calls (writes to generator/.dry-run)
 npm run serve                    # serve ../content on http://localhost:8090 (add -- --dry for dry-run packs)
@@ -71,7 +74,7 @@ npm run serve                    # serve ../content on http://localhost:8090 (ad
 
 To point the app at a local server, set `contentBaseUrl` to `http://<your-PC's-LAN-IP>:8090` and restart Expo with `npx expo start --clear`. The app config is baked into the bundle, so a plain restart keeps the old value.
 
-**Cost.** Each pack is 7–8 Claude calls (5–6 for the daily cards, 2 for the go-deeper cards). On the default `claude-opus-5-5` model that's roughly $0.30–0.70 a day. Change `model` in `generator/config.json` to `claude-sonnet-5-5` or `claude-haiku-5-5` to cut that.
+**Cost.** Each pack is 7–8 Claude calls (5–6 for the daily cards, 2 for the go-deeper cards). With the default Claude Code backend they count against your subscription's usage limits. On the API backend, the default `claude-opus-5-5` model costs roughly $0.30–0.70 a day. Change `model` in `generator/config.json` to `claude-sonnet-5-5` or `claude-haiku-5-5` to cut that.
 
 ## Install it as a real app (APK)
 

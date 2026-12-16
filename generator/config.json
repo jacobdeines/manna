@@ -1,6 +1,7 @@
 {
   "model": "claude-opus-5-5",
   "effort": "medium",
+  "backend": "claude-code",
   "translation": "web",
   "tradition": "historic, creedal Christianity (Apostles' and Nicene Creeds), written from a broadly Protestant / evangelical perspective that is respectful of the wider church",
   "catalogPassagesPerDay": 2,

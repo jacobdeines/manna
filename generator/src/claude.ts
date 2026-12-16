@@ -1,11 +1,23 @@
 import Anthropic from "@anthropic-ai/sdk";
+import { spawn } from "node:child_process";
+import os from "node:os";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
+
+/**
+ * How the generator reaches Claude:
+ * - "claude-code": runs the Claude Code CLI in print mode, signed in with a Claude
+ *   subscription (CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`). For personal use.
+ * - "api": calls the Claude API with ANTHROPIC_API_KEY (billed per use in the Console).
+ *   Use this if the app is published for other people.
+ */
+export type Backend = "claude-code" | "api";
 
 export interface ModelSettings {
   model: string;
   effort: "low" | "medium" | "high" | "xhigh" | "max";
   tradition: string;
+  backend: Backend;
 }
 
 export const PassageCards = z.object({
@@ -110,11 +122,85 @@ Rules:
 - Do not repeat the titles or angles listed as recently used.`;
 }
 
+/** Runs `claude -p` once and returns its JSON result line. */
+function runClaudeCode(args: string[], input: string, timeoutMs: number): Promise<string> {
+  const bin = process.env.CLAUDE_BIN ?? "claude";
+  return new Promise((resolve, reject) => {
+    // Run outside the repo so no project settings or CLAUDE.md files are picked up.
+    const child = spawn(bin, args, { cwd: os.tmpdir(), stdio: ["pipe", "pipe", "pipe"] });
+    let out = "";
+    let err = "";
+    const timer = setTimeout(() => {
+      child.kill();
+      reject(new Error(`claude timed out after ${timeoutMs / 1000}s`));
+    }, timeoutMs);
+    child.stdout.on("data", (d) => (out += d));
+    child.stderr.on("data", (d) => (err += d));
+    child.on("error", (e) => {
+      clearTimeout(timer);
+      reject(e);
+    });
+    child.on("close", (code) => {
+      clearTimeout(timer);
+      if (out.trim()) resolve(out);
+      else reject(new Error(`claude exited with code ${code}: ${err.trim().slice(0, 500)}`));
+    });
+    child.stdin.end(input);
+  });
+}
+
 export class ContentWriter {
-  private client = new Anthropic();
+  private client: Anthropic | null = null;
   constructor(private settings: ModelSettings) {}
 
-  private async ask<T extends z.ZodType>(schema: T, prompt: string): Promise<z.infer<T>> {
+  private ask<T extends z.ZodType>(schema: T, prompt: string): Promise<z.infer<T>> {
+    return this.settings.backend === "api" ? this.askApi(schema, prompt) : this.askClaudeCode(schema, prompt);
+  }
+
+  /** Claude Code in print mode, no tools, with the answer constrained to the schema. */
+  private async askClaudeCode<T extends z.ZodType>(schema: T, prompt: string): Promise<z.infer<T>> {
+    const jsonSchema = z.toJSONSchema(schema) as Record<string, unknown>;
+    delete jsonSchema.$schema;
+    const args = [
+      "-p",
+      "--output-format",
+      "json",
+      "--model",
+      this.settings.model,
+      "--effort",
+      this.settings.effort,
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--no-session-persistence",
+      "--system-prompt",
+      systemPrompt(this.settings.tradition),
+      "--json-schema",
+      JSON.stringify(jsonSchema),
+    ];
+    let lastError: unknown;
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const raw = await runClaudeCode(args, prompt, 10 * 60_000);
+        const line = raw.trim().split("\n").pop() ?? "";
+        const result = JSON.parse(line) as {
+          is_error?: boolean;
+          result?: string;
+          structured_output?: unknown;
+        };
+        if (result.is_error) throw new Error(`claude reported an error: ${result.result ?? "unknown"}`);
+        const value = result.structured_output ?? JSON.parse(result.result ?? "");
+        return schema.parse(value);
+      } catch (e) {
+        lastError = e;
+        if (attempt < 2) console.warn(`Claude Code call failed, retrying once: ${(e as Error).message}`);
+      }
+    }
+    throw lastError;
+  }
+
+  private async askApi<T extends z.ZodType>(schema: T, prompt: string): Promise<z.infer<T>> {
+    this.client ??= new Anthropic();
     const response = await this.client.beta.messages.parse({
       model: this.settings.model,
       max_tokens: 16000,

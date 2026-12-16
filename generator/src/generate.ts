@@ -10,7 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchPassage, findVerse, numbered, readingText, verseRef, type Passage } from "./bible.js";
-import { ContentWriter, type DayCards, type DeeperCards, type PassageCards, type WalkSummary } from "./claude.js";
+import { ContentWriter, type Backend, type DayCards, type DeeperCards, type PassageCards, type WalkSummary } from "./claude.js";
 import { advanceWalk, loadHistory, pick, saveHistory, seededRandom, walkProgress } from "./rotation.js";
 import type { Card, DeeperFile, Pack, PackIndex, ThemeIndex } from "./types.js";
 
@@ -26,6 +26,7 @@ const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, "utf8"
 const config = readJson<{
   model: string;
   effort: "low" | "medium" | "high" | "xhigh" | "max";
+  backend?: Backend;
   translation: string;
   tradition: string;
   timezone?: string;
@@ -253,7 +254,13 @@ async function main() {
   const rand = seededRandom(date);
   const writer = dryRun
     ? new DryRunWriter()
-    : new ContentWriter({ model: config.model, effort: config.effort, tradition: config.tradition });
+    : new ContentWriter({
+        model: config.model,
+        effort: config.effort,
+        tradition: config.tradition,
+        // --backend api|claude-code overrides config.json for one run.
+        backend: (arg("backend") as Backend | undefined) ?? config.backend ?? "claude-code",
+      });
   const recentTitles = history.recentTitles.slice(-config.recentTitlesForPrompt);
 
   // --- Choose today's material -------------------------------------------------
