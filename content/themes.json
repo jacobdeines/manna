@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T16:20:17.108Z",
+  "updatedAt": "2026-12-17T15:04:53.997Z",
   "themes": [
+    {
+      "theme": "Discipleship",
+      "slug": "discipleship",
+      "dates": [
+        "2026-12-17"
+      ],
+      "cardCount": 23,
+      "deeperCount": 9
+    },
     {
       "theme": "Money and contentment",
       "slug": "money-and-contentment",

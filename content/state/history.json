@@ -5,19 +5,29 @@
     "Luke 12:13-21": "2026-12-16",
     "Jeremiah 17:5-8": "2026-12-16",
     "Isaiah 53:1-6": "2026-12-16",
-    "Proverbs 30:7-9": "2026-12-16"
+    "Proverbs 30:7-9": "2026-12-16",
+    "Deuteronomy 6:4-9": "2026-12-17",
+    "1 Kings 19:19-21": "2026-12-17",
+    "Mark 8:31-38": "2026-12-17",
+    "Matthew 5:13-16": "2026-12-17",
+    "Ruth 1:15-18": "2026-12-17",
+    "John 1:35-42": "2026-12-17"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
     "anselm-believe": "2026-12-16",
-    "watts-survey": "2026-12-16"
+    "watts-survey": "2026-12-16",
+    "lawrence-kitchen": "2026-12-17",
+    "luther-fortress": "2026-12-17",
+    "augustine-restless": "2026-12-17"
   },
   "themes": {
-    "Money and contentment": "2026-12-16"
+    "Money and contentment": "2026-12-16",
+    "Discipleship": "2026-12-17"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 2
+    "chapter": 3
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -27,7 +37,15 @@
     "Psalm 1 uses this same tree (Jeremiah 17:5-8)",
     "The King Arrives, and He Is Willing (Mark 1)",
     "Not all Proverbs came from Solomon (Proverbs 30:7-9)",
-    "A chariot ride that opened this chapter (Isaiah 53:1-6)"
+    "A chariot ride that opened this chapter (Isaiah 53:1-6)",
+    "Not a goal, a description (Matthew 5:13-16)",
+    "The First Question Jesus Asks (John 1:35-42)",
+    "A promise that holds until death (Ruth 1:15-18)",
+    "A question, an invitation, a new name (John 1:35-42)",
+    "This lamp would fit in your hand (Matthew 5:13-16)",
+    "Through the Roof to Forgiveness (Mark 2)",
+    "Peter's new name means rock (John 1:35-42)",
+    "An outsider in the family line of kings (Ruth 1:15-18)"
   ],
-  "lastGenerated": "2026-12-16"
+  "lastGenerated": "2026-12-17"
 }

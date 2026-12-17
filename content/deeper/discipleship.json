@@ -1,0 +1,104 @@
+{
+  "theme": "Discipleship",
+  "slug": "discipleship",
+  "updatedAt": "2026-12-17T15:04:53.996Z",
+  "sets": [
+    {
+      "date": "2026-12-17",
+      "cards": [
+        {
+          "id": "2026-12-17-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Deuteronomy 6:4-9 · 1 Kings 19:19-21 · Mark 8:31-38",
+          "title": "Following God with your whole life",
+          "body": "In Scripture, discipleship is less a class you finish and more a life you live. Deuteronomy starts with love: love for the one God with everything you are, woven into ordinary days and passed on to children. With Elijah and Elisha, it becomes a personal call to follow a teacher. Elisha leaves his old work behind and learns by serving. In Jesus the theme reaches its center. Disciples follow a person who walks toward a cross and comes out the other side alive. You learn God's ways by walking with him, and he holds on to you along the road.",
+          "group": "deeper:2026-12-17"
+        },
+        {
+          "id": "2026-12-17-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Deuteronomy 6:7",
+          "text": "and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.",
+          "translation": "WEB",
+          "group": "deeper:Deuteronomy 6:4-9"
+        },
+        {
+          "id": "2026-12-17-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Deuteronomy 6:4-9",
+          "title": "Faith learned at the kitchen table",
+          "body": "This passage begins with \"Hear,\" a call to listen. Before anyone is sent out, discipleship starts at home. God's words are to live on your heart first, then flow into ordinary moments: sitting in the house, walking along the road, going to bed, getting up. The doorposts and gates show that faith isn't kept in a separate room. It is learned by children watching parents love God in everyday life, over and over, in small, repeated ways.",
+          "passageText": "4 Hear, Israel: Yahweh is our God. Yahweh is one. 5 You shall love Yahweh your God with all your heart, with all your soul, and with all your might. 6 These words, which I command you today, shall be on your heart; 7 and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up. 8 You shall bind them for a sign on your hand, and they shall be for frontlets between your eyes. 9 You shall write them on the door posts of your house, and on your gates.",
+          "translation": "WEB",
+          "group": "deeper:Deuteronomy 6:4-9"
+        },
+        {
+          "id": "2026-12-17-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "1 Kings 19:21",
+          "text": "He returned from following him, and took the yoke of oxen, and killed them, and boiled their meat with the instruments of the oxen, and gave to the people, and they ate. Then he arose, and went after Elijah, and served him.",
+          "translation": "WEB",
+          "group": "deeper:1 Kings 19:19-21"
+        },
+        {
+          "id": "2026-12-17-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "1 Kings 19:19-21",
+          "title": "Elisha throws a goodbye feast",
+          "body": "Here discipleship becomes personal. One person calls another to follow. Elijah throws his cloak, a prophet's mark, over Elisha in the middle of a workday. Elisha doesn't just leave his plow. He kills the oxen, burns the equipment to cook them, and feeds the people. There is no going back to the old work, but the leaving is a celebration, not a grim loss. Then comes the part that's easy to miss: he \"served him.\" Elisha learns by staying close and helping.",
+          "passageText": "19 So he departed from there, and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he with the twelfth. Elijah went over to him, and put his mantle on him. 20 Elisha left the oxen, and ran after Elijah, and said, “Let me please kiss my father and my mother, and then I will follow you.” He said to him, “Go back again; for what have I done to you?” 21 He returned from following him, and took the yoke of oxen, and killed them, and boiled their meat with the instruments of the oxen, and gave to the people, and they ate. Then he arose, and went after Elijah, and served him.",
+          "translation": "WEB",
+          "group": "deeper:1 Kings 19:19-21"
+        },
+        {
+          "id": "2026-12-17-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Mark 8:34",
+          "text": "He called the multitude to himself with his disciples, and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.",
+          "translation": "WEB",
+          "group": "deeper:Mark 8:31-38"
+        },
+        {
+          "id": "2026-12-17-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Mark 8:31-38",
+          "title": "Following a Teacher toward a cross",
+          "body": "Now the path itself is shocking. Jesus says he must suffer, be rejected, die, and rise again. Peter can't accept it, and many of us wouldn't either. Then Jesus invites everyone, not only the twelve, to follow him on that same road: deny yourself, take up your cross. The paradox is also a promise. Life held tightly is lost. Life given for Jesus is kept. The road leads through the cross to resurrection, and the one you follow walks it first.",
+          "passageText": "31 He began to teach them that the Son of Man must suffer many things, and be rejected by the elders, the chief priests, and the scribes, and be killed, and after three days rise again. 32 He spoke to them openly. Peter took him, and began to rebuke him. 33 But he, turning around, and seeing his disciples, rebuked Peter, and said, “Get behind me, Satan! For you have in mind not the things of God, but the things of men.” 34 He called the multitude to himself with his disciples, and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me. 35 For whoever wants to save his life will lose it; and whoever will lose his life for my sake and the sake of the Good News will save it. 36 For what does it profit a man, to gain the whole world, and forfeit his life? 37 For what will a man give in exchange for his life? 38 For whoever will be ashamed of me and of my words in this adulterous and sinful generation, the Son of Man also will be ashamed of him, when he comes in his Father’s glory, with the holy angels.”",
+          "translation": "WEB",
+          "group": "deeper:Mark 8:31-38"
+        },
+        {
+          "id": "2026-12-17-deeper-quiz-8",
+          "ai": true,
+          "type": "quiz",
+          "question": "What does Mark 8 add to discipleship that the earlier passages do not?",
+          "choices": [
+            "Teaching God's words to your children",
+            "Leaving your old work to follow a teacher",
+            "Following a Teacher who must suffer, die, and rise",
+            "Loving God with all your heart"
+          ],
+          "answerIndex": 2,
+          "explanation": "Deuteronomy roots discipleship in love and everyday teaching, and Elisha leaves his work to follow Elijah. In Mark, the One being followed walks toward a cross and resurrection, and he calls his followers to walk that road with him.",
+          "group": "deeper:2026-12-17"
+        },
+        {
+          "id": "2026-12-17-deeper-reflect-9",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "What are you holding tightly right now that Jesus might be inviting you to trust him with?",
+          "group": "deeper:2026-12-17"
+        }
+      ]
+    }
+  ]
+}
