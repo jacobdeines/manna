@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "theme": "Grief and comfort",
+  "generatedAt": "2026-12-18T14:59:41.038Z",
+  "model": "claude-opus-5-5",
+  "translation": "WEB",
+  "cards": [
+    {
+      "id": "2026-12-18-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Acts 16:28",
+      "text": "But Paul cried with a loud voice, saying, “Don’t harm yourself, for we are all here!”",
+      "translation": "WEB",
+      "kicker": "A shout in the dark saves a life",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Acts 16:25-34",
+      "title": "Singing in the dark, then a rescue",
+      "body": "Paul and Silas have been beaten and locked up, yet at midnight they pray and sing. An earthquake opens every door. The jailer wakes, thinks every prisoner has escaped, and reaches for his sword. Paul stops him: \"We are all here.\" The man who kept them in chains now falls trembling before them and asks how to be saved. Before the night is over he has washed their wounds, been baptized with his household, and shared a joyful meal. A night that began in despair ends with food, faith and gladness.",
+      "passageText": "25 But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them. 26 Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened, and everyone’s bonds were loosened. 27 The jailer, being roused out of sleep and seeing the prison doors open, drew his sword and was about to kill himself, supposing that the prisoners had escaped. 28 But Paul cried with a loud voice, saying, “Don’t harm yourself, for we are all here!” 29 He called for lights, sprang in, fell down trembling before Paul and Silas, 30 brought them out, and said, “Sirs, what must I do to be saved?” 31 They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.” 32 They spoke the word of the Lord to him, and to all who were in his house. 33 He took them the same hour of the night, and washed their stripes, and was immediately baptized, he and all his household. 34 He brought them up into his house, and set food before them, and rejoiced greatly, with all his household, having believed in God.",
+      "translation": "WEB",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-verse-7",
+      "ai": false,
+      "type": "verse",
+      "ref": "James 2:16",
+      "text": "and one of you tells them, “Go in peace, be warmed and filled”; and yet you didn’t give them the things the body needs, what good is it?",
+      "translation": "WEB",
+      "kicker": "Kind words, empty hands",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-devotional-19",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Psalm 56:8-13",
+      "title": "God keeps every tear you cry",
+      "body": "\"You count my wanderings. You put my tears into your bottle.\" The psalmist writes as someone worn out, restless and afraid. And he pictures God doing something tender: noticing every sleepless step, gathering every tear, writing each one down.\n\nGrief can feel invisible. Other people move on. You may wonder if anyone still remembers what you lost. This psalm says God does. Your tears are not wasted or forgotten. He keeps them, like something precious.\n\nNotice that the comfort doesn't come from the pain ending first. It comes from knowing who is with him: \"I know this, that God is for me.\" Trust grows from there: \"I will not be afraid.\" The psalm ends with him walking \"before God in the light of the living.\" Sorrow is real, but it doesn't get the last word. The God who counts your tears is leading you toward the light.",
+      "application": "Name one grief honestly to God today, either out loud or on paper. Then read verse 9 slowly: \"I know this, that God is for me.\"",
+      "prayer": "Father, you see what others miss. You count my restless nights and keep every tear I have cried. Thank you that I am not forgotten. When grief feels heavy, remind me that you are for me. Steady my feet, quiet my fears, and lead me to walk before you in the light of the living. Through Jesus Christ, my Lord. Amen."
+    },
+    {
+      "id": "2026-12-18-explainer-8",
+      "ai": true,
+      "type": "explainer",
+      "ref": "James 2:14-18",
+      "title": "A blessing that leaves people cold",
+      "body": "James paints a scene you can picture. A fellow believer stands in front of you with no warm clothes and nothing to eat. You smile and say, \"Go in peace, be warmed and filled,\" and then you send them off with nothing. The words sound kind, but they warm no one. James says faith like that is dead. Real faith in God shows itself in what you do. This matters most when people are hurting. Comfort usually looks like a meal, a coat or an afternoon of your time.",
+      "passageText": "14 What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him? 15 And if a brother or sister is naked and in lack of daily food, 16 and one of you tells them, “Go in peace, be warmed and filled”; and yet you didn’t give them the things the body needs, what good is it? 17 Even so faith, if it has no works, is dead in itself. 18 Yes, a man will say, “You have faith, and I have works.” Show me your faith without works, and I by my works will show you my faith.",
+      "translation": "WEB",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-verse-13",
+      "ai": false,
+      "type": "verse",
+      "ref": "Psalms 56:8",
+      "text": "You count my wanderings. You put my tears into your bottle. Aren’t they in your book?",
+      "translation": "WEB",
+      "kicker": "God keeps track of every tear",
+      "group": "Psalm 56:8-13"
+    },
+    {
+      "id": "2026-12-18-explainer-14",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Psalm 56:8-13",
+      "title": "From counted tears to open light",
+      "body": "The psalmist is scared and on the run, but he doesn't pretend otherwise. He tells God, \"You count my wanderings.\" Every restless step has been seen. His tears aren't wasted. God keeps them, like something precious, and writes them down. Then the prayer turns: \"I know this, that God is for me.\" His fear doesn't vanish, but trust gets the last word. By the end he is already planning to give thanks. He pictures walking \"in the light of the living,\" fully alive before God.",
+      "passageText": "8 You count my wanderings. You put my tears into your bottle. Aren’t they in your book? 9 Then my enemies shall turn back in the day that I call. I know this, that God is for me. 10 In God, I will praise his word. In Yahweh, I will praise his word. 11 I have put my trust in God. I will not be afraid. What can man do to me? 12 Your vows are on me, God. I will give thank offerings to you. 13 For you have delivered my soul from death, and prevented my feet from falling, that I may walk before God in the light of the living.",
+      "translation": "WEB",
+      "group": "Psalm 56:8-13"
+    },
+    {
+      "id": "2026-12-18-voice-20",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "augustine-late",
+      "quote": "Late have I loved you, O Beauty ever ancient, ever new, late have I loved you!",
+      "author": "Augustine of Hippo",
+      "work": "Confessions, Book X.27",
+      "year": "c. 400",
+      "note": "Augustine's sorrow over lost years meets the same God who counts our wanderings in Psalm 56 and never stopped seeking us."
+    },
+    {
+      "id": "2026-12-18-quiz-3",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Acts 16:25-34",
+      "question": "What did the jailer do for Paul and Silas that same hour of the night?",
+      "choices": [
+        "Gave them money for travel",
+        "Washed their wounds",
+        "Wrote to the city officials",
+        "Moved them to a new cell"
+      ],
+      "answerIndex": 1,
+      "explanation": "Verse 33 says he \"washed their stripes,\" the wounds from their beating. Then he and his household were baptized.",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-context-4",
+      "ai": true,
+      "type": "context",
+      "ref": "Acts 16:25-34",
+      "title": "A jailer's life was on the line",
+      "body": "Philippi was a Roman colony, and its jailer answered personally for his prisoners. A guard who lost prisoners could face severe punishment. In Acts 12, the guards are executed after Peter escapes. That is why an open door felt like a death sentence to this man. It also explains why Paul's shout, \"we are all here,\" was such good news to him.",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-wordstudy-11",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "James 2:14-18",
+      "englishWord": "dead",
+      "original": "νεκρά",
+      "transliteration": "nekra (from nekros)",
+      "language": "Greek",
+      "strongs": "G3498",
+      "meaning": "dead, lifeless, a corpse",
+      "body": "James could have called this kind of faith weak or small. Instead he uses nekros, a strong word that can mean a corpse. A body might look whole, but if there is no breath, there is no life. James does not mean that good deeds earn God's favor. He means that living faith breathes, and you can see it move. When faith never reaches out to help anyone, something is missing at the root.",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-walk-21",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 3",
+      "title": "Stronger Than the Strong Man",
+      "summary": "Jesus heals a man's withered hand on the Sabbath. He is grieved by the hard hearts watching him, and they start plotting to kill him. Crowds pour in from far and wide. He picks twelve ordinary men to be with him and to be sent out. His own family thinks he's out of his mind, and scribes say his power comes from Satan. Jesus answers that he is the one who ties up the strong man. Then he calls everyone who does God's will his family.",
+      "keyVerse": {
+        "ref": "Mark 3:35",
+        "text": "For whoever does the will of God, the same is my brother, and my sister, and mother.”"
+      },
+      "takeaway": "Jesus is stronger than every power that binds you, and he welcomes you into his family.",
+      "progress": "Mark 3 of 16"
+    },
+    {
+      "id": "2026-12-18-reflect-12",
+      "ai": true,
+      "type": "reflect",
+      "ref": "James 2:14-18",
+      "prompt": "Who near you is hurting right now, and what is one practical thing you could do for them this week?",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-quiz-15",
+      "ai": true,
+      "type": "quiz",
+      "ref": "Psalm 56:8-13",
+      "question": "According to the psalm's heading, where was David when this psalm was written?",
+      "choices": [
+        "In Jerusalem's palace",
+        "Seized by Philistines in Gath",
+        "Hiding in Egypt",
+        "Exiled in Babylon"
+      ],
+      "answerIndex": 1,
+      "explanation": "The heading connects Psalm 56 to the time the Philistines seized David in Gath, a story told in 1 Samuel 21.",
+      "group": "Psalm 56:8-13"
+    },
+    {
+      "id": "2026-12-18-context-16",
+      "ai": true,
+      "type": "context",
+      "ref": "Psalm 56:8-13",
+      "title": "Written while trapped in enemy territory",
+      "body": "The heading of Psalm 56 links it to the time the Philistines seized David in Gath. In 1 Samuel 21, David runs from King Saul and ends up in Gath, the hometown of Goliath. He fears for his life and pretends to be insane so he can escape. This psalm gives us the prayer behind that desperate moment.",
+      "group": "Psalm 56:8-13"
+    },
+    {
+      "id": "2026-12-18-voice-22",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "augustine-tolle-lege",
+      "quote": "Take up and read; take up and read.",
+      "author": "Augustine of Hippo",
+      "work": "Confessions, Book VIII.12 (the child's voice in the garden)",
+      "year": "c. 400",
+      "note": "When grief leaves you without words, opening Scripture lets you borrow the psalmist's honest prayers until your own come back."
+    },
+    {
+      "id": "2026-12-18-wordstudy-5",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Acts 16:25-34",
+      "englishWord": "saved",
+      "original": "σῴζω",
+      "transliteration": "sōzō",
+      "language": "Greek",
+      "strongs": "G4982",
+      "meaning": "to rescue, keep safe, make whole",
+      "body": "This everyday Greek word could mean being rescued from danger, healed from sickness, or delivered by God. Minutes earlier the jailer had nearly ended his own life, so his question may have begun with simple survival. Paul and Silas answer with something deeper: rescue through trusting the Lord Jesus. The same word covers both body and whole person. God's rescue reaches the man who was ready to give up.",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-reflect-6",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Acts 16:25-34",
+      "prompt": "What feels like midnight for you right now? What would it be like to pray, or even sing, to God from inside it?",
+      "group": "Acts 16:25-34"
+    },
+    {
+      "id": "2026-12-18-quiz-9",
+      "ai": true,
+      "type": "quiz",
+      "ref": "James 2:14-18",
+      "question": "In James's example, what does the speaker say to the brother or sister in need?",
+      "choices": [
+        "\"The Lord will provide for you\"",
+        "\"Go in peace, be warmed and filled\"",
+        "\"I will pray for you tonight\"",
+        "\"Come back tomorrow\""
+      ],
+      "answerIndex": 1,
+      "explanation": "In verse 16 the speaker says, \"Go in peace, be warmed and filled,\" but gives nothing the body needs. James uses this to show how empty faith without works is.",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-voice-23",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "bunyan-down",
+      "quote": "He that is down needs fear no fall, he that is low, no pride; he that is humble ever shall have God to be his guide.",
+      "author": "John Bunyan",
+      "work": "The Pilgrim's Progress, Part II (the shepherd boy's song)",
+      "year": "1684",
+      "note": "Like Paul and Silas singing in a dark cell, Bunyan's shepherd boy shows that being brought low can be where God's guidance and comfort are closest."
+    },
+    {
+      "id": "2026-12-18-context-10",
+      "ai": true,
+      "type": "context",
+      "ref": "James 2:14-18",
+      "title": "This writer once doubted his brother",
+      "body": "Christian tradition has long held that this letter comes from James, the brother of Jesus. The Gospel of John says Jesus' brothers did not believe in him at first (John 7:5). Paul says the risen Jesus appeared to James (1 Corinthians 15:7). Later James became a leader of the church in Jerusalem (Acts 15; Galatians 1:19). The plain, practical faith in this letter comes from someone whose own life was turned around.",
+      "group": "James 2:14-18"
+    },
+    {
+      "id": "2026-12-18-wordstudy-17",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Psalm 56:8-13",
+      "englishWord": "bottle",
+      "original": "נֹאד",
+      "transliteration": "nod",
+      "language": "Hebrew",
+      "strongs": "H4997",
+      "meaning": "a skin container for liquids",
+      "body": "This \"bottle\" was a container made from animal skin. People used it to carry water, milk or wine, the things worth keeping. In the same verse, the Hebrew word for \"wanderings\" sounds almost the same. Your nod (wandering) goes into God's nod (bottle). With that wordplay, the psalmist pictures God collecting his tears as carefully as someone saves something valuable. Nothing he has gone through is lost or forgotten.",
+      "group": "Psalm 56:8-13"
+    },
+    {
+      "id": "2026-12-18-reflect-18",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Psalm 56:8-13",
+      "prompt": "What sorrow have you kept to yourself that you could tell God about, knowing he has already counted every tear?",
+      "group": "Psalm 56:8-13"
+    }
+  ]
+}

@@ -11,7 +11,13 @@
     "Mark 8:31-38": "2026-12-17",
     "Matthew 5:13-16": "2026-12-17",
     "Ruth 1:15-18": "2026-12-17",
-    "John 1:35-42": "2026-12-17"
+    "John 1:35-42": "2026-12-17",
+    "Psalm 42:1-5": "2026-12-18",
+    "Isaiah 61:1-3": "2026-12-18",
+    "John 11:32-36": "2026-12-18",
+    "Acts 16:25-34": "2026-12-18",
+    "James 2:14-18": "2026-12-18",
+    "Psalm 56:8-13": "2026-12-18"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -19,15 +25,19 @@
     "watts-survey": "2026-12-16",
     "lawrence-kitchen": "2026-12-17",
     "luther-fortress": "2026-12-17",
-    "augustine-restless": "2026-12-17"
+    "augustine-restless": "2026-12-17",
+    "augustine-late": "2026-12-18",
+    "augustine-tolle-lege": "2026-12-18",
+    "bunyan-down": "2026-12-18"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
-    "Discipleship": "2026-12-17"
+    "Discipleship": "2026-12-17",
+    "Grief and comfort": "2026-12-18"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 3
+    "chapter": 4
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -45,7 +55,15 @@
     "This lamp would fit in your hand (Matthew 5:13-16)",
     "Through the Roof to Forgiveness (Mark 2)",
     "Peter's new name means rock (John 1:35-42)",
-    "An outsider in the family line of kings (Ruth 1:15-18)"
+    "An outsider in the family line of kings (Ruth 1:15-18)",
+    "Singing in the dark, then a rescue (Acts 16:25-34)",
+    "God keeps every tear you cry (Psalm 56:8-13)",
+    "A blessing that leaves people cold (James 2:14-18)",
+    "From counted tears to open light (Psalm 56:8-13)",
+    "A jailer's life was on the line (Acts 16:25-34)",
+    "Stronger Than the Strong Man (Mark 3)",
+    "Written while trapped in enemy territory (Psalm 56:8-13)",
+    "This writer once doubted his brother (James 2:14-18)"
   ],
-  "lastGenerated": "2026-12-17"
+  "lastGenerated": "2026-12-18"
 }

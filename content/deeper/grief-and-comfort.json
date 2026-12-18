@@ -1,0 +1,104 @@
+{
+  "theme": "Grief and comfort",
+  "slug": "grief-and-comfort",
+  "updatedAt": "2026-12-18T15:00:16.728Z",
+  "sets": [
+    {
+      "date": "2026-12-18",
+      "cards": [
+        {
+          "id": "2026-12-18-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Psalm 42:1-5 · Isaiah 61:1-3 · John 11:32-36",
+          "title": "God meets you inside your sorrow",
+          "body": "Scripture never asks you to hide your grief. In the Psalms, sorrow is spoken out loud, straight to God, even when he feels far away. The prophets go further. God promises to send someone anointed by his Spirit to bind up broken hearts and trade mourning for joy. In the Gospels, that promise has a face. Jesus stands near his friend's grave and weeps, sharing the grief he came to undo. Across the whole story, comfort is not a quick fix or a denial of loss. It is God's presence with you in the sorrow, and his promise that sorrow will not have the last word.",
+          "group": "deeper:2026-12-18"
+        },
+        {
+          "id": "2026-12-18-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Psalms 42:5",
+          "text": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
+          "translation": "WEB",
+          "group": "deeper:Psalm 42:1-5"
+        },
+        {
+          "id": "2026-12-18-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Psalm 42:1-5",
+          "title": "Talking back to your own soul",
+          "body": "Here grief is not tidied up. The psalmist says tears have been his food day and night. Others mock him: \"Where is your God?\" He remembers better days, when he led crowds to worship. Then he does something striking. He speaks to his own soul: \"Why are you in despair?\" He doesn't deny the pain, but he points himself toward hope. This psalm lets you be honest, and it shows you how to steer your heart back toward God.",
+          "passageText": "1 As the deer pants for the water brooks, so my soul pants after you, God. 2 My soul thirsts for God, for the living God. When shall I come and appear before God? 3 My tears have been my food day and night, while they continually ask me, “Where is your God?” 4 These things I remember, and pour out my soul within me, how I used to go with the crowd, and led them to God’s house, with the voice of joy and praise, a multitude keeping a holy day. 5 Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
+          "translation": "WEB",
+          "group": "deeper:Psalm 42:1-5"
+        },
+        {
+          "id": "2026-12-18-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 61:3",
+          "text": "to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Yahweh, that he may be glorified.",
+          "translation": "WEB",
+          "group": "deeper:Isaiah 61:1-3"
+        },
+        {
+          "id": "2026-12-18-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 61:1-3",
+          "title": "Ashes traded for a garland",
+          "body": "Isaiah adds a promise and a person. Someone anointed by God's Spirit is sent to bind up the brokenhearted, like bandaging a wound. Comfort here is an exchange. You get a garland for ashes, the oil of joy for mourning, and praise for a heavy spirit. Ashes were a sign of mourning, and a garland was worn to celebrate. Mourners become \"trees of righteousness,\" planted by God. In Luke 4, Jesus reads this passage aloud and says it is fulfilled.",
+          "passageText": "1 The Lord Yahweh’s Spirit is on me; because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives, and release to those who are bound; 2 to proclaim the year of Yahweh’s favor, and the day of vengeance of our God; to comfort all who mourn; 3 to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Yahweh, that he may be glorified.",
+          "translation": "WEB",
+          "group": "deeper:Isaiah 61:1-3"
+        },
+        {
+          "id": "2026-12-18-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "John 11:35",
+          "text": "Jesus wept.",
+          "translation": "WEB",
+          "group": "deeper:John 11:32-36"
+        },
+        {
+          "id": "2026-12-18-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "John 11:32-36",
+          "title": "The Son of God in tears",
+          "body": "Mary brings Jesus her hardest sentence: \"If you would have been here, my brother wouldn't have died.\" He doesn't correct her. He is troubled, groans in spirit, and asks to see the grave. Then: \"Jesus wept.\" He was about to raise Lazarus, yet he still cried. Here comfort doesn't start with an explanation. It starts with God the Son stepping into your sorrow and feeling it with you, before he defeats death.",
+          "passageText": "32 Therefore when Mary came to where Jesus was, and saw him, she fell down at his feet, saying to him, “Lord, if you would have been here, my brother wouldn’t have died.” 33 When Jesus therefore saw her weeping, and the Jews weeping who came with her, he groaned in the spirit, and was troubled, 34 and said, “Where have you laid him?” They told him, “Lord, come and see.” 35 Jesus wept. 36 The Jews therefore said, “See how much affection he had for him!”",
+          "translation": "WEB",
+          "group": "deeper:John 11:32-36"
+        },
+        {
+          "id": "2026-12-18-deeper-quiz-8",
+          "ai": true,
+          "type": "quiz",
+          "question": "How does comfort become more personal across these three passages?",
+          "choices": [
+            "Grief is gradually replaced by stronger rules",
+            "From crying out to God, to a promised comforter, to Jesus weeping in person",
+            "From public mourning to keeping grief private",
+            "From God's presence to a focus on self-help"
+          ],
+          "answerIndex": 1,
+          "explanation": "The psalmist pours out his grief to God. Isaiah promises an anointed one who will comfort mourners. In John, Jesus himself stands with the grieving and weeps.",
+          "group": "deeper:2026-12-18"
+        },
+        {
+          "id": "2026-12-18-deeper-reflect-9",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "What grief are you carrying that you haven't yet said out loud to God?",
+          "group": "deeper:2026-12-18"
+        }
+      ]
+    }
+  ]
+}

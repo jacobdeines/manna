@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T15:04:53.997Z",
+  "updatedAt": "2026-12-18T15:00:16.731Z",
   "themes": [
+    {
+      "theme": "Grief and comfort",
+      "slug": "grief-and-comfort",
+      "dates": [
+        "2026-12-18"
+      ],
+      "cardCount": 23,
+      "deeperCount": 9
+    },
     {
       "theme": "Discipleship",
       "slug": "discipleship",
