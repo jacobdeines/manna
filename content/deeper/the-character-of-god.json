@@ -1,0 +1,104 @@
+{
+  "theme": "The character of God",
+  "slug": "the-character-of-god",
+  "updatedAt": "2026-12-19T14:07:33.688Z",
+  "sets": [
+    {
+      "date": "2026-12-19",
+      "cards": [
+        {
+          "id": "2026-12-19-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Exodus 34:4-9 · Psalm 103:8-14 · Isaiah 6:1-8",
+          "title": "Who God Says He Is",
+          "body": "At Sinai, God tells Moses who he is in his own words. He is merciful, gracious, slow to anger, full of faithful love, and also just. That self-portrait becomes a kind of creed for Israel. Psalms pray it back to him, and prophets lean on it. Psalm 103 turns it into a father's tenderness. Isaiah's vision adds a dazzling holiness that leaves a man undone, then cleansed. The New Testament says this same God has come close in Jesus. In him, mercy and holiness meet in one person, and at his cross sin is taken seriously and fully forgiven. God's character never changes across Scripture. We just see it more fully.",
+          "group": "deeper:2026-12-19"
+        },
+        {
+          "id": "2026-12-19-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Exodus 34:6",
+          "text": "Yahweh passed by before him, and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth,",
+          "translation": "WEB",
+          "group": "deeper:Exodus 34:4-9"
+        },
+        {
+          "id": "2026-12-19-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Exodus 34:4-9",
+          "title": "God Describes Himself After a Failure",
+          "body": "This scene comes right after Israel worshiped a golden calf. You might expect God to walk away. Instead he comes down and tells Moses his name, and mercy comes first: gracious, slow to anger, full of loving kindness. That phrase translates the Hebrew word hesed, a loyal love that keeps its promises. Still, God does not pretend sin is harmless. Its effects ripple through families. Moses takes God's own words and turns them into a prayer: stay with us, forgive us, keep us as yours.",
+          "passageText": "4 He chiseled two tablets of stone like the first; and Moses rose up early in the morning, and went up to Mount Sinai, as Yahweh had commanded him, and took in his hand two stone tablets. 5 Yahweh descended in the cloud, and stood with him there, and proclaimed Yahweh’s name. 6 Yahweh passed by before him, and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth, 7 keeping loving kindness for thousands, forgiving iniquity and disobedience and sin; and who will by no means clear the guilty, visiting the iniquity of the fathers on the children, and on the children’s children, on the third and on the fourth generation.” 8 Moses hurried and bowed his head toward the earth, and worshiped. 9 He said, “If now I have found favor in your sight, Lord, please let the Lord go among us; although this is a stiff-necked people; pardon our iniquity and our sin, and take us for your inheritance.”",
+          "translation": "WEB",
+          "group": "deeper:Exodus 34:4-9"
+        },
+        {
+          "id": "2026-12-19-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Psalms 103:13",
+          "text": "Like a father has compassion on his children, so Yahweh has compassion on those who fear him.",
+          "translation": "WEB",
+          "group": "deeper:Psalm 103:8-14"
+        },
+        {
+          "id": "2026-12-19-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Psalm 103:8-14",
+          "title": "Mercy That Remembers You Are Dust",
+          "body": "This psalm repeats the description from Sinai almost word for word. Then it shows what that mercy feels like from the inside. God does not deal with you as your sins deserve. He removes your guilt as far as the east is from the west, a distance no one can measure. He is like a father who remembers his children are dust: fragile, limited, easily worn out. His mercy is not naive. He shows it knowing exactly how you are made.",
+          "passageText": "8 Yahweh is merciful and gracious, slow to anger, and abundant in loving kindness. 9 He will not always accuse; neither will he stay angry forever. 10 He has not dealt with us according to our sins, nor repaid us for our iniquities. 11 For as the heavens are high above the earth, so great is his loving kindness toward those who fear him. 12 As far as the east is from the west, so far has he removed our transgressions from us. 13 Like a father has compassion on his children, so Yahweh has compassion on those who fear him. 14 For he knows how we are made. He remembers that we are dust.",
+          "translation": "WEB",
+          "group": "deeper:Psalm 103:8-14"
+        },
+        {
+          "id": "2026-12-19-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 6:3",
+          "text": "One called to another, and said, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!”",
+          "translation": "WEB",
+          "group": "deeper:Isaiah 6:1-8"
+        },
+        {
+          "id": "2026-12-19-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 6:1-8",
+          "title": "Holy, Then Near, Then Sending",
+          "body": "Here the focus shifts to holiness. \"Holy\" means set apart, completely other, pure beyond comparison. The seraphim call it out three times, and even they cover their faces. Isaiah doesn't respond with wonder at first. He collapses, seeing how unclean he is. Yet the holy God does not destroy him. A coal from the altar touches his lips, and his sin is taken away. Then grace becomes a calling. God asks who will go, and the forgiven man answers, \"Send me!\"",
+          "passageText": "1 In the year that king Uzziah died, I saw the Lord sitting on a throne, high and lifted up; and his train filled the temple. 2 Above him stood the seraphim. Each one had six wings. With two he covered his face. With two he covered his feet. With two he flew. 3 One called to another, and said, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” 4 The foundations of the thresholds shook at the voice of him who called, and the house was filled with smoke. 5 Then I said, “Woe is me! For I am undone, because I am a man of unclean lips, and I dwell among a people of unclean lips: for my eyes have seen the King, Yahweh of Armies!” 6 Then one of the seraphim flew to me, having a live coal in his hand, which he had taken with the tongs from off the altar. 7 He touched my mouth with it, and said, “Behold, this has touched your lips; and your iniquity is taken away, and your sin forgiven.” 8 I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+          "translation": "WEB",
+          "group": "deeper:Isaiah 6:1-8"
+        },
+        {
+          "id": "2026-12-19-deeper-quiz-8",
+          "ai": true,
+          "type": "quiz",
+          "question": "How does Psalm 103 build on what God said about himself in Exodus 34?",
+          "choices": [
+            "It repeats God's self-description and adds a father's compassion",
+            "It replaces mercy with a focus on judgment",
+            "It describes a vision of God's throne",
+            "It says God no longer cares about sin"
+          ],
+          "answerIndex": 0,
+          "explanation": "Psalm 103:8 echoes Exodus 34:6 almost word for word. Then it compares God's mercy to a father's compassion for children who are dust.",
+          "group": "deeper:2026-12-19"
+        },
+        {
+          "id": "2026-12-19-deeper-reflect-9",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "Which side of God's character do you find harder to believe right now: his holiness or his tender mercy toward you? Why?",
+          "group": "deeper:2026-12-19"
+        }
+      ]
+    }
+  ]
+}

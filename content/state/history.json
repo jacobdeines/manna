@@ -17,7 +17,13 @@
     "John 11:32-36": "2026-12-18",
     "Acts 16:25-34": "2026-12-18",
     "James 2:14-18": "2026-12-18",
-    "Psalm 56:8-13": "2026-12-18"
+    "Psalm 56:8-13": "2026-12-18",
+    "Exodus 34:4-9": "2026-12-19",
+    "Psalm 103:8-14": "2026-12-19",
+    "Isaiah 6:1-8": "2026-12-19",
+    "Psalm 42": "2026-12-19",
+    "Hosea 11:1-4": "2026-12-19",
+    "Micah 7:18-20": "2026-12-19"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -28,16 +34,20 @@
     "augustine-restless": "2026-12-17",
     "augustine-late": "2026-12-18",
     "augustine-tolle-lege": "2026-12-18",
-    "bunyan-down": "2026-12-18"
+    "bunyan-down": "2026-12-18",
+    "calvin-two-parts": "2026-12-19",
+    "athanasius-incarnation": "2026-12-19",
+    "kempis-proposes": "2026-12-19"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
     "Discipleship": "2026-12-17",
-    "Grief and comfort": "2026-12-18"
+    "Grief and comfort": "2026-12-18",
+    "The character of God": "2026-12-19"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 4
+    "chapter": 5
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -63,7 +73,15 @@
     "A jailer's life was on the line (Acts 16:25-34)",
     "Stronger Than the Strong Man (Mark 3)",
     "Written while trapped in enemy territory (Psalm 56:8-13)",
-    "This writer once doubted his brother (James 2:14-18)"
+    "This writer once doubted his brother (James 2:14-18)",
+    "Talking back to your own soul (Psalm 42)",
+    "The God who bends down to feed (Hosea 11:1-4)",
+    "A parent remembers a wandering child (Hosea 11:1-4)",
+    "A book of warnings ends in wonder (Micah 7:18-20)",
+    "Two psalms that may be one song (Psalm 42)",
+    "Seeds, Soil, and a Silenced Storm (Mark 4)",
+    "The prophet's name asks this question (Micah 7:18-20)",
+    "Matthew saw Jesus in this verse (Hosea 11:1-4)"
   ],
-  "lastGenerated": "2026-12-18"
+  "lastGenerated": "2026-12-19"
 }

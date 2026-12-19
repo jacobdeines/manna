@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T15:00:16.731Z",
+  "updatedAt": "2026-12-19T14:07:33.690Z",
   "themes": [
+    {
+      "theme": "The character of God",
+      "slug": "the-character-of-god",
+      "dates": [
+        "2026-12-19"
+      ],
+      "cardCount": 23,
+      "deeperCount": 9
+    },
     {
       "theme": "Grief and comfort",
       "slug": "grief-and-comfort",
