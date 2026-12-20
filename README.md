@@ -9,7 +9,7 @@ manna/
 ├── app/          Expo (React Native) app: Android, iOS and web from one codebase
 ├── generator/    Nightly content generator (Node + Claude API)
 ├── content/      Published packs: index.json, themes.json, packs/<date>.json, deeper/<topic>.json, state/history.json
-└── .github/workflows/daily-pack.yml   Runs the generator every night and commits the pack
+└── .github/workflows/daily-pack.yml   Runs the generator every other night and commits the pack
 ```
 
 ## How the content works
@@ -57,7 +57,7 @@ Each night the generator builds one **pack** (about 25 cards):
    - **With the Claude API (if you publish the app for other people):** set `"backend": "api"` in `generator/config.json`, save a Console API key as `ANTHROPIC_API_KEY`, and pass it to the "Generate" step in `.github/workflows/daily-pack.yml` instead of the token. Anthropic's terms reserve subscription sign-in for your own use; products serving other people should use an API key.
 3. Set `expo.extra.contentBaseUrl` in `app/app.json` to
    `https://raw.githubusercontent.com/<your-user>/<repo>/main/content`.
-4. Run the workflow once by hand (**Actions → Daily manna → Run workflow**). After that it runs every night at 08:15 UTC.
+4. Run the workflow once by hand (**Actions → Daily manna → Run workflow**). After that it makes a new pack every other night at 08:15 UTC. Change `EVERY_N_DAYS` in the workflow to change how often (1 = every night); a manual run always makes a pack.
 
 Generate locally instead:
 
