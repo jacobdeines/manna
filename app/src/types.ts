@@ -8,6 +8,10 @@ interface CardBase {
   group?: string;
   /** Replaces the card type's usual label (e.g. "Across Scripture" instead of "Did you know"). */
   label?: string;
+  /** The card's theme, when a pack covers more than one. Falls back to the pack's theme. */
+  theme?: string;
+  /** "YYYY-MM-DD": the app keeps the card back until this local date (packs spread over days). */
+  release?: string;
 }
 
 export interface VerseCard extends CardBase {
@@ -104,7 +108,10 @@ export type Card =
 export interface Pack {
   version: 1;
   date: string;
+  /** Display name for the whole pack; with several themes, they joined ("Rest & Prayer"). */
   theme: string;
+  /** Every theme in the pack (newer packs). Each card names its own in `theme`. */
+  themes?: string[];
   generatedAt: string;
   model: string;
   translation: string;
@@ -113,7 +120,7 @@ export interface Pack {
 
 export interface PackIndex {
   updatedAt: string;
-  packs: { date: string; theme: string; cardCount: number }[];
+  packs: { date: string; theme: string; themes?: string[]; cardCount: number }[];
 }
 
 /** Extra cards for one theme, shown only in that topic's feed (deeper/<slug>.json). */
@@ -135,6 +142,8 @@ export interface ThemeIndex {
     dates: string[];
     cardCount: number;
     deeperCount: number;
+    /** Card id prefixes for this theme's cards (to count what a reader has seen). */
+    idPrefixes?: string[];
   }[];
 }
 

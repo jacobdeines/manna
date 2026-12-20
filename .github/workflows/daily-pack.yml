@@ -3,10 +3,16 @@ name: Daily manna
 on:
   schedule:
     - cron: "15 8 * * *" # 08:15 UTC, about 3:15 AM US Eastern; see EVERY_N_DAYS
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Test run: make tomorrow's pack in a scratch copy and attach it to the run, without publishing"
+        type: boolean
+        default: false
 
 env:
   # Make a new pack every N days (1 = every day). A manual run always makes one.
+  # The generator also reads this: each pack releases part of itself on each of those days.
   EVERY_N_DAYS: 2
 
 permissions:
@@ -56,14 +62,30 @@ jobs:
       # (token from `claude setup-token`). To bill the Claude API instead, set
       # "backend": "api" in generator/config.json and pass ANTHROPIC_API_KEY here.
       - name: Generate today's pack
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run == 'true' && !inputs.test
         working-directory: generator
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: npm run generate
 
+      - name: Generate a test pack (not published)
+        if: steps.gate.outputs.run == 'true' && inputs.test
+        working-directory: generator
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          cp -r ../content "$RUNNER_TEMP/test-content"
+          npm run generate -- --content-dir "$RUNNER_TEMP/test-content" --date "$(date -u -d tomorrow +%F)" --force
+
+      - name: Attach the test pack to the run
+        if: steps.gate.outputs.run == 'true' && inputs.test
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-content
+          path: ${{ runner.temp }}/test-content
+
       - name: Commit the new pack
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.run == 'true' && !inputs.test
         run: |
           git config user.name "manna-bot"
           git config user.email "manna-bot@users.noreply.github.com"

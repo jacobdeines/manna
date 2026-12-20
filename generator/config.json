@@ -4,9 +4,15 @@
   "backend": "claude-code",
   "translation": "web",
   "tradition": "historic, creedal Christianity (Apostles' and Nicene Creeds), written from a broadly Protestant / evangelical perspective that is respectful of the wider church",
-  "catalogPassagesPerDay": 2,
-  "aiSuggestedPassagesPerDay": 1,
-  "voicesPerDay": 3,
+  "themesPerPack": 2,
+  "catalogPassagesPerTheme": 1,
+  "aiSuggestedPassagesPerTheme": 1,
+  "extrasPerPassage": [
+    2,
+    1
+  ],
+  "releaseOverDays": 2,
+  "voicesPerDay": 2,
   "cooldownDays": {
     "passage": 90,
     "voice": 45,
@@ -14,11 +20,15 @@
   },
   "chapterWalk": {
     "enabled": true,
-    "start": { "book": "Mark", "chapter": 1 }
+    "start": {
+      "book": "Mark",
+      "chapter": 1
+    }
   },
   "deeper": {
     "enabled": true,
-    "passages": 3
+    "passages": 3,
+    "themesPerPack": 1
   },
   "recentTitlesForPrompt": 40,
   "packsInIndex": 60

@@ -20,7 +20,7 @@ export interface ModelSettings {
   backend: Backend;
 }
 
-export const PassageCards = z.object({
+const passageCore = {
   spotlightVerse: z
     .string()
     .describe('The single most striking verse to show on its own, as "chapter:verse" from the bracketed labels'),
@@ -29,6 +29,10 @@ export const PassageCards = z.object({
     title: z.string().describe("At most 8 words"),
     body: z.string().describe("60-110 words: what is happening in the passage and what it means"),
   }),
+};
+
+/** Optional cards for a passage; each pack rotates which ones a passage gets. */
+const passageExtras = {
   context: z.object({
     title: z.string().describe('A "did you know" headline, at most 8 words'),
     body: z.string().describe("40-80 words of well-established historical, cultural or literary background"),
@@ -43,14 +47,33 @@ export const PassageCards = z.object({
     body: z.string().describe("40-80 words on why this word matters here"),
   }),
   quiz: z.object({
-    question: z.string().describe("Answerable from the passage or the context card"),
+    question: z.string().describe("Answerable from the passage or the explainer"),
     choices: z.array(z.string()).describe("Exactly 4 short choices"),
     answerIndex: z.number().int().describe("0-based index of the correct choice"),
     explanation: z.string().describe("1-2 sentences"),
   }),
   reflect: z.string().describe("One honest, personal reflection question, at most 25 words"),
-});
-export type PassageCards = z.infer<typeof PassageCards>;
+};
+export type PassageExtra = keyof typeof passageExtras;
+export const PASSAGE_EXTRAS = Object.keys(passageExtras) as PassageExtra[];
+
+const extraNames: Record<PassageExtra, string> = {
+  context: "a background card (historical, cultural or literary)",
+  wordStudy: "a word study on one Hebrew, Aramaic or Greek word",
+  quiz: "a quick quiz question",
+  reflect: "a reflection question",
+};
+
+/** Schema for one passage's cards: the core cards plus the extras asked for. */
+export function passageSchema(extras: PassageExtra[]) {
+  return z.object({
+    ...passageCore,
+    ...Object.fromEntries(extras.map((e) => [e, passageExtras[e]])),
+  });
+}
+const AllPassageCards = z.object({ ...passageCore, ...passageExtras });
+export type PassageCards = z.infer<z.ZodObject<typeof passageCore>> &
+  Partial<Omit<z.infer<typeof AllPassageCards>, keyof typeof passageCore>>;
 
 export const DayCards = z.object({
   devotional: z.object({
@@ -61,8 +84,14 @@ export const DayCards = z.object({
     prayer: z.string().describe("40-70 words, addressed to God"),
   }),
   voiceNotes: z
-    .array(z.object({ id: z.string(), note: z.string().describe("One sentence; do not restate the quote") }))
-    .describe("One entry per quote supplied, connecting it to today's theme or passages"),
+    .array(
+      z.object({
+        id: z.string(),
+        theme: z.string().describe("The one of today's themes this quote fits best, exactly as given"),
+        note: z.string().describe("One sentence; do not restate the quote"),
+      }),
+    )
+    .describe("One entry per quote supplied, connecting it to its theme or to today's passages"),
 });
 export type DayCards = z.infer<typeof DayCards>;
 
@@ -226,9 +255,11 @@ export class ContentWriter {
     translation: string;
     numberedText: string;
     recentTitles: string[];
+    extras: PassageExtra[];
   }): Promise<PassageCards> {
+    const wanted = ["a spotlight verse with a short kicker", "an explainer", ...args.extras.map((e) => extraNames[e])];
     return this.ask(
-      PassageCards,
+      passageSchema(args.extras),
       `Today's theme: ${args.theme}
 
 Passage: ${args.ref} (${args.translation})
@@ -239,19 +270,19 @@ ${args.numberedText}
 Recently used titles and angles (do not repeat):
 ${args.recentTitles.map((t) => `- ${t}`).join("\n") || "- (none yet)"}
 
-Write the cards for this passage. Let the passage speak on its own terms; connect it to today's theme only where that connection is natural.`,
-    );
+Write these cards for this passage: ${wanted.join(", ")}. Let the passage speak on its own terms; connect it to the theme only where that connection is natural.`,
+    ) as Promise<PassageCards>;
   }
 
   dayCards(args: {
-    theme: string;
+    themes: string[];
     passages: { ref: string; text: string }[];
     voices: { id: string; quote: string; author: string; work: string }[];
     recentTitles: string[];
   }): Promise<DayCards> {
     return this.ask(
       DayCards,
-      `Today's theme: ${args.theme}
+      `Today's themes: ${args.themes.join("; ")}
 
 Today's passages:
 ${args.passages.map((p) => `<passage ref="${p.ref}">\n${p.text}\n</passage>`).join("\n")}
@@ -262,7 +293,7 @@ ${args.voices.map((v) => `- id=${v.id}: "${v.quote}" (${v.author}, ${v.work})`).
 Recently used titles and angles (do not repeat):
 ${args.recentTitles.map((t) => `- ${t}`).join("\n") || "- (none yet)"}
 
-Write today's devotional, built on one of today's passages, and a one-sentence note for each quote.`,
+Write today's devotional, built on one of today's passages, and a one-sentence note for each quote, naming the theme it fits best.`,
     );
   }
 

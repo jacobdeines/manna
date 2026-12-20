@@ -14,7 +14,11 @@ manna/
 
 ## How the content works
 
-Each night the generator builds one **pack** (about 25 cards):
+Every other night the generator builds one **pack**: two themes, each with two passages (one from the catalog, one suggested by Claude). Every passage gets its key verse and the passage with an explainer, plus one or two rotating extras (background, word study, quiz or reflection). Add a devotional, two quotes and the day's chapter-walk stop, and a pack is about 18 cards.
+
+**Spread over two days.** The pack releases half of itself the morning it's made and the rest the next morning (one passage from each theme per day), so something new turns up every day. Each card's `release` date controls this; the split follows `EVERY_N_DAYS` in the workflow.
+
+Where each card comes from:
 
 | Card | Source |
 |---|---|
@@ -24,15 +28,15 @@ Each night the generator builds one **pack** (about 25 cards):
 
 **Avoiding repeats.** `content/state/history.json` records when each theme, passage and quote was last used. Each one has a cooldown (`generator/config.json → cooldownDays`). Items off cooldown are picked first (never-used ones before the rest); when everything is on cooldown, the least recently used come back first, so the library cycles around on its own. With the defaults:
 
-- 60 themes, each at most once a month.
-- About 190 catalog passages, 2 per day, so the catalog cycles roughly every 3 months.
-- 1 extra passage per day suggested by Claude for the theme. It's checked against the real text and the cooldown list, which keeps the pool growing beyond the catalog.
+- 60 themes, each at most once a month; at two themes every other day, a theme comes back about every two months.
+- About 190 catalog passages, 2 per pack, so the catalog cycles in about 6 months (and the 90-day passage cooldown always holds).
+- 1 extra passage per theme suggested by Claude. It's checked against the real text and the cooldown list, which keeps the pool growing beyond the catalog.
 - A chapter-a-day walk (starting in Mark by default) that wraps from Revelation 22 back to Genesis 1, about 3¼ years per lap.
 - The last 40 titles are passed to the model so it doesn't reuse an angle.
 
-**How the feed is ordered.** The app shows the newest pack first, complete and in order. After it comes an endless mix of passage groups from earlier days: unread ones first, recent days slightly favored, and topics taking turns. A card's topic chip, or the Topics screen (stacked-cards icon, top right), opens one topic's own feed.
+**How the feed is ordered.** There are no day headers: the feed is one endless scroll. It opens on the first card you haven't read. New passage runs come first (marked with a small **New** tag), woven together so topics take turns, then older unread ones, recent days slightly favored. Quotes, chapter-walk stops and single verses sit between passage runs as short breaks. When everything is read, the feed keeps going with what you've gone longest without seeing, marked **From earlier**, plus single verses drawn from passages you've read. A card's topic chip, or the Topics screen (stacked-cards icon, top right), opens one topic's own feed.
 
-**Going deeper.** Each night the generator also writes 6–10 "go deeper" cards for the day's theme into `content/deeper/<topic>.json`: a few passages that trace the theme from the Old Testament to the New, with an overview, a quiz and a reflection. They appear only in that topic's feed, and each time the theme comes back (about every two months) the file gains a new set. `content/themes.json` lists every theme with every day it came up, so a topic's feed can reach its whole history, not just the last 60 days in `index.json`. Turn this off with `deeper.enabled` in `generator/config.json`.
+**Going deeper.** Each run the generator also writes 6–10 "go deeper" cards for one of the pack's themes (the one with fewer sets so far; `deeper.themesPerPack` in `config.json`) into `content/deeper/<topic>.json`: a few passages that trace the theme from the Old Testament to the New, with an overview, a quiz and a reflection. They appear only in that topic's feed, and each time the theme comes back (about every two months) the file gains a new set. `content/themes.json` lists every theme with every day it came up, so a topic's feed can reach its whole history, not just the last 60 days in `index.json`. Turn this off with `deeper.enabled` in `generator/config.json`.
 
 **Theological guardrails** live in the system prompt in `generator/src/claude.ts` and the `tradition` setting in `config.json`. They tell the model to stay within historic creedal orthodoxy, avoid taking sides on intra-Christian debates, never invent quotes or verses, and only state well-established scholarship. Edit `tradition` to match your church background.
 
