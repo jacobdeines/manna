@@ -3,7 +3,7 @@
 // 1. Picks a theme, passages, historic quotes and the next chapter of the Bible walk,
 //    skipping anything still on cooldown (see rotation.ts).
 // 2. Fetches the real scripture text (bible-api.com).
-// 3. Asks Claude for explainers, background, word studies, quizzes and a devotional.
+// 3. Asks Claude for explainers, background, word studies, reflections and a devotional.
 // 4. Writes content/packs/<date>.json, updates content/index.json and content/state/history.json.
 
 import fs from "node:fs";
@@ -47,7 +47,7 @@ const config = readJson<{
   themesPerPack?: number;
   catalogPassagesPerTheme?: number;
   aiSuggestedPassagesPerTheme?: number;
-  /** Extra cards per passage (quiz, background, word study, reflection), cycling: [2, 1] alternates. */
+  /** Extra cards per passage (background, word study, reflection), cycling: [2, 1] alternates. */
   extrasPerPassage?: number[];
   /** Days a pack is spread over when EVERY_N_DAYS isn't set (the workflow sets it). */
   releaseOverDays?: number;
@@ -95,7 +95,6 @@ class DryRunWriter {
         meaning: "word, message",
         body: "Placeholder word study (dry run).",
       },
-      quiz: { question: "Placeholder question?", choices: ["A", "B", "C", "D"], answerIndex: 0, explanation: "Dry run." },
       reflect: "Placeholder reflection question?",
     };
   }
@@ -132,7 +131,6 @@ class DryRunWriter {
         title: `What ${p.ref} adds`,
         body: "Placeholder (dry run).",
       })),
-      quiz: { question: "Placeholder deeper question?", choices: ["A", "B", "C", "D"], answerIndex: 1, explanation: "Dry run." },
       reflect: "Placeholder deeper reflection?",
     };
   }
@@ -162,7 +160,7 @@ const sameRef = (a: string, b: string) => a.trim().toLowerCase() === b.trim().to
 
 /**
  * "Go deeper" cards for today's theme: a few passages that trace it through the Bible,
- * an overview, a quiz and a reflection. They are shown only when a reader opens the topic.
+ * an overview and a reflection. They are shown only when a reader opens the topic.
  */
 async function buildDeeper(args: {
   writer: ContentWriter | DryRunWriter;
@@ -231,10 +229,6 @@ async function buildDeeper(args: {
       },
     );
   });
-  const quiz = d.quiz;
-  if (quiz.choices.length >= 2 && quiz.answerIndex >= 0 && quiz.answerIndex < quiz.choices.length) {
-    cards.push({ id: id("quiz"), ai: true, type: "quiz", ...quiz, group: `deeper:${date}` });
-  }
   cards.push({ id: id("reflect"), ai: true, type: "reflect", prompt: d.reflect, group: `deeper:${date}` });
   return { cards, refs: passages.map((p) => p.ref) };
 }
@@ -263,7 +257,8 @@ function writeThemeIndex(dir: string) {
     const counts = new Map<string, number>();
     for (const c of pack.cards) {
       const t = themeOfCard(c, pack);
-      if (t) counts.set(t, (counts.get(t) ?? 0) + 1);
+      // Older packs have quizzes; the app no longer shows them.
+      if (t && c.type !== "quiz") counts.set(t, (counts.get(t) ?? 0) + 1);
     }
     for (const [theme, n] of counts) {
       const e = entryFor(theme);
@@ -278,7 +273,7 @@ function writeThemeIndex(dir: string) {
     const deeperFile = path.join(dir, "deeper", `${entry.slug}.json`);
     if (fs.existsSync(deeperFile)) {
       const file = readJson<DeeperFile>(deeperFile);
-      entry.deeperCount = file.sets.reduce((sum, s) => sum + s.cards.length, 0);
+      entry.deeperCount = file.sets.reduce((sum, s) => sum + s.cards.filter((c) => c.type !== "quiz").length, 0);
       for (const set of file.sets) {
         // Deeper card ids: "<date>-<slug>-deeper-…" (newer) or "<date>-deeper-…" (older).
         const prefix = set.cards.some((c) => c.id.startsWith(`${set.date}-${entry.slug}-`))
@@ -474,12 +469,7 @@ async function main() {
     ];
     for (const e of extrasFor[i]) {
       if (!wanted.has(e)) continue;
-      if (e === "quiz" && r.quiz) {
-        const q = r.quiz;
-        if (q.choices.length >= 2 && q.answerIndex >= 0 && q.answerIndex < q.choices.length) {
-          cards.push({ id: id("quiz", theme), ai: true, type: "quiz", ref: p.ref, ...q });
-        }
-      } else if (e === "context" && r.context) {
+      if (e === "context" && r.context) {
         cards.push({ id: id("context", theme), ai: true, type: "context", ref: p.ref, ...r.context });
       } else if (e === "wordStudy" && r.wordStudy) {
         cards.push({

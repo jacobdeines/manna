@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:07:33.690Z",
+  "updatedAt": "2026-12-20T06:06:03.585Z",
   "themes": [
     {
       "theme": "The character of God",
@@ -7,8 +7,11 @@
       "dates": [
         "2026-12-19"
       ],
-      "cardCount": 23,
-      "deeperCount": 9
+      "cardCount": 20,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-19-"
+      ]
     },
     {
       "theme": "Grief and comfort",
@@ -16,8 +19,11 @@
       "dates": [
         "2026-12-18"
       ],
-      "cardCount": 23,
-      "deeperCount": 9
+      "cardCount": 20,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-18-"
+      ]
     },
     {
       "theme": "Discipleship",
@@ -25,8 +31,11 @@
       "dates": [
         "2026-12-17"
       ],
-      "cardCount": 23,
-      "deeperCount": 9
+      "cardCount": 20,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-17-"
+      ]
     },
     {
       "theme": "Money and contentment",
@@ -34,8 +43,11 @@
       "dates": [
         "2026-12-16"
       ],
-      "cardCount": 23,
-      "deeperCount": 9
+      "cardCount": 20,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-16-"
+      ]
     }
   ]
 }

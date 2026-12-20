@@ -46,12 +46,6 @@ const passageExtras = {
     meaning: z.string().describe("Short gloss, at most 8 words"),
     body: z.string().describe("40-80 words on why this word matters here"),
   }),
-  quiz: z.object({
-    question: z.string().describe("Answerable from the passage or the explainer"),
-    choices: z.array(z.string()).describe("Exactly 4 short choices"),
-    answerIndex: z.number().int().describe("0-based index of the correct choice"),
-    explanation: z.string().describe("1-2 sentences"),
-  }),
   reflect: z.string().describe("One honest, personal reflection question, at most 25 words"),
 };
 export type PassageExtra = keyof typeof passageExtras;
@@ -60,7 +54,6 @@ export const PASSAGE_EXTRAS = Object.keys(passageExtras) as PassageExtra[];
 const extraNames: Record<PassageExtra, string> = {
   context: "a background card (historical, cultural or literary)",
   wordStudy: "a word study on one Hebrew, Aramaic or Greek word",
-  quiz: "a quick quiz question",
   reflect: "a reflection question",
 };
 
@@ -127,12 +120,6 @@ export const DeeperCards = z.object({
       }),
     )
     .describe("One entry per passage given"),
-  quiz: z.object({
-    question: z.string().describe("About how the theme develops across these passages"),
-    choices: z.array(z.string()).describe("Exactly 4 short choices"),
-    answerIndex: z.number().int().describe("0-based index of the correct choice"),
-    explanation: z.string().describe("1-2 sentences"),
-  }),
   reflect: z.string().describe("One honest, personal reflection question, at most 25 words"),
 });
 export type DeeperCards = z.infer<typeof DeeperCards>;
@@ -348,7 +335,7 @@ ${args.passages.map((p) => `<passage ref="${p.ref}">\n${p.numberedText}\n</passa
 Recently used titles and angles (do not repeat):
 ${args.recentTitles.map((t) => `- ${t}`).join("\n") || "- (none yet)"}
 
-Write "go deeper" cards for a reader who chose to explore this theme: an overview of the theme across Scripture, a card for each passage showing what it adds, a quiz on how the theme develops, and a reflection question.`,
+Write "go deeper" cards for a reader who chose to explore this theme: an overview of the theme across Scripture, a card for each passage showing what it adds, and a reflection question.`,
     );
   }
 }

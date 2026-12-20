@@ -53,8 +53,10 @@ export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen,
       (topics ?? []).map((t) => {
         const total = t.cardCount + t.deeperCount;
         const prefixes = prefixesFor(t);
-        // Verses the feed makes from passages ("…-explainer-2-v5") aren't part of the topic's count.
-        const mine = seenIds.filter((id) => !/-v\d+$/.test(id) && prefixes.some((p) => id.startsWith(p)));
+        // Verses the feed makes from passages ("…-explainer-2-v5") and old quizzes aren't in the topic's count.
+        const mine = seenIds.filter(
+          (id) => !/-v\d+$/.test(id) && !id.includes("-quiz-") && prefixes.some((p) => id.startsWith(p)),
+        );
         const read = Math.min(total, mine.length);
         const readDaily = mine.filter((id) => !id.includes("-deeper-")).length;
         const share = total ? read / total : 0;
@@ -78,9 +80,6 @@ export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen,
             data={rows}
             keyExtractor={(t) => t.theme}
             contentContainerStyle={{ padding: 20, gap: 12 }}
-            ListHeaderComponent={
-              <Text style={styles.intro}>Every theme so far, newest first. Open one for all of its cards.</Text>
-            }
             renderItem={({ item }) => (
               <Pressable
                 onPress={() => onOpen(item.theme)}
@@ -124,7 +123,6 @@ const styles = StyleSheet.create({
   sheet: { flex: 1, backgroundColor: "#0E0D12" },
   header: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingHorizontal: 20 },
   heading: { color: colors.text, fontFamily: serif, fontSize: 30 },
-  intro: { color: colors.muted, fontFamily: sans, fontSize: 14, lineHeight: 20, marginBottom: 4 },
   row: {
     flexDirection: "row",
     alignItems: "center",

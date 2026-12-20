@@ -19,10 +19,17 @@ async function getJson<T>(url: string): Promise<T> {
 
 const sameTheme = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
 
-/** The pack as the reader may see it today: cards with a later release date are held back. */
+/** Card types the app no longer shows (older packs still contain them). */
+const RETIRED = new Set<Card["type"]>(["quiz"]);
+const shows = (c: Card, today: string) => !RETIRED.has(c.type) && (!c.release || c.release <= today);
+
+/**
+ * The pack as the reader may see it today: cards with a later release date are held back,
+ * and retired card types (quizzes) are left out.
+ */
 export function released(pack: Pack, today = localDate()): Pack {
-  if (!pack.cards.some((c) => c.release && c.release > today)) return pack;
-  return { ...pack, cards: pack.cards.filter((c) => !c.release || c.release <= today) };
+  if (pack.cards.every((c) => shows(c, today))) return pack;
+  return { ...pack, cards: pack.cards.filter((c) => shows(c, today)) };
 }
 
 /** Only the pack's cards on one theme. */
@@ -203,7 +210,8 @@ export class PackSource {
       const mine = onTheme(released(p), theme);
       if (mine.cards.length) byDate.set(p.date, mine);
     }
-    return { packs: [...byDate.values()].sort(byNewest), deeper: deeper?.sets ?? [] };
+    const sets = (deeper?.sets ?? []).map((s) => ({ ...s, cards: s.cards.filter((c) => !RETIRED.has(c.type)) }));
+    return { packs: [...byDate.values()].sort(byNewest), deeper: sets };
   }
 
   private async deeper(slug: string): Promise<DeeperFile | null> {

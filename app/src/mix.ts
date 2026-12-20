@@ -2,9 +2,9 @@ import type { SeenMap } from "./storage";
 import type { Card, ExplainerCard, Pack, VerseCard } from "./types";
 
 /**
- * Cards that belong together: one passage's verse, explainer, quiz and so on (a "run"), or a
+ * Cards that belong together: one passage's verse, explainer, word study and so on (a "run"), or a
  * single stand-alone card (quote, chapter walk) shown as a short break between runs. The feed
- * orders groups, never the cards inside one, so a quiz never shows up before its passage.
+ * orders groups, never the cards inside one, so a reflection never shows up before its passage.
  */
 export interface Group {
   key: string;
