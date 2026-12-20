@@ -28,7 +28,7 @@ function hash(s: string): number {
   return Math.abs(h);
 }
 
-export function gradientFor(card: Card | { type: "welcome" | "theme" | "section" | "end"; id: string }): [string, string] {
+export function gradientFor(card: Card): [string, string] {
   switch (card.type) {
     case "verse":
       return verseGradients[hash(card.id) % verseGradients.length];
@@ -48,11 +48,6 @@ export function gradientFor(card: Card | { type: "welcome" | "theme" | "section"
       return ["#15151F", "#3B3552"];
     case "walk":
       return ["#0D1424", "#1E3355"];
-    case "welcome":
-    case "theme":
-      return ["#0B0B0F", "#2A2118"];
-    case "section":
-      return ["#0B0B0F", "#1A2230"];
     default:
       return ["#0B0B0F", "#1C1C24"];
   }

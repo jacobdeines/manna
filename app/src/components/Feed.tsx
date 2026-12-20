@@ -47,7 +47,6 @@ export function Feed() {
   /** The mixer a fill is running for, so a rebuild can start its own. */
   const filling = useRef<Mixer | null>(null);
   const archiveDone = useRef(false);
-  const endShown = useRef(false);
   const seq = useRef(0);
   const moved = useRef(false);
   /** The local date the feed was laid out for, to notice a new day's release. */
@@ -61,11 +60,6 @@ export function Feed() {
     for (let i = 0; m && i < count; i++) {
       const pick = m.next();
       if (!pick) break;
-      // "All caught up" once nothing unread is left anywhere, before the first repeat.
-      if (!pick.fresh && archiveDone.current && !endShown.current) {
-        endShown.current = true;
-        out.push({ kind: "end", key: `end-${++seq.current}` });
-      }
       for (const card of pick.group.cards) {
         out.push(...cardItems(card, `${card.id}#${++seq.current}`, pick.group.theme, pick.tag));
       }
@@ -84,12 +78,10 @@ export function Feed() {
       m.add(unique);
       mixer.current = m;
       archiveDone.current = false;
-      endShown.current = false;
       moved.current = false;
 
-      // A brand-new reader gets a welcome screen; everyone else opens on the first unread card.
-      const head: FeedItem[] = Object.keys(seen.current).length ? [] : [{ kind: "welcome", key: "welcome" }];
-      setItems(head);
+      // The feed opens on the first unread card.
+      setItems([]);
       setAnchor((a) => ({ index: 0, token: a.token + 1 }));
       void fillRef.current();
     },
@@ -232,7 +224,6 @@ export function Feed() {
         source={source}
         loaded={packs.current}
         savedIds={savedIds}
-        seen={seen.current}
         onToggleLike={toggleLike}
         onShare={share}
         onVisible={onVisible}

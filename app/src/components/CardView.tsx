@@ -26,8 +26,8 @@ import type {
   WordStudyCard,
 } from "../types";
 
-export type FeedItem =
-  | {
+/** One screen of the feed: a card, or one piece of a card shown over several screens. */
+export type FeedItem = {
       kind: "card";
       key: string;
       card: Card;
@@ -40,14 +40,7 @@ export type FeedItem =
       partial?: boolean;
       /** A small tag in the footer: just released, or a repeat. */
       tag?: Tag;
-    }
-  /** First screen for a brand-new reader. */
-  | { kind: "welcome"; key: string }
-  /** Top of a single theme's feed. */
-  | { kind: "theme"; key: string; theme: string }
-  /** Introduces a run of cards inside a topic's feed. */
-  | { kind: "section"; key: string; icon: keyof typeof Ionicons.glyphMap; title: string; body: string }
-  | { kind: "end"; key: string };
+    };
 
 export type CardPart = "passage" | "explained" | `read-${number}` | "today" | "pray";
 
@@ -127,7 +120,7 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
     }
   };
 
-  const gradient = gradientFor(item.kind === "card" ? item.card : { type: item.kind, id: item.key });
+  const gradient = gradientFor(item.card);
   const theme = item.kind === "card" && onOpenTheme ? item.theme : undefined;
   // The footer's height varies (theme chip, long refs that wrap), so measure it and keep text clear of it.
   const [footerH, setFooterH] = useState(0);
@@ -150,10 +143,6 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
         ]}
       >
         <Fit key={part}>
-          {item.kind === "welcome" && <WelcomeBody />}
-          {item.kind === "theme" && <ThemeBody theme={item.theme} />}
-          {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
-          {item.kind === "end" && <EndBody />}
           {card && <Body card={card} part={part} />}
         </Fit>
       </Pressable>
@@ -489,54 +478,6 @@ function WalkBody({ card }: { card: WalkCard }) {
         <Text style={styles.work}>{card.keyVerse.ref}</Text>
       </View>
       <Text style={styles.note}>{card.takeaway}</Text>
-    </View>
-  );
-}
-
-function WelcomeBody() {
-  return (
-    <View style={styles.center}>
-      <Text style={styles.smallCaps}>Welcome to</Text>
-      <Text style={[styles.verse, { fontSize: 44, lineHeight: 54 }]}>Manna</Text>
-      <Text style={[styles.body, { marginTop: 16 }]}>
-        Scripture, explained, one card at a time. New cards arrive every morning. Double-tap a card to save it.
-      </Text>
-      <Ionicons name="chevron-up" size={28} color={colors.faint} style={{ marginTop: 48 }} />
-      <Text style={styles.work}>{Platform.OS === "web" ? "Swipe up, scroll, or press ↓" : "Swipe up"}</Text>
-    </View>
-  );
-}
-
-function ThemeBody({ theme }: { theme: string }) {
-  return (
-    <View style={styles.center}>
-      <Text style={styles.smallCaps}>Topic</Text>
-      <Text style={[styles.verse, { fontSize: 40, lineHeight: 50 }]}>{theme}</Text>
-      <Ionicons name="chevron-up" size={28} color={colors.faint} style={{ marginTop: 48 }} />
-      <Text style={styles.work}>{Platform.OS === "web" ? "Swipe up, scroll, or press ↓" : "Swipe up"}</Text>
-    </View>
-  );
-}
-
-function SectionBody({ icon, title, body }: { icon: keyof typeof Ionicons.glyphMap; title: string; body: string }) {
-  return (
-    <View style={styles.center}>
-      <Ionicons name={icon} size={40} color={colors.gold} />
-      <Text style={[styles.title, { marginTop: 16 }]}>{title}</Text>
-      <Text style={styles.body}>{body}</Text>
-    </View>
-  );
-}
-
-function EndBody() {
-  return (
-    <View style={styles.center}>
-      <Ionicons name="sunny-outline" size={44} color={colors.gold} />
-      <Text style={[styles.title, { marginTop: 16 }]}>You&apos;re all caught up</Text>
-      <Text style={styles.body}>
-        New cards arrive each morning. Until then, here are some from earlier, or put the phone down and carry one
-        thought with you.
-      </Text>
     </View>
   );
 }

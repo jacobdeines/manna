@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { ActivityIndicator, Modal, Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import type { PackSource } from "../content";
-import type { SeenMap } from "../storage";
+import { groupPack } from "../mix";
 import { colors, serif } from "../theme";
 import type { Card, Pack } from "../types";
 import { CardPager } from "./CardPager";
@@ -16,19 +16,14 @@ interface Props {
   /** Packs the main feed has already loaded. */
   loaded: Pack[];
   savedIds: Set<string>;
-  /** Cards already read, to decide which section comes first. */
-  seen: SeenMap;
   onToggleLike: (card: Card) => void;
   onShare: (card: Card) => void;
   onVisible: (index: number, item: FeedItem) => void;
   onClose: () => void;
 }
 
-/**
- * Everything on one theme: its go-deeper cards and every card from the days it came up,
- * newest first. Whichever part still has unread cards comes first.
- */
-export function ThemeSheet({ theme, source, loaded, savedIds, seen, onToggleLike, onShare, onVisible, onClose }: Props) {
+/** Every card on one topic, in pack order (newest pack first), then its go-deeper cards. */
+export function ThemeSheet({ theme, source, loaded, savedIds, onToggleLike, onShare, onVisible, onClose }: Props) {
   const insets = useSafeAreaInsets();
   const [items, setItems] = useState<FeedItem[] | null>(null);
 
@@ -38,43 +33,13 @@ export function ThemeSheet({ theme, source, loaded, savedIds, seen, onToggleLike
     setItems(null);
     source.topic(theme, loaded).then(({ packs, deeper }) => {
       if (!alive) return;
-      const daily = packs.flatMap((p) => p.cards);
-      const extra = deeper.flatMap((s) => s.cards);
-      const asItems = (cards: Card[]) => cards.flatMap((card) => cardItems(card, card.id));
-      const header: FeedItem = {
-        kind: "theme",
-        key: `theme-${theme}`,
-        theme,
-      };
-      if (!extra.length) {
-        setItems([header, ...asItems(daily)]);
-        return;
-      }
-      const deeperPart: FeedItem[] = [
-        {
-          kind: "section",
-          key: "section-deeper",
-          icon: "compass-outline",
-          title: "Go deeper",
-          body: `Passages that trace ${theme.toLowerCase()} through the whole Bible.`,
-        },
-        ...asItems(extra),
+      // Just this topic's cards: newest pack first, each passage's cards together (older packs
+      // stored passages interleaved), then the topic's go-deeper sets.
+      const cards = [
+        ...packs.flatMap((p) => groupPack(p).flatMap((g) => g.cards)),
+        ...deeper.flatMap((s) => s.cards),
       ];
-      const dailyPart: FeedItem[] = daily.length
-        ? [
-            {
-              kind: "section",
-              key: "section-daily",
-              icon: "calendar-outline",
-              title: "From the daily feed",
-              body: packs.length > 1 ? `Every card from the ${packs.length} days on this topic.` : "Every card from the day this was the topic.",
-            },
-            ...asItems(daily),
-          ]
-        : [];
-      const unread = (cards: Card[]) => cards.some((c) => !seen[c.id]);
-      const deeperFirst = unread(extra) || !unread(daily);
-      setItems([header, ...(deeperFirst ? [...deeperPart, ...dailyPart] : [...dailyPart, ...deeperPart])]);
+      setItems(cards.flatMap((card) => cardItems(card, card.id)));
     });
     return () => {
       alive = false;
