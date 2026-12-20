@@ -9,6 +9,7 @@ const KEYS = {
   streak: "manna.streak.v1",
   themes: "manna.themes.v1",
   deeper: "manna.deeper.v1",
+  translation: "manna.translation.v1",
 };
 
 async function read<T>(key: string, fallback: T): Promise<T> {
@@ -47,6 +48,9 @@ export async function cacheDeeper(file: DeeperFile) {
 }
 
 // --- Saved cards ------------------------------------------------------------------------
+export const loadTranslation = () => read<string | null>(KEYS.translation, null);
+export const storeTranslation = (code: string) => write(KEYS.translation, code);
+
 export const loadSaved = () => read<Card[]>(KEYS.saved, []);
 export const storeSaved = (cards: Card[]) => write(KEYS.saved, cards);
 

@@ -23,7 +23,14 @@
           "ref": "Psalms 42:5",
           "text": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
           "translation": "WEB",
-          "group": "deeper:Psalm 42:1-5"
+          "group": "deeper:Psalm 42:1-5",
+          "texts": {
+            "BSB": "Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him for the salvation of His presence.",
+            "WEB": "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
+            "KJV": "Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance.",
+            "ASV": "Why art thou cast down, O my soul? And why art thou disquieted within me? Hope thou in God; for I shall yet praise him For the help of his countenance.",
+            "YLT": "What! bowest thou thyself, O my soul? Yea, art thou troubled within me? Wait for God, for still I confess Him: The salvation of my countenance — My God!"
+          }
         },
         {
           "id": "2026-12-18-deeper-explainer-3",
@@ -34,7 +41,14 @@
           "body": "Here grief is not tidied up. The psalmist says tears have been his food day and night. Others mock him: \"Where is your God?\" He remembers better days, when he led crowds to worship. Then he does something striking. He speaks to his own soul: \"Why are you in despair?\" He doesn't deny the pain, but he points himself toward hope. This psalm lets you be honest, and it shows you how to steer your heart back toward God.",
           "passageText": "1 As the deer pants for the water brooks, so my soul pants after you, God. 2 My soul thirsts for God, for the living God. When shall I come and appear before God? 3 My tears have been my food day and night, while they continually ask me, “Where is your God?” 4 These things I remember, and pour out my soul within me, how I used to go with the crowd, and led them to God’s house, with the voice of joy and praise, a multitude keeping a holy day. 5 Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
           "translation": "WEB",
-          "group": "deeper:Psalm 42:1-5"
+          "group": "deeper:Psalm 42:1-5",
+          "passageTexts": {
+            "BSB": "1 As the deer pants for streams of water, so my soul longs after You, O God. 2 My soul thirsts for God, the living God. When shall I come and appear in God’s presence? 3 My tears have been my food both day and night, while men ask me all day long, “Where is your God?” 4 These things come to mind as I pour out my soul: how I walked with the multitude, leading the festive procession to the house of God with shouts of joy and praise. 5 Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him for the salvation of His presence.",
+            "WEB": "1 As the deer pants for the water brooks, so my soul pants after you, God. 2 My soul thirsts for God, for the living God. When shall I come and appear before God? 3 My tears have been my food day and night, while they continually ask me, “Where is your God?” 4 These things I remember, and pour out my soul within me, how I used to go with the crowd, and led them to God’s house, with the voice of joy and praise, a multitude keeping a holy day. 5 Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
+            "KJV": "1 As the hart panteth after the water brooks, so panteth my soul after thee, O God. 2 My soul thirsteth for God, for the living God: when shall I come and appear before God? 3 My tears have been my meat day and night, while they continually say unto me, Where is thy God? 4 When I remember these things, I pour out my soul in me: for I had gone with the multitude, I went with them to the house of God, with the voice of joy and praise, with a multitude that kept holyday. 5 Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance.",
+            "ASV": "1 As the hart panteth after the water brooks, So panteth my soul after thee, O God. 2 My soul thirsteth for God, for the living God: When shall I come and appear before God? 3 My tears have been my food day and night, While they continually say unto me, Where is thy God? 4 These things I remember, and pour out my soul within me, How I went with the throng, and led them to the house of God, With the voice of joy and praise, a multitude keeping holyday. 5 Why art thou cast down, O my soul? And why art thou disquieted within me? Hope thou in God; for I shall yet praise him For the help of his countenance.",
+            "YLT": "1 To the Overseer. — An Instruction. By sons of Korah. As a hart doth pant for streams of water, So my soul panteth toward Thee, O God. 2 My soul thirsted for God, for the living God, When do I enter and see the face of God? 3 My tear hath been to me bread day and night, In their saying unto me all the day, 'Where [is] thy God?' 4 These I remember, and pour out my soul in me, For I pass over into the booth, I go softly with them unto the house of God, With the voice of singing and confession, The multitude keeping feast! 5 What! bowest thou thyself, O my soul? Yea, art thou troubled within me? Wait for God, for still I confess Him: The salvation of my countenance — My God!"
+          }
         },
         {
           "id": "2026-12-18-deeper-verse-4",
@@ -43,7 +57,14 @@
           "ref": "Isaiah 61:3",
           "text": "to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Yahweh, that he may be glorified.",
           "translation": "WEB",
-          "group": "deeper:Isaiah 61:1-3"
+          "group": "deeper:Isaiah 61:1-3",
+          "texts": {
+            "BSB": "to console the mourners in Zion — to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified.",
+            "WEB": "to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified.",
+            "KJV": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified.",
+            "ASV": "to appoint unto them that mourn in Zion, to give unto them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Jehovah, that he may be glorified.",
+            "YLT": "To appoint to mourners in Zion, To give to them beauty instead of ashes, The oil of joy instead of mourning, A covering of praise for a spirit of weakness, And He is calling to them, 'Trees of righteousness, The planting of Jehovah — to be beautified.'"
+          }
         },
         {
           "id": "2026-12-18-deeper-explainer-5",
@@ -54,7 +75,14 @@
           "body": "Isaiah adds a promise and a person. Someone anointed by God's Spirit is sent to bind up the brokenhearted, like bandaging a wound. Comfort here is an exchange. You get a garland for ashes, the oil of joy for mourning, and praise for a heavy spirit. Ashes were a sign of mourning, and a garland was worn to celebrate. Mourners become \"trees of righteousness,\" planted by God. In Luke 4, Jesus reads this passage aloud and says it is fulfilled.",
           "passageText": "1 The Lord Yahweh’s Spirit is on me; because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives, and release to those who are bound; 2 to proclaim the year of Yahweh’s favor, and the day of vengeance of our God; to comfort all who mourn; 3 to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Yahweh, that he may be glorified.",
           "translation": "WEB",
-          "group": "deeper:Isaiah 61:1-3"
+          "group": "deeper:Isaiah 61:1-3",
+          "passageTexts": {
+            "BSB": "1 The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners, 2 to proclaim the year of the LORD’s favor and the day of our God’s vengeance, to comfort all who mourn, 3 to console the mourners in Zion — to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified.",
+            "WEB": "1 The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound, 2 to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn, 3 to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified.",
+            "KJV": "1 The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; 2 To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn; 3 To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified.",
+            "ASV": "1 The Spirit of the Lord Jehovah is upon me; because Jehovah hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the broken-hearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; 2 to proclaim the year of Jehovah’s favor, and the day of vengeance of our God; to comfort all that mourn; 3 to appoint unto them that mourn in Zion, to give unto them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they may be called trees of righteousness, the planting of Jehovah, that he may be glorified.",
+            "YLT": "1 The Spirit of the Lord Jehovah [is] on me, Because Jehovah did anoint me To proclaim tidings to the humble, He sent me to bind the broken of heart, To proclaim to captives liberty, And to bound ones an opening of bands. 2 To proclaim the year of the good pleasure of Jehovah, And the day of vengeance of our God, To comfort all mourners. 3 To appoint to mourners in Zion, To give to them beauty instead of ashes, The oil of joy instead of mourning, A covering of praise for a spirit of weakness, And He is calling to them, 'Trees of righteousness, The planting of Jehovah — to be beautified.'"
+          }
         },
         {
           "id": "2026-12-18-deeper-verse-6",
@@ -63,7 +91,14 @@
           "ref": "John 11:35",
           "text": "Jesus wept.",
           "translation": "WEB",
-          "group": "deeper:John 11:32-36"
+          "group": "deeper:John 11:32-36",
+          "texts": {
+            "BSB": "Jesus wept.",
+            "WEB": "Jesus wept.",
+            "KJV": "Jesus wept.",
+            "ASV": "Jesus wept.",
+            "YLT": "Jesus wept."
+          }
         },
         {
           "id": "2026-12-18-deeper-explainer-7",
@@ -74,7 +109,14 @@
           "body": "Mary brings Jesus her hardest sentence: \"If you would have been here, my brother wouldn't have died.\" He doesn't correct her. He is troubled, groans in spirit, and asks to see the grave. Then: \"Jesus wept.\" He was about to raise Lazarus, yet he still cried. Here comfort doesn't start with an explanation. It starts with God the Son stepping into your sorrow and feeling it with you, before he defeats death.",
           "passageText": "32 Therefore when Mary came to where Jesus was, and saw him, she fell down at his feet, saying to him, “Lord, if you would have been here, my brother wouldn’t have died.” 33 When Jesus therefore saw her weeping, and the Jews weeping who came with her, he groaned in the spirit, and was troubled, 34 and said, “Where have you laid him?” They told him, “Lord, come and see.” 35 Jesus wept. 36 The Jews therefore said, “See how much affection he had for him!”",
           "translation": "WEB",
-          "group": "deeper:John 11:32-36"
+          "group": "deeper:John 11:32-36",
+          "passageTexts": {
+            "BSB": "32 When Mary came to Jesus and saw Him, she fell at His feet and said, “Lord, if You had been here, my brother would not have died.” 33 When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled. 34 “Where have you put him?” He asked. “Come and see, Lord,” they answered. 35 Jesus wept. 36 Then the Jews said, “See how He loved him!”",
+            "WEB": "32 Therefore when Mary came to where Jesus was and saw him, she fell down at his feet, saying to him, “Lord, if you would have been here, my brother wouldn’t have died.” 33 When Jesus therefore saw her weeping, and the Jews weeping who came with her, he groaned in the spirit and was troubled, 34 and said, “Where have you laid him?” They told him, “Lord, come and see.” 35 Jesus wept. 36 The Jews therefore said, “See how much affection he had for him!”",
+            "KJV": "32 Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died. 33 When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled, 34 And said, Where have ye laid him? They said unto him, Lord, come and see. 35 Jesus wept. 36 Then said the Jews, Behold how he loved him!",
+            "ASV": "32 Mary therefore, when she came where Jesus was, and saw him, fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died. 33 When Jesus therefore saw her weeping, and the Jews also weeping who came with her, he groaned in the spirit, and was troubled, 34 and said, Where have ye laid him? They say unto him, Lord, come and see. 35 Jesus wept. 36 The Jews therefore said, Behold how he loved him!",
+            "YLT": "32 Mary, therefore, when she came where Jesus was, having seen him, fell at his feet, saying to him, 'Sir, if thou hadst been here, my brother had not died;' 33 Jesus, therefore, when he saw her weeping, and the Jews who came with her weeping, did groan in the spirit, and troubled himself, and he said, 34 'Where have ye laid him?' they say to him, 'Sir, come and see;' 35 Jesus wept. 36 The Jews, therefore, said, 'Lo, how he was loving him!'"
+          }
         },
         {
           "id": "2026-12-18-deeper-quiz-8",

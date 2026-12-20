@@ -3,12 +3,13 @@ import React from "react";
 import { FlatList, Modal, Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { colors, sans, serif, typeLabel } from "../theme";
+import { useTranslation } from "../translation";
 import type { Card } from "../types";
 
-export function cardSnippet(card: Card): string {
+export function cardSnippet(card: Card, translation?: string): string {
   switch (card.type) {
     case "verse":
-      return card.text;
+      return (translation && card.texts?.[translation]) || card.text;
     case "voice":
       return `“${card.quote}” (${card.author})`;
     case "quiz":
@@ -29,6 +30,7 @@ export function SavedSheet({ visible, saved, onClose, onRemove }: {
   onRemove: (card: Card) => void;
 }) {
   const insets = useSafeAreaInsets();
+  const { code } = useTranslation();
   return (
     <Modal visible={visible} animationType="slide" onRequestClose={onClose} transparent>
       <View style={[styles.sheet, { paddingTop: insets.top + 12, paddingBottom: insets.bottom }]}>
@@ -50,7 +52,7 @@ export function SavedSheet({ visible, saved, onClose, onRemove }: {
               <View style={{ flex: 1 }}>
                 <Text style={styles.type}>{(item.label ?? typeLabel[item.type]).toUpperCase()}</Text>
                 <Text style={styles.snippet} numberOfLines={4}>
-                  {cardSnippet(item)}
+                  {cardSnippet(item, code)}
                 </Text>
                 {"ref" in item && item.ref ? <Text style={styles.ref}>{item.ref}</Text> : null}
               </View>

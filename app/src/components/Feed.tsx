@@ -6,6 +6,7 @@ import { PackSource } from "../content";
 import { byNewest, Mixer } from "../mix";
 import { loadSaved, loadSeen, localDate, storeSaved, storeSeen, touchStreak, type SeenMap } from "../storage";
 import { colors, sans, serif } from "../theme";
+import { useTranslation, verseText } from "../translation";
 import type { Card, Pack } from "../types";
 import { CardPager } from "./CardPager";
 import { cardItems, type FeedItem } from "./CardView";
@@ -13,9 +14,12 @@ import { cardSnippet, SavedSheet } from "./SavedSheet";
 import { ThemeSheet } from "./ThemeSheet";
 import { TopicsSheet } from "./TopicsSheet";
 
-function shareText(card: Card): string {
-  const ref = "ref" in card && card.ref ? `\n— ${card.ref}` : "";
-  return `${cardSnippet(card)}${card.type === "verse" ? ref : ""}\n\nvia Manna`;
+function shareText(card: Card, translation: string): string {
+  if (card.type === "verse") {
+    const { text, translation: t } = verseText(card, translation);
+    return `${text}\n— ${card.ref} (${t})\n\nvia Manna`;
+  }
+  return `${cardSnippet(card)}\n\nvia Manna`;
 }
 
 /** How many groups to add to the feed at a time. */
@@ -30,6 +34,9 @@ const FRESH_RESERVE = 12;
  */
 export function Feed() {
   const insets = useSafeAreaInsets();
+  const { code } = useTranslation();
+  const translation = useRef(code);
+  translation.current = code;
   const [items, setItems] = useState<FeedItem[]>([]);
   const [anchor, setAnchor] = useState({ index: 0, token: 0 });
   /** Newer material is ready but the reader is mid-scroll: offer it instead of jumping. */
@@ -159,7 +166,7 @@ export function Feed() {
   }, []);
 
   const share = useCallback((card: Card) => {
-    Share.share({ message: shareText(card) }).catch(() => {});
+    Share.share({ message: shareText(card, translation.current) }).catch(() => {});
   }, []);
 
   const savedIds = useMemo(() => new Set(saved.map((c) => c.id)), [saved]);

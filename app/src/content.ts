@@ -75,10 +75,16 @@ export class PackSource {
     return released(this.full.get(pack.date) ?? pack);
   }
 
+  /** Packs cached before they carried every translation are fetched again, once. */
+  private async upgraded(pack: Pack): Promise<Pack> {
+    if (pack.translations || pack.date === "seed" || !CONTENT_BASE_URL) return pack;
+    return (await this.fetchPack(pack.date, false)) ?? pack;
+  }
+
   /** Packs available right away: cached ones, or the bundled seed. */
   async initial(): Promise<Pack[]> {
     const cached = Object.values(await loadCachedPacks()).sort((a, b) => b.date.localeCompare(a.date));
-    const first = cached.length ? cached.slice(0, 3) : [seedPack];
+    const first = cached.length ? await Promise.all(cached.slice(0, 3).map((p) => this.upgraded(p))) : [seedPack];
     first.forEach((p) => this.delivered.add(p.date));
     return first.map((p) => this.give(p));
   }
@@ -110,7 +116,7 @@ export class PackSource {
       .sort()
       .reverse();
     for (const date of candidates) {
-      const pack = cached[date] ?? (await this.fetchPack(date));
+      const pack = cached[date] ? await this.upgraded(cached[date]) : await this.fetchPack(date);
       this.delivered.add(date);
       if (pack) return this.give(pack);
     }
@@ -146,7 +152,8 @@ export class PackSource {
   /** Packs on this device: the ones on screen, the cached ones and the welcome pack, as released today. */
   private async local(loaded: Pack[]): Promise<Pack[]> {
     const byDate = new Map<string, Pack>();
-    for (const p of [seedPack, ...Object.values(await loadCachedPacks()), ...loaded]) byDate.set(p.date, p);
+    const cached = await Promise.all(Object.values(await loadCachedPacks()).map((p) => this.upgraded(p)));
+    for (const p of [seedPack, ...cached, ...loaded]) byDate.set(p.date, p);
     return [...byDate.values()].map((p) => this.current(p));
   }
 

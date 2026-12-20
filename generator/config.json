@@ -2,7 +2,7 @@
   "model": "claude-opus-5-5",
   "effort": "medium",
   "backend": "claude-code",
-  "translation": "web",
+  "translation": "bsb",
   "tradition": "historic, creedal Christianity (Apostles' and Nicene Creeds), written from a broadly Protestant / evangelical perspective that is respectful of the wider church",
   "themesPerPack": 2,
   "catalogPassagesPerTheme": 1,

@@ -22,7 +22,7 @@ Where each card comes from:
 
 | Card | Source |
 |---|---|
-| Scripture verse, full passage, key verses | Fetched from [bible-api.com](https://bible-api.com), World English Bible (public domain). Never written by AI. |
+| Scripture verse, full passage, key verses | Fetched from the [Free Use Bible API](https://bible.helloao.org) in five public-domain translations: BSB, WEB, KJV, ASV and YLT. Never written by AI. |
 | Voices of the church | Hand-curated, verified public-domain quotes in `generator/data/voices.json`. AI only adds a one-line note connecting the quote to the day. |
 | Explainer, background, word study, reflection, devotional, chapter summary | Written by Claude from the real passage text, labeled **AI-assisted** in the app. |
 
@@ -98,5 +98,5 @@ iOS works from the same code. Installing on an iPhone without the App Store need
 
 - **More voices:** add verified quotes to `generator/data/voices.json`, with a precise source (work, chapter or section). Public-domain sources include Spurgeon's *Morning and Evening*, Matthew Henry's commentary, Augustine, Calvin, Bunyan, à Kempis and the historic catechisms and creeds (most are on ccel.org).
 - **More passages / themes:** edit `generator/data/passages.json` and `themes.json`; seasonal ones in `seasons.json`.
-- **Translation:** `translation` in `config.json` (`web` or `kjv`).
+- **Translations:** readers pick one by tapping the translation next to any reference ("Luke 2:19 · BSB ▾"). Every pack stores each verse and passage in all five (`texts`, `passageTexts`, `keyVerse.texts`), so this works offline; the card's own `text` is the base translation. Claude writes from the base, `translation` in `config.json` (BSB), so word studies say "in the BSB" when the reader uses another. The list lives in `generator/src/bible.ts` (`TRANSLATIONS`) and `app/src/translation.tsx`. After adding one, run `npx tsx src/generate.ts --add-translations --pack-file ../app/assets/seed-pack.json` in `generator/` to fill it into the published packs, go-deeper sets and the welcome pack.
 - **Seed pack:** `generator/seed/seed-draft.json` is the hand-written pack bundled into the app for first launch and offline use. `npm run seed` fills in its scripture text and writes `app/assets/seed-pack.json`.

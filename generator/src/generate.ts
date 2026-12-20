@@ -2,7 +2,7 @@
 //
 // 1. Picks a theme, passages, historic quotes and the next chapter of the Bible walk,
 //    skipping anything still on cooldown (see rotation.ts).
-// 2. Fetches the real scripture text (bible-api.com).
+// 2. Fetches the real scripture text (bible.helloao.org), in every translation the app offers.
 // 3. Asks Claude for explainers, background, word studies, reflections and a devotional.
 // 4. Writes content/packs/<date>.json, updates content/index.json and content/state/history.json.
 
@@ -21,6 +21,7 @@ import {
   type WalkSummary,
 } from "./claude.js";
 import { activeSeasons, upcomingWindows, type Season } from "./seasons.js";
+import { translatePack, addTranslations } from "./translate.js";
 import { advanceWalk, loadHistory, pick, saveHistory, seededRandom, walkProgress } from "./rotation.js";
 import type { Card, DeeperFile, Pack, PackIndex, ThemeIndex } from "./types.js";
 
@@ -232,7 +233,34 @@ async function buildDeeper(args: {
     );
   });
   cards.push({ id: id("reflect"), ai: true, type: "reflect", prompt: d.reflect, group: `deeper:${date}` });
+  await addTranslations(cards, passages[0].translation);
   return { cards, refs: passages.map((p) => p.ref) };
+}
+
+async function backfillTranslations() {
+  const files: string[] = [];
+  const packsDir = path.join(contentDir, "packs");
+  if (fs.existsSync(packsDir)) files.push(...fs.readdirSync(packsDir).filter((f) => f.endsWith(".json")).map((f) => path.join(packsDir, f)));
+  const extra = arg("pack-file");
+  if (extra) files.push(path.resolve(extra));
+  for (const file of files) {
+    const pack = readJson<Pack>(file);
+    const n = await translatePack(pack);
+    fs.writeFileSync(file, JSON.stringify(pack, null, 2) + "\n");
+    console.log(`${path.basename(file)}: ${n} cards updated (${pack.translations?.join(", ")})`);
+  }
+  const deeperDir = path.join(contentDir, "deeper");
+  for (const f of fs.existsSync(deeperDir) ? fs.readdirSync(deeperDir).filter((x) => x.endsWith(".json")) : []) {
+    const file = path.join(deeperDir, f);
+    const deeper = readJson<DeeperFile>(file);
+    let n = 0;
+    for (const set of deeper.sets) {
+      const base = set.cards.find((c) => c.type === "verse" || c.type === "explainer");
+      n += await addTranslations(set.cards, base && "translation" in base ? base.translation : "WEB");
+    }
+    fs.writeFileSync(file, JSON.stringify(deeper, null, 2) + "\n");
+    console.log(`deeper/${f}: ${n} cards updated`);
+  }
 }
 
 /** The theme a card belongs to: its own, or (older packs) its pack's. Undefined for theme-less cards. */
@@ -310,6 +338,12 @@ function shuffled<T>(items: T[], rand: () => number): T[] {
 async function main() {
   // --reindex only rebuilds themes.json from the packs and deeper files on disk.
   const date = arg("date") ?? todayIn(config.timezone ?? "America/New_York");
+  // --add-translations fills every translation into the packs and go-deeper sets on disk
+  // (and any --pack-file, such as the app's welcome pack), then stops.
+  if (flag("add-translations")) {
+    await backfillTranslations();
+    return;
+  }
   if (flag("reindex")) {
     console.log(`themes.json lists ${writeThemeIndex(contentDir, date)} themes`);
     return;
@@ -613,6 +647,9 @@ async function main() {
     translation: config.translation.toUpperCase(),
     cards,
   };
+
+  // Every translation a reader can pick, for each verse and passage.
+  await translatePack(pack);
 
   // --- Save -----------------------------------------------------------------------
   fs.mkdirSync(path.dirname(packFile), { recursive: true });

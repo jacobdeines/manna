@@ -17,8 +17,11 @@ interface CardBase {
 export interface VerseCard extends CardBase {
   type: "verse";
   ref: string;
+  /** The text in the pack's base translation (`translation`). */
   text: string;
   translation: string;
+  /** The same verse in each translation a reader can choose, by code (BSB, WEB, KJV…). */
+  texts?: Record<string, string>;
   kicker?: string;
 }
 
@@ -29,6 +32,8 @@ export interface ExplainerCard extends CardBase {
   body: string;
   passageText: string;
   translation: string;
+  /** The passage in each translation a reader can choose, by code. */
+  passageTexts?: Record<string, string>;
 }
 
 export interface ContextCard extends CardBase {
@@ -67,6 +72,8 @@ export interface WordStudyCard extends CardBase {
   strongs?: string;
   meaning: string;
   body: string;
+  /** The translation `englishWord` comes from. */
+  translation?: string;
 }
 
 export interface QuizCard extends CardBase {
@@ -89,7 +96,7 @@ export interface WalkCard extends CardBase {
   ref: string;
   title: string;
   summary: string;
-  keyVerse: { ref: string; text: string };
+  keyVerse: { ref: string; text: string; texts?: Record<string, string> };
   takeaway: string;
   progress: string;
 }
@@ -114,7 +121,10 @@ export interface Pack {
   themes?: string[];
   generatedAt: string;
   model: string;
+  /** The base translation: the one the writing was based on. */
   translation: string;
+  /** Every translation the pack's scripture comes in (newer packs). */
+  translations?: string[];
   cards: Card[];
 }
 

@@ -1,7 +1,7 @@
 // Fills a hand-written draft pack with real scripture text and verified quotes, then
 // writes it into the app as the bundled offline pack:  npm run seed
 //
-// Any card with an empty scripture field gets its text from bible-api.com, and voice
+// Any card with an empty scripture field gets its text from bible.helloao.org, and voice
 // cards get their quote from data/voices.json, so nothing quoted is typed by hand.
 
 import fs from "node:fs";

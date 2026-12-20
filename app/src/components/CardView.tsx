@@ -12,6 +12,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Fit, Text } from "./Fit";
 import type { Tag } from "../mix";
+import { keyVerseText, passageText, RefLine, useTranslation, verseText } from "../translation";
 import { colors, gradientFor, sans, serif, typeLabel } from "../theme";
 import type {
   Card,
@@ -283,28 +284,28 @@ function Body({ card, part }: { card: Card; part?: CardPart }) {
 // --- Card bodies --------------------------------------------------------------------------
 
 function VerseBody({ card }: { card: VerseCard }) {
-  const size = fit(card.text, [[80, 36], [150, 30], [240, 25], [340, 22]], 19);
+  const { code } = useTranslation();
+  const { text, translation } = verseText(card, code);
+  const size = fit(text, [[80, 36], [150, 30], [240, 25], [340, 22]], 19);
   return (
     <View style={styles.center}>
       {card.kicker ? <Text style={styles.kicker}>{card.kicker}</Text> : null}
-      <Text style={[styles.verse, { fontSize: size, lineHeight: size * 1.35 }]}>{card.text}</Text>
-      <Text style={styles.verseRef}>
-        {card.ref} · {card.translation}
-      </Text>
+      <Text style={[styles.verse, { fontSize: size, lineHeight: size * 1.35 }]}>{text}</Text>
+      <RefLine refText={card.ref} translation={translation} style={styles.verseRef} />
     </View>
   );
 }
 
 function ExplainerBody({ card, part }: { card: ExplainerCard; part?: CardPart }) {
+  const { code } = useTranslation();
   if (part === "passage") {
-    const size = fit(card.passageText, [[400, 21], [700, 19], [1100, 17], [1600, 15]], 14);
+    const { text, translation } = passageText(card, code);
+    const size = fit(text, [[400, 21], [700, 19], [1100, 17], [1600, 15]], 14);
     return (
       <View>
-        <Text style={styles.passageRef}>
-          {card.ref} · {card.translation}
-        </Text>
+        <RefLine refText={card.ref} translation={translation} style={styles.passageRef} />
         <Text style={[styles.passage, { fontSize: size, lineHeight: size * 1.55 }]}>
-          {renderVerseNumbers(card.passageText)}
+          {renderVerseNumbers(text)}
         </Text>
       </View>
     );
@@ -401,6 +402,9 @@ function VoiceBody({ card }: { card: VoiceCard }) {
 }
 
 function WordStudyBody({ card }: { card: WordStudyCard }) {
+  const { code } = useTranslation();
+  // The word comes from the translation the card was written from; say so when the reader uses another.
+  const from = card.translation && card.translation !== code ? ` in the ${card.translation}` : "";
   return (
     <View style={styles.center}>
       <Text style={styles.original}>{card.original}</Text>
@@ -408,7 +412,9 @@ function WordStudyBody({ card }: { card: WordStudyCard }) {
       <View style={styles.chips}>
         <Text style={styles.chip}>{card.language}</Text>
         {card.strongs ? <Text style={styles.chip}>Strong's {card.strongs}</Text> : null}
-        <Text style={styles.chip}>“{card.englishWord}”</Text>
+        <Text style={styles.chip}>
+          “{card.englishWord}”{from}
+        </Text>
       </View>
       <Text style={styles.meaning}>{card.meaning}</Text>
       <Text style={styles.body}>{card.body}</Text>
@@ -468,13 +474,14 @@ function ReflectBody({ card }: { card: ReflectCard }) {
 }
 
 function WalkBody({ card }: { card: WalkCard }) {
+  const { code } = useTranslation();
   return (
     <View style={styles.center}>
       <Text style={styles.smallCaps}>{card.progress}</Text>
       <Text style={styles.title}>{card.title}</Text>
       <Text style={styles.body}>{card.summary}</Text>
       <View style={styles.keyVerse}>
-        <Text style={[styles.quote, { fontSize: 18, lineHeight: 27 }]}>“{card.keyVerse.text}”</Text>
+        <Text style={[styles.quote, { fontSize: 18, lineHeight: 27 }]}>“{keyVerseText(card, code)}”</Text>
         <Text style={styles.work}>{card.keyVerse.ref}</Text>
       </View>
       <Text style={styles.note}>{card.takeaway}</Text>

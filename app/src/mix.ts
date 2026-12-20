@@ -299,6 +299,12 @@ export class Mixer {
       if (!candidates.length) continue;
       const v = candidates[Math.floor(this.random() * candidates.length)];
       const id = `${explainer.id}-v${v.verse}`;
+      // The same verse in each translation the passage comes in.
+      const texts: Record<string, string> = {};
+      for (const [code, passage] of Object.entries(explainer.passageTexts ?? {})) {
+        const match = splitVerses(passage).find((x) => x.verse === v.verse);
+        if (match) texts[code] = match.text;
+      }
       this.versesMade.add(id);
       this.versesFrom.set(g.key, made(g) + 1);
       const card: VerseCard = {
@@ -308,6 +314,7 @@ export class Mixer {
         ref: `${chapter}:${v.verse}`,
         text: v.text,
         translation: explainer.translation,
+        ...(Object.keys(texts).length ? { texts } : {}),
         theme: g.theme,
       };
       return { key: `verse|${id}`, theme: g.theme, date: g.date, release: g.release, single: true, order: 0, cards: [card] };
