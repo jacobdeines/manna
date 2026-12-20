@@ -299,8 +299,14 @@ function Pages({ width, labels, children }: { width: number; labels: string[]; c
           </View>
         ))}
       </ScrollView>
-      {page === 0 && labels.length > 1 ? (
-        <Pressable onPress={() => goTo(1)} style={styles.swipeHintWrap} hitSlop={8}>
+      {labels.length > 1 ? (
+        // Always laid out (hidden after page 1) so the pages' height doesn't change when you switch.
+        <Pressable
+          onPress={() => goTo(1)}
+          disabled={page !== 0}
+          style={[styles.swipeHintWrap, page !== 0 && { opacity: 0 }]}
+          hitSlop={8}
+        >
           <Text style={styles.swipeHint}>Swipe for {labels[1].toLowerCase()} →</Text>
         </Pressable>
       ) : null}

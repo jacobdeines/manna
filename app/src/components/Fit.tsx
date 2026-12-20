@@ -1,11 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
-import React, {
-  createContext,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import React, { createContext, useContext, useEffect, useState } from "react";
 import {
   Text as RNText,
   ScrollView,
@@ -49,57 +43,67 @@ export function Fit({
   children: React.ReactNode;
   center?: boolean;
 }) {
-  const [box, setBox] = useState(0);
-  const [content, setContent] = useState(0);
+  // The space Fit was given. Measured on the outer view, so it never depends on what Fit
+  // does inside (like making room for the scroll arrow), which would feed back into itself.
+  const [avail, setAvail] = useState(0);
+  // Content height, and the scale it was measured at: a measurement from before the last
+  // scale change must not trigger another shrink step.
+  const [content, setContent] = useState({ h: 0, scale: 1 });
   const [scale, setScale] = useState(1);
   const [shown, setShown] = useState(false);
   const [atEnd, setAtEnd] = useState(false);
-  const lastBox = useRef(0);
 
-  const overflow = box > 0 && content > box + 1;
-  const scroll = overflow && scale <= MIN_SCALE;
+  const measured = avail > 0 && content.h > 0 && content.scale === scale;
+  const overflow = avail > 0 && content.h > avail + 1;
+  // Scroll whenever the content doesn't fit; while still shrinking that's only momentary.
+  const scroll = overflow;
 
   useEffect(() => {
-    if (!box || !content) return;
+    if (!measured) return;
     if (overflow && scale > MIN_SCALE) {
       // Text height shrinks roughly with the square of the font size.
-      const next = Math.min(
-        scale - 0.02,
-        scale * Math.sqrt(box / content) * 0.98,
-      );
+      const next = Math.min(scale - 0.02, scale * Math.sqrt(avail / content.h) * 0.98);
       setScale(Math.max(MIN_SCALE, next));
     } else {
       setShown(true);
     }
-  }, [box, content, overflow, scale]);
+  }, [measured, overflow, scale, avail, content.h]);
+
+  // Never leave a card blank if a measurement doesn't arrive.
+  useEffect(() => {
+    const t = setTimeout(() => setShown(true), 600);
+    return () => clearTimeout(t);
+  }, []);
 
   return (
-    <View style={styles.fill}>
+    <View
+      style={styles.fill}
+      onLayout={(e) => {
+        const h = Math.round(e.nativeEvent.layout.height);
+        if (h === avail) return;
+        // More room than before (e.g. the footer turned out shorter): start over at full size.
+        if (avail > 0 && h > avail) setScale(1);
+        setAvail(h);
+      }}
+    >
       <ScrollView
+        // Room below for the arrow. Fit measures the outer view, so this can't feed back.
         style={[styles.fill, scroll && { marginBottom: 20 }]}
-        contentContainerStyle={[styles.grow, center && styles.center]}
-        onLayout={(e) => {
-          const h = e.nativeEvent.layout.height;
-          // The space grew (e.g. the footer turned out shorter): start over at full size.
-          if (h > lastBox.current + 1 && lastBox.current > 0) setScale(1);
-          lastBox.current = h;
-          setBox(h);
-        }}
+        contentContainerStyle={[
+          styles.grow,
+          center && styles.center,
+        ]}
         scrollEnabled={scroll}
         nestedScrollEnabled
         showsVerticalScrollIndicator={scroll}
         scrollEventThrottle={100}
         onScroll={(e) => {
-          const { contentOffset, contentSize, layoutMeasurement } =
-            e.nativeEvent;
-          setAtEnd(
-            contentOffset.y + layoutMeasurement.height >=
-              contentSize.height - 8,
-          );
+          const { contentOffset, contentSize, layoutMeasurement } = e.nativeEvent;
+          setAtEnd(contentOffset.y + layoutMeasurement.height >= contentSize.height - 8);
         }}
       >
         <View
-          onLayout={(e) => setContent(e.nativeEvent.layout.height)}
+          onLayout={(e) => setContent({ h: Math.round(e.nativeEvent.layout.height), scale })}
           style={{ opacity: shown ? 1 : 0 }}
         >
           <Scale.Provider value={scale}>{children}</Scale.Provider>
@@ -115,7 +119,8 @@ export function Fit({
 }
 
 const styles = StyleSheet.create({
-  fill: { flex: 1 },
+  // minHeight 0: on web a flex child otherwise grows to fit its content instead of scrolling.
+  fill: { flex: 1, minHeight: 0 },
   grow: { flexGrow: 1 },
   center: { justifyContent: "center" },
   more: {
