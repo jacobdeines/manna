@@ -1,6 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { FlatList, Pressable, Share, StyleSheet, Text, View } from "react-native";
+import { AppState, FlatList, Pressable, Share, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { PackSource } from "../content";
 import { byNewest, Mixer } from "../mix";
@@ -18,20 +18,22 @@ function shareText(card: Card): string {
   return `${cardSnippet(card)}${card.type === "verse" ? ref : ""}\n\nvia Manna`;
 }
 
-/** How many passage groups to add to the mixed feed at a time. */
+/** How many groups to add to the feed at a time. */
 const MIX_BATCH = 8;
 /** Keep at least this many unread groups on hand before reaching for older packs. */
 const FRESH_RESERVE = 12;
 
 /**
- * The main feed: the newest pack, complete and in order, then an endless mix of
- * passage groups from earlier days (see Mixer).
+ * The main feed: one endless scroll with no day headers. It opens on the first unread card;
+ * new passage runs come first, then older unread ones, with quotes and single verses as
+ * breaks, and repeats once everything is read (see Mixer).
  */
 export function Feed() {
   const insets = useSafeAreaInsets();
   const [items, setItems] = useState<FeedItem[]>([]);
   const [anchor, setAnchor] = useState({ index: 0, token: 0 });
-  const [pending, setPending] = useState<Pack[]>([]);
+  /** Newer material is ready but the reader is mid-scroll: offer it instead of jumping. */
+  const [pending, setPending] = useState<Pack[] | null>(null);
   const [saved, setSaved] = useState<Card[]>([]);
   const [showSaved, setShowSaved] = useState(false);
   const [openTheme, setOpenTheme] = useState<string | null>(null);
@@ -47,8 +49,9 @@ export function Feed() {
   const archiveDone = useRef(false);
   const endShown = useRef(false);
   const seq = useRef(0);
-  const start = useRef(0);
   const moved = useRef(false);
+  /** The local date the feed was laid out for, to notice a new day's release. */
+  const builtFor = useRef("");
   const seenWrite = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   /** The next few groups from the mixer, as feed items. */
@@ -58,49 +61,39 @@ export function Feed() {
     for (let i = 0; m && i < count; i++) {
       const pick = m.next();
       if (!pick) break;
+      // "All caught up" once nothing unread is left anywhere, before the first repeat.
       if (!pick.fresh && archiveDone.current && !endShown.current) {
         endShown.current = true;
         out.push({ kind: "end", key: `end-${++seq.current}` });
       }
       for (const card of pick.group.cards) {
-        out.push(...cardItems(card, `${card.id}#${++seq.current}`, pick.group.theme));
+        out.push(...cardItems(card, `${card.id}#${++seq.current}`, pick.group.theme, pick.tag));
       }
     }
     return out;
   }, []);
 
-  /** Lay the feed out again around the newest pack. */
+  /** Lay the feed out again from the top, with every pack as released today. */
   const rebuild = useCallback(
     (all: Pack[]) => {
-      const unique = [...new Map(all.map((p) => [p.date, p])).values()].sort(byNewest);
+      const unique = [...new Map(all.map((p) => [p.date, source.current(p)])).values()].sort(byNewest);
       if (!unique.length) return;
       packs.current = unique;
-      const lead = unique[0];
-      const m = new Mixer(seen.current);
-      m.add([lead], true);
-      m.add(unique.slice(1));
+      builtFor.current = localDate();
+      const m = new Mixer(seen.current, builtFor.current);
+      m.add(unique);
       mixer.current = m;
       archiveDone.current = false;
       endShown.current = false;
-
-      const isToday = lead.date === localDate();
-      const head: FeedItem[] = [
-        { kind: "day", key: `day-${lead.date}`, date: lead.date, theme: lead.theme, isToday },
-        ...lead.cards.flatMap((card) => cardItems(card, card.id, lead.theme)),
-        { kind: "mix", key: `mix-${lead.date}`, isToday },
-      ];
-      // Open where the reader left off in this pack (at the first screen of the first card not
-      // finished), or past it once it's all read.
-      const firstUnseen = head.findIndex((it) => it.kind === "card" && !seen.current[it.card.id]);
-      const anySeen = lead.cards.some((c) => seen.current[c.id]);
-      start.current = !anySeen ? 0 : firstUnseen === -1 ? head.length - 1 : firstUnseen;
       moved.current = false;
 
+      // A brand-new reader gets a welcome screen; everyone else opens on the first unread card.
+      const head: FeedItem[] = Object.keys(seen.current).length ? [] : [{ kind: "welcome", key: "welcome" }];
       setItems(head);
-      setAnchor((a) => ({ index: start.current, token: a.token + 1 }));
+      setAnchor((a) => ({ index: 0, token: a.token + 1 }));
       void fillRef.current();
     },
-    [],
+    [source],
   );
 
   /** Top up the mixed feed, pulling in older packs while unread material runs low. */
@@ -128,21 +121,35 @@ export function Feed() {
   const fillRef = useRef(fill);
   fillRef.current = fill;
 
+  /** Looks for newer packs, or a new day releasing more of the ones on hand. */
+  const checkForNew = useCallback(async () => {
+    const newDay = builtFor.current !== localDate();
+    const newer = await source.refresh();
+    if (!newer.length && !newDay) return;
+    if (!moved.current) rebuild([...newer, ...packs.current]);
+    else setPending((prev) => [...(prev ?? []), ...newer]);
+  }, [rebuild, source]);
+
   useEffect(() => {
     (async () => {
       setStreak(await touchStreak());
       setSaved(await loadSaved());
       seen.current = await loadSeen();
       rebuild(await source.initial());
-      const newer = await source.refresh();
-      if (!newer.length) return;
-      if (!moved.current) rebuild([...newer, ...packs.current]);
-      else setPending(newer);
+      await checkForNew();
     })();
-  }, [rebuild, source]);
+    // Coming back to the app on a later day (or after a while) picks up what's new.
+    const sub = AppState.addEventListener("change", (state) => {
+      if (state === "active") {
+        void touchStreak().then(setStreak);
+        void checkForNew();
+      }
+    });
+    return () => sub.remove();
+  }, [rebuild, source, checkForNew]);
 
   const onVisible = useCallback((index: number, item: FeedItem) => {
-    if (index !== start.current) moved.current = true;
+    if (index !== 0) moved.current = true;
     // A card spread over several screens counts as seen on its last one.
     if (item.kind !== "card" || item.partial) return;
     seen.current[item.card.id] = Date.now();
@@ -197,16 +204,16 @@ export function Feed() {
         </View>
       </View>
 
-      {pending.length ? (
+      {pending ? (
         <Pressable
           style={[styles.pill, { top: insets.top + 54 }]}
           onPress={() => {
             rebuild([...pending, ...packs.current]);
-            setPending([]);
+            setPending(null);
           }}
         >
           <Ionicons name="arrow-up" size={14} color="#1A1408" />
-          <Text style={styles.pillText}>Today's manna is ready</Text>
+          <Text style={styles.pillText}>New cards</Text>
         </Pressable>
       ) : null}
 

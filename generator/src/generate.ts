@@ -309,6 +309,11 @@ function shuffled<T>(items: T[], rand: () => number): T[] {
 }
 
 async function main() {
+  // --reindex only rebuilds themes.json from the packs and deeper files on disk.
+  if (flag("reindex")) {
+    console.log(`themes.json lists ${writeThemeIndex(contentDir)} themes`);
+    return;
+  }
   const dryRun = flag("dry-run");
   const date = arg("date") ?? todayIn(config.timezone ?? "America/New_York");
   const packFile = path.join(contentDir, "packs", `${date}.json`);

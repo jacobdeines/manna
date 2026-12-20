@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { ActivityIndicator, FlatList, Modal, Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import type { PackSource } from "../content";
-import type { SeenMap } from "../storage";
+import { localDate, type SeenMap } from "../storage";
 import { colors, sans, serif } from "../theme";
 import type { Pack, Topic } from "../types";
 
@@ -24,24 +24,22 @@ const dayLabel = (date: string) =>
     ? "Welcome pack"
     : new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" });
 
-/** Card ids start with their pack's date ("2026-12-10-verse-1", "seed-3"). */
-const dateOfId = (id: string) => (id.startsWith("seed-") ? "seed" : id.slice(0, 10));
+/** Card ids start with their pack's date and, in newer packs, the theme ("2026-12-21-grace-verse-1"). */
+const prefixesFor = (t: Topic) => t.idPrefixes ?? t.dates.map((d) => (d === "seed" ? "seed-" : `${d}-`));
+
+const daysAgo = (date: string) =>
+  date === "seed" ? Infinity : (Date.parse(`${localDate()}T12:00:00Z`) - Date.parse(`${date}T12:00:00Z`)) / 86_400_000;
 
 /** Every topic so far, most recent first. Tapping one opens its topic feed. */
 export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen, onClose }: Props) {
   const insets = useSafeAreaInsets();
   const [topics, setTopics] = useState<Topic[] | null>(null);
-  const [seenByDate, setSeenByDate] = useState<Record<string, number>>({});
+  const [seenIds, setSeenIds] = useState<string[]>([]);
 
   useEffect(() => {
     if (!visible) return;
     let alive = true;
-    const counts: Record<string, number> = {};
-    for (const id of Object.keys(seen)) {
-      const d = dateOfId(id);
-      counts[d] = (counts[d] ?? 0) + 1;
-    }
-    setSeenByDate(counts);
+    setSeenIds(Object.keys(seen));
     source.topics(loaded).then((t) => alive && setTopics(t));
     return () => {
       alive = false;
@@ -54,10 +52,16 @@ export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen,
     () =>
       (topics ?? []).map((t) => {
         const total = t.cardCount + t.deeperCount;
-        const read = Math.min(total, t.dates.reduce((sum, d) => sum + (seenByDate[d] ?? 0), 0));
-        return { ...t, total, share: total ? read / total : 0 };
+        const prefixes = prefixesFor(t);
+        // Verses the feed makes from passages ("…-explainer-2-v5") aren't part of the topic's count.
+        const mine = seenIds.filter((id) => !/-v\d+$/.test(id) && prefixes.some((p) => id.startsWith(p)));
+        const read = Math.min(total, mine.length);
+        const readDaily = mine.filter((id) => !id.includes("-deeper-")).length;
+        const share = total ? read / total : 0;
+        // "New" while the latest day's cards (not the go-deeper ones) are still unread.
+        return { ...t, total, share, isNew: daysAgo(t.dates[0]) <= 1 && readDaily < t.cardCount };
       }),
-    [topics, seenByDate],
+    [topics, seenIds],
   );
 
   return (
@@ -86,9 +90,14 @@ export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen,
               >
                 <View style={{ flex: 1 }}>
                   <Text style={styles.name}>{item.theme}</Text>
-                  <Text style={styles.meta}>
-                    {dayLabel(item.dates[0])}
-                  </Text>
+                  <View style={styles.metaRow}>
+                    {item.isNew ? (
+                      <View style={styles.newTag}>
+                        <Text style={styles.newTagText}>New</Text>
+                      </View>
+                    ) : null}
+                    <Text style={styles.meta}>{dayLabel(item.dates[0])}</Text>
+                  </View>
                   {item.deeperCount ? (
                     <View style={styles.deeper}>
                       <Ionicons name="compass-outline" size={13} color={colors.gold} />
@@ -125,7 +134,10 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255,255,255,0.05)",
   },
   name: { color: colors.text, fontFamily: serif, fontSize: 21, lineHeight: 28 },
-  meta: { color: colors.muted, fontFamily: sans, fontSize: 13, marginTop: 4 },
+  metaRow: { flexDirection: "row", alignItems: "center", gap: 8, marginTop: 4 },
+  meta: { color: colors.muted, fontFamily: sans, fontSize: 13 },
+  newTag: { backgroundColor: colors.gold, borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1 },
+  newTagText: { color: "#1A1408", fontFamily: sans, fontSize: 10, fontWeight: "700", letterSpacing: 0.4 },
   deeper: { flexDirection: "row", alignItems: "center", gap: 5, marginTop: 6 },
   deeperText: { color: colors.gold, fontFamily: sans, fontSize: 12, fontWeight: "600" },
   track: { height: 3, borderRadius: 2, backgroundColor: "rgba(255,255,255,0.08)", marginTop: 12, overflow: "hidden" },

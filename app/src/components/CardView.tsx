@@ -11,6 +11,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Fit, Text } from "./Fit";
+import type { Tag } from "../mix";
 import { colors, gradientFor, sans, serif, typeLabel } from "../theme";
 import type {
   Card,
@@ -37,10 +38,11 @@ export type FeedItem =
       partLabel?: string;
       /** More pieces of this card follow; it counts as seen only on its last one. */
       partial?: boolean;
+      /** A small tag in the footer: just released, or a repeat. */
+      tag?: Tag;
     }
-  | { kind: "day"; key: string; date: string; theme: string; isToday: boolean }
-  /** Between today's pack and the mixed feed. */
-  | { kind: "mix"; key: string; isToday: boolean }
+  /** First screen for a brand-new reader. */
+  | { kind: "welcome"; key: string }
   /** Top of a single theme's feed. */
   | { kind: "theme"; key: string; theme: string }
   /** Introduces a run of cards inside a topic's feed. */
@@ -54,7 +56,7 @@ export type CardPart = "passage" | "explained" | `read-${number}` | "today" | "p
  * feed is reached by swiping up: an explainer shows the passage, then the explanation; a
  * devotional shows its reading (split if long), then "one thing for today", then a prayer.
  */
-export function cardItems(card: Card, key: string, theme?: string): FeedItem[] {
+export function cardItems(card: Card, key: string, theme?: string, tag?: Tag): FeedItem[] {
   type CardItem = Extract<FeedItem, { kind: "card" }>;
   const piece = (part: CardPart, partLabel: string): CardItem => ({
     kind: "card",
@@ -64,6 +66,7 @@ export function cardItems(card: Card, key: string, theme?: string): FeedItem[] {
     part,
     partLabel,
     partial: true,
+    tag,
   });
   let pieces: CardItem[];
   if (card.type === "explainer") {
@@ -75,7 +78,7 @@ export function cardItems(card: Card, key: string, theme?: string): FeedItem[] {
       piece("pray", "Prayer"),
     ];
   } else {
-    return [{ kind: "card", key, card, theme }];
+    return [{ kind: "card", key, card, theme, tag }];
   }
   pieces[pieces.length - 1].partial = false;
   return pieces;
@@ -147,10 +150,7 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
         ]}
       >
         <Fit key={part}>
-          {item.kind === "day" && (
-            <DayBody date={item.date} theme={item.theme} isToday={item.isToday} />
-          )}
-          {item.kind === "mix" && <MixBody isToday={item.isToday} />}
+          {item.kind === "welcome" && <WelcomeBody />}
           {item.kind === "theme" && <ThemeBody theme={item.theme} />}
           {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
           {item.kind === "end" && <EndBody />}
@@ -172,6 +172,7 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
           <Footer
             card={card}
             label={item.kind === "card" ? item.partLabel : undefined}
+            tag={item.kind === "card" ? item.tag : undefined}
             bottom={insets.bottom + 24}
             theme={theme}
             onOpenTheme={theme && onOpenTheme ? () => onOpenTheme(theme) : undefined}
@@ -208,9 +209,10 @@ function RailButton({ icon, label, color = colors.text, onPress }: {
   );
 }
 
-function Footer({ card, label, bottom, theme, onOpenTheme, onHeight }: {
+function Footer({ card, label, tag, bottom, theme, onOpenTheme, onHeight }: {
   card: Card;
   label?: string;
+  tag?: Tag;
   bottom: number;
   theme?: string;
   onOpenTheme?: () => void;
@@ -238,7 +240,14 @@ function Footer({ card, label, bottom, theme, onOpenTheme, onHeight }: {
           <Ionicons name="chevron-forward" size={13} color={colors.gold} />
         </Pressable>
       ) : null}
-      <Text style={styles.footerType}>{(label ?? card.label ?? typeLabel[card.type]).toUpperCase()}</Text>
+      <View style={styles.footerLabelRow}>
+        {tag ? (
+          <View style={tag === "New" ? styles.tagNew : styles.tagEarlier}>
+            <Text style={tag === "New" ? styles.tagNewText : styles.tagEarlierText}>{tag}</Text>
+          </View>
+        ) : null}
+        <Text style={styles.footerType}>{(label ?? card.label ?? typeLabel[card.type]).toUpperCase()}</Text>
+      </View>
       <View style={styles.footerRow}>
         {ref ? <Text style={styles.footerRef}>{ref}</Text> : null}
         {card.ai ? (
@@ -484,33 +493,16 @@ function WalkBody({ card }: { card: WalkCard }) {
   );
 }
 
-function DayBody({ date, theme, isToday }: { date: string; theme: string; isToday: boolean }) {
-  const label =
-    date === "seed"
-      ? "Welcome to Manna"
-      : isToday
-        ? "Today"
-        : new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+function WelcomeBody() {
   return (
     <View style={styles.center}>
-      <Text style={styles.smallCaps}>{label}</Text>
-      <Text style={[styles.verse, { fontSize: 40, lineHeight: 50 }]}>{theme}</Text>
+      <Text style={styles.smallCaps}>Welcome to</Text>
+      <Text style={[styles.verse, { fontSize: 44, lineHeight: 54 }]}>Manna</Text>
+      <Text style={[styles.body, { marginTop: 16 }]}>
+        Scripture, explained, one card at a time. New cards arrive every morning. Double-tap a card to save it.
+      </Text>
       <Ionicons name="chevron-up" size={28} color={colors.faint} style={{ marginTop: 48 }} />
       <Text style={styles.work}>{Platform.OS === "web" ? "Swipe up, scroll, or press ↓" : "Swipe up"}</Text>
-    </View>
-  );
-}
-
-function MixBody({ isToday }: { isToday: boolean }) {
-  return (
-    <View style={styles.center}>
-      <Ionicons name="checkmark-circle-outline" size={44} color={colors.gold} />
-      <Text style={[styles.title, { marginTop: 16 }]}>
-        {isToday ? "That's today's manna" : "That's the latest pack"}
-      </Text>
-      <Text style={styles.body}>
-        Keep scrolling for a mix from earlier days. Tap the topic on any card to go deeper into it.
-      </Text>
     </View>
   );
 }
@@ -540,9 +532,9 @@ function EndBody() {
   return (
     <View style={styles.center}>
       <Ionicons name="sunny-outline" size={44} color={colors.gold} />
-      <Text style={[styles.title, { marginTop: 16 }]}>You're all caught up</Text>
+      <Text style={[styles.title, { marginTop: 16 }]}>You&apos;re all caught up</Text>
       <Text style={styles.body}>
-        Fresh manna is on its way. Keep scrolling to revisit earlier cards, or put the phone down and carry one
+        New cards arrive each morning. Until then, here are some from earlier, or put the phone down and carry one
         thought with you.
       </Text>
     </View>
@@ -591,7 +583,12 @@ const styles = StyleSheet.create({
   railButton: { alignItems: "center" },
   railLabel: { color: colors.text, fontFamily: sans, fontSize: 11, marginTop: 3 },
   footer: { position: "absolute", left: 24, right: 90 },
-  footerType: { color: colors.gold, fontFamily: sans, fontSize: 11, letterSpacing: 1.6, marginBottom: 4 },
+  footerType: { color: colors.gold, fontFamily: sans, fontSize: 11, letterSpacing: 1.6 },
+  footerLabelRow: { flexDirection: "row", alignItems: "center", gap: 8, marginBottom: 4 },
+  tagNew: { backgroundColor: colors.gold, borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1 },
+  tagNewText: { color: "#1A1408", fontFamily: sans, fontSize: 10, fontWeight: "700", letterSpacing: 0.4 },
+  tagEarlier: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 7, paddingVertical: 1 },
+  tagEarlierText: { color: colors.muted, fontFamily: sans, fontSize: 10, letterSpacing: 0.4 },
   footerRow: { flexDirection: "row", alignItems: "center", gap: 10, flexWrap: "wrap" },
   footerRef: { color: colors.text, fontFamily: sans, fontWeight: "600", fontSize: 15 },
   themeChip: {
