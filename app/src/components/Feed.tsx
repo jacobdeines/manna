@@ -8,7 +8,7 @@ import { loadSaved, loadSeen, localDate, storeSaved, storeSeen, touchStreak, typ
 import { colors, sans, serif } from "../theme";
 import type { Card, Pack } from "../types";
 import { CardPager } from "./CardPager";
-import type { FeedItem } from "./CardView";
+import { cardItems, type FeedItem } from "./CardView";
 import { cardSnippet, SavedSheet } from "./SavedSheet";
 import { ThemeSheet } from "./ThemeSheet";
 import { TopicsSheet } from "./TopicsSheet";
@@ -63,7 +63,7 @@ export function Feed() {
         out.push({ kind: "end", key: `end-${++seq.current}` });
       }
       for (const card of pick.group.cards) {
-        out.push({ kind: "card", key: `${card.id}#${++seq.current}`, card, theme: pick.group.theme });
+        out.push(...cardItems(card, `${card.id}#${++seq.current}`, pick.group.theme));
       }
     }
     return out;
@@ -86,13 +86,14 @@ export function Feed() {
       const isToday = lead.date === localDate();
       const head: FeedItem[] = [
         { kind: "day", key: `day-${lead.date}`, date: lead.date, theme: lead.theme, count: lead.cards.length, isToday },
-        ...lead.cards.map((card): FeedItem => ({ kind: "card", key: card.id, card, theme: lead.theme })),
+        ...lead.cards.flatMap((card) => cardItems(card, card.id, lead.theme)),
         { kind: "mix", key: `mix-${lead.date}`, isToday },
       ];
-      // Open where the reader left off in this pack, or past it once it's all read.
-      const firstUnseen = lead.cards.findIndex((c) => !seen.current[c.id]);
+      // Open where the reader left off in this pack (at the first screen of the first card not
+      // finished), or past it once it's all read.
+      const firstUnseen = head.findIndex((it) => it.kind === "card" && !seen.current[it.card.id]);
       const anySeen = lead.cards.some((c) => seen.current[c.id]);
-      start.current = !anySeen ? 0 : firstUnseen === -1 ? head.length - 1 : firstUnseen + 1;
+      start.current = !anySeen ? 0 : firstUnseen === -1 ? head.length - 1 : firstUnseen;
       moved.current = false;
 
       setItems(head);
@@ -142,7 +143,8 @@ export function Feed() {
 
   const onVisible = useCallback((index: number, item: FeedItem) => {
     if (index !== start.current) moved.current = true;
-    if (item.kind !== "card") return;
+    // A card spread over several screens counts as seen on its last one.
+    if (item.kind !== "card" || item.partial) return;
     seen.current[item.card.id] = Date.now();
     if (seenWrite.current) clearTimeout(seenWrite.current);
     seenWrite.current = setTimeout(() => storeSeen(seen.current), 1500);

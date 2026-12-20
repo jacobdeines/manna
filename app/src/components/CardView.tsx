@@ -4,11 +4,8 @@ import React, { memo, useRef, useState } from "react";
 import {
   Alert,
   Animated,
-  NativeScrollEvent,
-  NativeSyntheticEvent,
   Platform,
   Pressable,
-  ScrollView,
   StyleSheet,
   View,
 } from "react-native";
@@ -29,7 +26,18 @@ import type {
 } from "../types";
 
 export type FeedItem =
-  | { kind: "card"; key: string; card: Card; theme?: string }
+  | {
+      kind: "card";
+      key: string;
+      card: Card;
+      theme?: string;
+      /** Which piece of a card shown over several screens (see cardItems). */
+      part?: CardPart;
+      /** Footer label for this piece, in place of the card type's. */
+      partLabel?: string;
+      /** More pieces of this card follow; it counts as seen only on its last one. */
+      partial?: boolean;
+    }
   | { kind: "day"; key: string; date: string; theme: string; count: number; isToday: boolean }
   /** Between today's pack and the mixed feed. */
   | { kind: "mix"; key: string; isToday: boolean }
@@ -38,6 +46,40 @@ export type FeedItem =
   /** Introduces a run of cards inside a topic's feed. */
   | { kind: "section"; key: string; icon: keyof typeof Ionicons.glyphMap; title: string; body: string }
   | { kind: "end"; key: string };
+
+export type CardPart = "passage" | "explained" | `read-${number}` | "today" | "pray";
+
+/**
+ * Feed items for one card. Long cards become several screens in a row, so everything in the
+ * feed is reached by swiping up: an explainer shows the passage, then the explanation; a
+ * devotional shows its reading (split if long), then "one thing for today", then a prayer.
+ */
+export function cardItems(card: Card, key: string, theme?: string): FeedItem[] {
+  type CardItem = Extract<FeedItem, { kind: "card" }>;
+  const piece = (part: CardPart, partLabel: string): CardItem => ({
+    kind: "card",
+    key: `${key}:${part}`,
+    card,
+    theme,
+    part,
+    partLabel,
+    partial: true,
+  });
+  let pieces: CardItem[];
+  if (card.type === "explainer") {
+    pieces = [piece("passage", "Scripture"), piece("explained", typeLabel.explainer)];
+  } else if (card.type === "devotional") {
+    pieces = [
+      ...chunkParagraphs(card.body, 560).map((_, i) => piece(`read-${i}`, typeLabel.devotional)),
+      piece("today", "Today"),
+      piece("pray", "Prayer"),
+    ];
+  } else {
+    return [{ kind: "card", key, card, theme }];
+  }
+  pieces[pieces.length - 1].partial = false;
+  return pieces;
+}
 
 interface Props {
   item: FeedItem;
@@ -84,11 +126,10 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
 
   const gradient = gradientFor(item.kind === "card" ? item.card : { type: item.kind, id: item.key });
   const theme = item.kind === "card" && onOpenTheme ? item.theme : undefined;
-  const contentWidth = width - 48 - 56; // side padding plus the action rail
   // The footer's height varies (theme chip, long refs that wrap), so measure it and keep text clear of it.
   const [footerH, setFooterH] = useState(0);
   const footerSpace = footerH || (theme ? 92 : 60);
-  const paged = card?.type === "explainer" || card?.type === "devotional";
+  const part = item.kind === "card" ? item.part : undefined;
 
   return (
     <View style={{ width, height }}>
@@ -105,22 +146,18 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
           },
         ]}
       >
-        {paged && card ? (
-          <Body card={card} width={width} contentWidth={contentWidth} />
-        ) : (
-          <Fit>
-            {item.kind === "day" && (
-              <DayBody date={item.date} theme={item.theme} count={item.count} isToday={item.isToday} />
-            )}
-            {item.kind === "mix" && <MixBody isToday={item.isToday} />}
-            {item.kind === "theme" && (
-              <ThemeBody theme={item.theme} count={item.count} days={item.days} deeper={item.deeper} />
-            )}
-            {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
-            {item.kind === "end" && <EndBody />}
-            {card && <Body card={card} width={width} contentWidth={contentWidth} />}
-          </Fit>
-        )}
+        <Fit key={part}>
+          {item.kind === "day" && (
+            <DayBody date={item.date} theme={item.theme} count={item.count} isToday={item.isToday} />
+          )}
+          {item.kind === "mix" && <MixBody isToday={item.isToday} />}
+          {item.kind === "theme" && (
+            <ThemeBody theme={item.theme} count={item.count} days={item.days} deeper={item.deeper} />
+          )}
+          {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
+          {item.kind === "end" && <EndBody />}
+          {card && <Body card={card} part={part} />}
+        </Fit>
       </Pressable>
 
       {card && (
@@ -136,6 +173,7 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
           </View>
           <Footer
             card={card}
+            label={item.kind === "card" ? item.partLabel : undefined}
             bottom={insets.bottom + 24}
             theme={theme}
             onOpenTheme={theme && onOpenTheme ? () => onOpenTheme(theme) : undefined}
@@ -172,8 +210,9 @@ function RailButton({ icon, label, color = colors.text, onPress }: {
   );
 }
 
-function Footer({ card, bottom, theme, onOpenTheme, onHeight }: {
+function Footer({ card, label, bottom, theme, onOpenTheme, onHeight }: {
   card: Card;
+  label?: string;
   bottom: number;
   theme?: string;
   onOpenTheme?: () => void;
@@ -201,7 +240,7 @@ function Footer({ card, bottom, theme, onOpenTheme, onHeight }: {
           <Ionicons name="chevron-forward" size={13} color={colors.gold} />
         </Pressable>
       ) : null}
-      <Text style={styles.footerType}>{(card.label ?? typeLabel[card.type]).toUpperCase()}</Text>
+      <Text style={styles.footerType}>{(label ?? card.label ?? typeLabel[card.type]).toUpperCase()}</Text>
       <View style={styles.footerRow}>
         {ref ? <Text style={styles.footerRef}>{ref}</Text> : null}
         {card.ai ? (
@@ -222,16 +261,16 @@ function Footer({ card, bottom, theme, onOpenTheme, onHeight }: {
   );
 }
 
-function Body({ card, width, contentWidth }: { card: Card; width: number; contentWidth: number }) {
+function Body({ card, part }: { card: Card; part?: CardPart }) {
   switch (card.type) {
     case "verse":
       return <VerseBody card={card} />;
     case "explainer":
-      return <ExplainerBody card={card} width={width} contentWidth={contentWidth} />;
+      return <ExplainerBody card={card} part={part} />;
     case "context":
       return <ContextBody card={card} />;
     case "devotional":
-      return <DevotionalBody card={card} width={width} contentWidth={contentWidth} />;
+      return <DevotionalBody card={card} part={part} />;
     case "voice":
       return <VoiceBody card={card} />;
     case "wordstudy":
@@ -260,77 +299,25 @@ function VerseBody({ card }: { card: VerseCard }) {
   );
 }
 
-/** Horizontally swipeable pages inside one card, like a carousel post. */
-function Pages({ width, labels, children }: { width: number; labels: string[]; children: React.ReactNode }) {
-  const [page, setPage] = useState(0);
-  // Pages must know their height, or long text grows past the card instead of fitting or scrolling.
-  const [pageH, setPageH] = useState(0);
-  const scroller = useRef<React.ComponentRef<typeof ScrollView>>(null);
-  const pages = React.Children.toArray(children);
-  const onScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) =>
-    setPage(Math.round(e.nativeEvent.contentOffset.x / width));
-  const goTo = (i: number) => {
-    setPage(i);
-    scroller.current?.scrollTo({ x: i * width, animated: true });
-  };
-  return (
-    <View style={{ flex: 1, marginHorizontal: -24 }}>
-      <View style={styles.tabs}>
-        {labels.map((l, i) => (
-          <Pressable key={l} onPress={() => goTo(i)} hitSlop={8} accessibilityRole="tab" accessibilityState={{ selected: i === page }}>
-            <Text style={[styles.tab, i === page && styles.tabActive]}>{l}</Text>
-          </Pressable>
-        ))}
-      </View>
-      <ScrollView
-        ref={scroller}
-        horizontal
-        pagingEnabled
-        showsHorizontalScrollIndicator={false}
-        onMomentumScrollEnd={onScroll}
-        onScroll={Platform.OS === "web" ? onScroll : undefined}
-        scrollEventThrottle={64}
-        style={{ flex: 1 }}
-        onLayout={(e) => setPageH(Math.floor(e.nativeEvent.layout.height))}
-      >
-        {pages.map((child, i) => (
-          <View key={i} style={{ width, height: pageH || undefined, paddingHorizontal: 24, paddingRight: 80, paddingBottom: 12 }}>
-            {pageH ? <Fit>{child}</Fit> : null}
-          </View>
-        ))}
-      </ScrollView>
-      {labels.length > 1 ? (
-        // Always laid out (hidden after page 1) so the pages' height doesn't change when you switch.
-        <Pressable
-          onPress={() => goTo(1)}
-          disabled={page !== 0}
-          style={[styles.swipeHintWrap, page !== 0 && { opacity: 0 }]}
-          hitSlop={8}
-        >
-          <Text style={styles.swipeHint}>Swipe for {labels[1].toLowerCase()} →</Text>
-        </Pressable>
-      ) : null}
-    </View>
-  );
-}
-
-function ExplainerBody({ card, width }: { card: ExplainerCard; width: number; contentWidth: number }) {
-  const passageSize = fit(card.passageText, [[500, 19], [900, 17], [1400, 15]], 14);
-  return (
-    <Pages width={width} labels={["Explained", "Read it"]}>
-      <View>
-        <Text style={styles.title}>{card.title}</Text>
-        <Text style={styles.body}>{card.body}</Text>
-      </View>
+function ExplainerBody({ card, part }: { card: ExplainerCard; part?: CardPart }) {
+  if (part === "passage") {
+    const size = fit(card.passageText, [[400, 21], [700, 19], [1100, 17], [1600, 15]], 14);
+    return (
       <View>
         <Text style={styles.passageRef}>
           {card.ref} · {card.translation}
         </Text>
-        <Text style={[styles.passage, { fontSize: passageSize, lineHeight: passageSize * 1.55 }]}>
+        <Text style={[styles.passage, { fontSize: size, lineHeight: size * 1.55 }]}>
           {renderVerseNumbers(card.passageText)}
         </Text>
       </View>
-    </Pages>
+    );
+  }
+  return (
+    <View>
+      <Text style={styles.title}>{card.title}</Text>
+      <Text style={styles.body}>{card.body}</Text>
+    </View>
   );
 }
 
@@ -367,28 +354,32 @@ function chunkParagraphs(text: string, maxChars: number): string[] {
   return chunks.length ? chunks : [text];
 }
 
-function DevotionalBody({ card, width }: { card: DevotionalCard; width: number; contentWidth: number }) {
-  const chunks = chunkParagraphs(card.body, 560);
-  const labels = [...chunks.map((_, i) => (i === 0 ? "Read" : "More")), "Today", "Pray"];
-  return (
-    <Pages width={width} labels={labels}>
-      {chunks.map((chunk, i) => (
-        <View key={i}>
-          {i === 0 ? <Text style={styles.title}>{card.title}</Text> : null}
-          <Text style={[styles.body, { fontSize: 17, lineHeight: 27 }]}>{chunk}</Text>
-        </View>
-      ))}
+function DevotionalBody({ card, part }: { card: DevotionalCard; part?: CardPart }) {
+  if (part === "today") {
+    return (
       <View>
         <Ionicons name="footsteps-outline" size={30} color={colors.gold} style={{ marginBottom: 14 }} />
         <Text style={styles.smallCaps}>One thing for today</Text>
-        <Text style={[styles.reflect, { fontSize: 24, lineHeight: 34 }]}>{card.application}</Text>
+        <Text style={[styles.reflect, { fontSize: 26, lineHeight: 36 }]}>{card.application}</Text>
       </View>
+    );
+  }
+  if (part === "pray") {
+    return (
       <View>
         <Ionicons name="hand-left-outline" size={30} color={colors.gold} style={{ marginBottom: 14 }} />
         <Text style={styles.smallCaps}>Pray</Text>
-        <Text style={[styles.prayer]}>{card.prayer}</Text>
+        <Text style={styles.prayer}>{card.prayer}</Text>
       </View>
-    </Pages>
+    );
+  }
+  const chunks = chunkParagraphs(card.body, 560);
+  const i = part?.startsWith("read-") ? Math.min(Number(part.slice(5)) || 0, chunks.length - 1) : 0;
+  return (
+    <View>
+      {i === 0 ? <Text style={styles.title}>{card.title}</Text> : null}
+      <Text style={[styles.body, { fontSize: 18, lineHeight: 29 }]}>{chunks[i]}</Text>
+    </View>
   );
 }
 
@@ -605,11 +596,6 @@ const styles = StyleSheet.create({
   choiceLetter: { color: colors.gold, fontFamily: sans, fontWeight: "700", fontSize: 15, width: 18 },
   choiceText: { color: colors.text, fontFamily: sans, fontSize: 16, flex: 1 },
   keyVerse: { borderLeftWidth: 2, borderLeftColor: colors.gold, paddingLeft: 14, marginVertical: 18 },
-  tabs: { flexDirection: "row", gap: 18, paddingHorizontal: 24, marginBottom: 8 },
-  tab: { color: colors.faint, fontFamily: sans, fontSize: 13, letterSpacing: 1.2, textTransform: "uppercase" },
-  tabActive: { color: colors.gold },
-  swipeHintWrap: { alignSelf: "flex-start" },
-  swipeHint: { color: colors.faint, fontFamily: sans, fontSize: 13, paddingHorizontal: 24, marginTop: 6 },
   rail: { position: "absolute", right: 12, alignItems: "center", gap: 22 },
   railButton: { alignItems: "center" },
   railLabel: { color: colors.text, fontFamily: sans, fontSize: 11, marginTop: 3 },

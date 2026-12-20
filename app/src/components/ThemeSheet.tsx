@@ -7,7 +7,7 @@ import type { SeenMap } from "../storage";
 import { colors, serif } from "../theme";
 import type { Card, Pack } from "../types";
 import { CardPager } from "./CardPager";
-import type { FeedItem } from "./CardView";
+import { cardItems, type FeedItem } from "./CardView";
 
 interface Props {
   /** The theme to show, or null when closed. */
@@ -40,7 +40,7 @@ export function ThemeSheet({ theme, source, loaded, savedIds, seen, onToggleLike
       if (!alive) return;
       const daily = packs.flatMap((p) => p.cards);
       const extra = deeper.flatMap((s) => s.cards);
-      const asItems = (cards: Card[]) => cards.map((card): FeedItem => ({ kind: "card", key: card.id, card }));
+      const asItems = (cards: Card[]) => cards.flatMap((card) => cardItems(card, card.id));
       const header: FeedItem = {
         kind: "theme",
         key: `theme-${theme}`,
