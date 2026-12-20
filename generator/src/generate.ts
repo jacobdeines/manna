@@ -119,6 +119,15 @@ class DryRunWriter {
 }
 
 /** File-name form of a theme: "God's love" -> "gods-love". The app reads it from themes.json. */
+/** Which passage a reference points at: exact match first, then the same book and chapter. */
+export function passageIndexFor(ref: string, refs: string[]): number {
+  const norm = (r: string) => r.toLowerCase().replace(/\s+/g, " ").trim();
+  const exact = refs.findIndex((r) => norm(r) === norm(ref));
+  if (exact >= 0) return exact;
+  const chapter = (r: string) => norm(r).replace(/^psalms\b/, "psalm").split(":")[0];
+  return refs.findIndex((r) => chapter(r) === chapter(ref));
+}
+
 export const slugify = (theme: string) =>
   theme
     .toLowerCase()
@@ -379,8 +388,13 @@ async function main() {
     return ordered.map((c) => ({ ...c, group: p.ref }));
   });
 
+  // The devotional is built on one of today's passages: it closes that passage's group, so it
+  // always comes after the passage itself (here and in the app's mixed feed).
   const extras: Card[] = [];
-  extras.push({ id: id("devotional"), ai: true, type: "devotional", ...day.devotional });
+  const devotional: Card = { id: id("devotional"), ai: true, type: "devotional", ...day.devotional };
+  const devotionalHome = passageIndexFor(day.devotional.ref, passages.map((p) => p.ref));
+  if (devotionalHome >= 0) perPassage[devotionalHome].push({ ...devotional, group: passages[devotionalHome].ref });
+  else extras.push(devotional);
   todaysVoices.forEach((v, i) => {
     extras.push({
       id: id("voice"),
@@ -410,7 +424,7 @@ async function main() {
   });
 
   // Interleave: two cards at a time from each passage in turn, then spread the
-  // day-level cards (devotional, quotes, chapter walk) evenly through the feed.
+  // day-level cards (quotes, chapter walk) evenly through the feed.
   const cards: Card[] = [];
   const queues = perPassage.map((q) => [...q]);
   for (let turn = 0; queues.some((q) => q.length); turn++) {

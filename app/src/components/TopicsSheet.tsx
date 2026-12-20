@@ -82,18 +82,17 @@ export function TopicsSheet({ visible, source, loaded, seen, refreshKey, onOpen,
                 onPress={() => onOpen(item.theme)}
                 style={({ pressed }) => [styles.row, pressed && { opacity: 0.7 }]}
                 accessibilityRole="button"
-                accessibilityLabel={`${item.theme}, ${item.total} cards`}
+                accessibilityLabel={item.theme}
               >
                 <View style={{ flex: 1 }}>
                   <Text style={styles.name}>{item.theme}</Text>
                   <Text style={styles.meta}>
                     {dayLabel(item.dates[0])}
-                    {item.dates.length > 1 ? ` · ${item.dates.length} days` : ""} · {item.cardCount} cards
                   </Text>
                   {item.deeperCount ? (
                     <View style={styles.deeper}>
                       <Ionicons name="compass-outline" size={13} color={colors.gold} />
-                      <Text style={styles.deeperText}>{item.deeperCount} to go deeper</Text>
+                      <Text style={styles.deeperText}>Go deeper</Text>
                     </View>
                   ) : null}
                   <View style={styles.track}>

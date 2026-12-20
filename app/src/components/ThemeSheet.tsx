@@ -45,9 +45,6 @@ export function ThemeSheet({ theme, source, loaded, savedIds, seen, onToggleLike
         kind: "theme",
         key: `theme-${theme}`,
         theme,
-        count: daily.length,
-        days: packs.length,
-        deeper: extra.length,
       };
       if (!extra.length) {
         setItems([header, ...asItems(daily)]);

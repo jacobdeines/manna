@@ -38,11 +38,11 @@ export type FeedItem =
       /** More pieces of this card follow; it counts as seen only on its last one. */
       partial?: boolean;
     }
-  | { kind: "day"; key: string; date: string; theme: string; count: number; isToday: boolean }
+  | { kind: "day"; key: string; date: string; theme: string; isToday: boolean }
   /** Between today's pack and the mixed feed. */
   | { kind: "mix"; key: string; isToday: boolean }
   /** Top of a single theme's feed. */
-  | { kind: "theme"; key: string; theme: string; count: number; days: number; deeper: number }
+  | { kind: "theme"; key: string; theme: string }
   /** Introduces a run of cards inside a topic's feed. */
   | { kind: "section"; key: string; icon: keyof typeof Ionicons.glyphMap; title: string; body: string }
   | { kind: "end"; key: string };
@@ -148,12 +148,10 @@ function CardViewInner({ item, width, height, liked, onToggleLike, onShare, onOp
       >
         <Fit key={part}>
           {item.kind === "day" && (
-            <DayBody date={item.date} theme={item.theme} count={item.count} isToday={item.isToday} />
+            <DayBody date={item.date} theme={item.theme} isToday={item.isToday} />
           )}
           {item.kind === "mix" && <MixBody isToday={item.isToday} />}
-          {item.kind === "theme" && (
-            <ThemeBody theme={item.theme} count={item.count} days={item.days} deeper={item.deeper} />
-          )}
+          {item.kind === "theme" && <ThemeBody theme={item.theme} />}
           {item.kind === "section" && <SectionBody icon={item.icon} title={item.title} body={item.body} />}
           {item.kind === "end" && <EndBody />}
           {card && <Body card={card} part={part} />}
@@ -486,7 +484,7 @@ function WalkBody({ card }: { card: WalkCard }) {
   );
 }
 
-function DayBody({ date, theme, count, isToday }: { date: string; theme: string; count: number; isToday: boolean }) {
+function DayBody({ date, theme, isToday }: { date: string; theme: string; isToday: boolean }) {
   const label =
     date === "seed"
       ? "Welcome to Manna"
@@ -497,9 +495,6 @@ function DayBody({ date, theme, count, isToday }: { date: string; theme: string;
     <View style={styles.center}>
       <Text style={styles.smallCaps}>{label}</Text>
       <Text style={[styles.verse, { fontSize: 40, lineHeight: 50 }]}>{theme}</Text>
-      <Text style={[styles.work, { marginTop: 16 }]}>
-        {count} cards of Scripture, insight and prayer
-      </Text>
       <Ionicons name="chevron-up" size={28} color={colors.faint} style={{ marginTop: 48 }} />
       <Text style={styles.work}>{Platform.OS === "web" ? "Swipe up, scroll, or press ↓" : "Swipe up"}</Text>
     </View>
@@ -520,15 +515,11 @@ function MixBody({ isToday }: { isToday: boolean }) {
   );
 }
 
-function ThemeBody({ theme, count, days, deeper }: { theme: string; count: number; days: number; deeper: number }) {
-  const daily = `${count} cards${days > 1 ? ` from ${days} days` : ""}`;
+function ThemeBody({ theme }: { theme: string }) {
   return (
     <View style={styles.center}>
       <Text style={styles.smallCaps}>Topic</Text>
       <Text style={[styles.verse, { fontSize: 40, lineHeight: 50 }]}>{theme}</Text>
-      <Text style={[styles.work, { marginTop: 16 }]}>
-        {deeper ? `${deeper} go-deeper cards · ${daily} in the daily feed` : daily}
-      </Text>
       <Ionicons name="chevron-up" size={28} color={colors.faint} style={{ marginTop: 48 }} />
       <Text style={styles.work}>{Platform.OS === "web" ? "Swipe up, scroll, or press ↓" : "Swipe up"}</Text>
     </View>
@@ -551,7 +542,7 @@ function EndBody() {
       <Ionicons name="sunny-outline" size={44} color={colors.gold} />
       <Text style={[styles.title, { marginTop: 16 }]}>You're all caught up</Text>
       <Text style={styles.body}>
-        Fresh manna arrives every morning. Keep scrolling to revisit earlier cards, or put the phone down and carry one
+        Fresh manna is on its way. Keep scrolling to revisit earlier cards, or put the phone down and carry one
         thought with you.
       </Text>
     </View>

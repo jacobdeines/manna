@@ -85,7 +85,7 @@ export function Feed() {
 
       const isToday = lead.date === localDate();
       const head: FeedItem[] = [
-        { kind: "day", key: `day-${lead.date}`, date: lead.date, theme: lead.theme, count: lead.cards.length, isToday },
+        { kind: "day", key: `day-${lead.date}`, date: lead.date, theme: lead.theme, isToday },
         ...lead.cards.flatMap((card) => cardItems(card, card.id, lead.theme)),
         { kind: "mix", key: `mix-${lead.date}`, isToday },
       ];
