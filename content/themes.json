@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:06:03.585Z",
+  "updatedAt": "2026-12-20T16:31:55.846Z",
   "themes": [
     {
       "theme": "The character of God",
@@ -47,6 +47,114 @@
       "deeperCount": 8,
       "idPrefixes": [
         "2026-12-16-"
+      ]
+    }
+  ],
+  "seasons": [
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "from": "2026-11-29",
+      "to": "2027-01-06",
+      "themes": [
+        "Advent: waiting for the promised King",
+        "Prophecies of the Messiah",
+        "The Incarnation: God with us",
+        "The birth of Jesus",
+        "Mary's faith and song",
+        "The shepherds and the angels",
+        "Christmas: light in the darkness",
+        "The Magi: a King for the nations"
+      ]
+    },
+    {
+      "id": "new-year",
+      "name": "New Year",
+      "from": "2026-12-30",
+      "to": "2027-01-04",
+      "themes": [
+        "New mercies and new beginnings"
+      ]
+    },
+    {
+      "id": "lent",
+      "name": "Lent",
+      "from": "2027-02-10",
+      "to": "2027-03-20",
+      "themes": [
+        "Lent: return to the Lord",
+        "Repentance",
+        "Fasting and self-denial",
+        "Temptation"
+      ]
+    },
+    {
+      "id": "holy-week",
+      "name": "Holy Week",
+      "from": "2027-03-21",
+      "to": "2027-03-27",
+      "themes": [
+        "Palm Sunday: the humble King",
+        "The Last Supper",
+        "Gethsemane",
+        "The cross",
+        "Good Friday: it is finished"
+      ]
+    },
+    {
+      "id": "easter",
+      "name": "Easter",
+      "from": "2027-03-28",
+      "to": "2027-04-10",
+      "themes": [
+        "The resurrection",
+        "Easter: He is risen",
+        "Meeting the risen Lord"
+      ]
+    },
+    {
+      "id": "pentecost",
+      "name": "Pentecost",
+      "from": "2027-05-13",
+      "to": "2027-05-19",
+      "themes": [
+        "Pentecost: the Spirit poured out",
+        "The Holy Spirit"
+      ]
+    },
+    {
+      "id": "thanksgiving",
+      "name": "Thanksgiving",
+      "from": "2027-11-19",
+      "to": "2027-11-26",
+      "themes": [
+        "Thanksgiving: give thanks in all things",
+        "Gratitude"
+      ]
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "from": "2027-11-28",
+      "to": "2028-01-06",
+      "themes": [
+        "Advent: waiting for the promised King",
+        "Prophecies of the Messiah",
+        "The Incarnation: God with us",
+        "The birth of Jesus",
+        "Mary's faith and song",
+        "The shepherds and the angels",
+        "Christmas: light in the darkness",
+        "The Magi: a King for the nations"
+      ]
+    },
+    {
+      "id": "new-year",
+      "name": "New Year",
+      "from": "2027-12-30",
+      "to": "2028-01-04",
+      "themes": [
+        "New mercies and new beginnings"
       ]
     }
   ]

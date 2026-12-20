@@ -1,0 +1,302 @@
+[
+  {
+    "id": "christmas",
+    "name": "Christmas",
+    "from": {
+      "anchor": "advent",
+      "days": 0
+    },
+    "to": {
+      "anchor": "epiphany",
+      "days": 0
+    },
+    "peak": {
+      "from": {
+        "anchor": "christmas",
+        "days": -6
+      },
+      "to": {
+        "anchor": "christmas",
+        "days": 1
+      }
+    },
+    "themes": {
+      "Advent: waiting for the promised King": [
+        "Isaiah 40:1-11",
+        "Malachi 3:1-4",
+        "Isaiah 11:1-10",
+        "Luke 1:67-79"
+      ],
+      "Prophecies of the Messiah": [
+        "Isaiah 7:10-14",
+        "Micah 5:2-5",
+        "Isaiah 9:6-7",
+        "Jeremiah 23:5-6",
+        "Genesis 3:14-15"
+      ],
+      "The Incarnation: God with us": [
+        "John 1:1-14",
+        "Philippians 2:5-11",
+        "Hebrews 1:1-4",
+        "Galatians 4:4-7",
+        "Hebrews 2:14-18"
+      ],
+      "The birth of Jesus": [
+        "Luke 2:1-7",
+        "Matthew 1:18-25",
+        "Luke 1:26-38",
+        "Titus 2:11-14"
+      ],
+      "Mary's faith and song": [
+        "Luke 1:46-55",
+        "Luke 1:26-38",
+        "Luke 1:39-45",
+        "Luke 2:15-19"
+      ],
+      "The shepherds and the angels": [
+        "Luke 2:8-20",
+        "Isaiah 52:7-10",
+        "Luke 2:25-35",
+        "Zephaniah 3:14-17"
+      ],
+      "Christmas: light in the darkness": [
+        "Isaiah 9:2-7",
+        "John 1:4-9",
+        "Isaiah 60:1-3",
+        "Luke 1:76-79",
+        "2 Corinthians 4:3-6"
+      ],
+      "The Magi: a King for the nations": [
+        "Matthew 2:1-12",
+        "Isaiah 60:1-6",
+        "Psalm 72:8-15",
+        "Matthew 2:13-18"
+      ]
+    },
+    "themeDates": {
+      "Advent: waiting for the promised King": {
+        "to": {
+          "anchor": "christmas",
+          "days": -1
+        }
+      },
+      "Prophecies of the Messiah": {
+        "to": {
+          "anchor": "christmas",
+          "days": 0
+        }
+      },
+      "The Magi: a King for the nations": {
+        "from": {
+          "anchor": "christmas",
+          "days": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "new-year",
+    "name": "New Year",
+    "from": {
+      "anchor": "newYear",
+      "days": -2
+    },
+    "to": {
+      "anchor": "newYear",
+      "days": 3
+    },
+    "themes": {
+      "New mercies and new beginnings": [
+        "Lamentations 3:19-26",
+        "Isaiah 43:16-21",
+        "Psalm 90:1-12",
+        "2 Corinthians 5:17-21",
+        "Revelation 21:1-5"
+      ]
+    }
+  },
+  {
+    "id": "lent",
+    "name": "Lent",
+    "from": {
+      "anchor": "easter",
+      "days": -46
+    },
+    "to": {
+      "anchor": "easter",
+      "days": -8
+    },
+    "themes": {
+      "Lent: return to the Lord": [
+        "Joel 2:12-17",
+        "Isaiah 55:6-9",
+        "Hosea 6:1-3",
+        "Luke 9:18-25"
+      ],
+      "Repentance": [
+        "Psalm 51:1-12",
+        "Psalm 130",
+        "Luke 15:11-24",
+        "2 Corinthians 7:8-11"
+      ],
+      "Fasting and self-denial": [
+        "Isaiah 58:6-9",
+        "Matthew 6:16-21",
+        "Matthew 6:1-6",
+        "Mark 8:34-38"
+      ],
+      "Temptation": [
+        "Matthew 4:1-11",
+        "Genesis 3:1-7",
+        "Hebrews 4:14-16",
+        "1 Corinthians 10:12-13"
+      ]
+    }
+  },
+  {
+    "id": "holy-week",
+    "name": "Holy Week",
+    "from": {
+      "anchor": "easter",
+      "days": -7
+    },
+    "to": {
+      "anchor": "easter",
+      "days": -1
+    },
+    "peak": {
+      "from": {
+        "anchor": "easter",
+        "days": -7
+      },
+      "to": {
+        "anchor": "easter",
+        "days": -1
+      }
+    },
+    "themes": {
+      "Palm Sunday: the humble King": [
+        "Zechariah 9:9-10",
+        "Matthew 21:1-11",
+        "Luke 19:37-44"
+      ],
+      "The Last Supper": [
+        "John 13:1-15",
+        "Luke 22:14-20",
+        "1 Corinthians 11:23-26"
+      ],
+      "Gethsemane": [
+        "Matthew 26:36-46",
+        "Luke 22:39-46",
+        "Hebrews 5:7-9"
+      ],
+      "The cross": [
+        "Isaiah 53:3-7",
+        "Mark 15:33-39",
+        "Colossians 2:13-15",
+        "1 Peter 2:21-25"
+      ],
+      "Good Friday: it is finished": [
+        "John 19:16-30",
+        "Luke 23:32-46",
+        "Psalm 22:1-11"
+      ]
+    }
+  },
+  {
+    "id": "easter",
+    "name": "Easter",
+    "from": {
+      "anchor": "easter",
+      "days": 0
+    },
+    "to": {
+      "anchor": "easter",
+      "days": 13
+    },
+    "peak": {
+      "from": {
+        "anchor": "easter",
+        "days": 0
+      },
+      "to": {
+        "anchor": "easter",
+        "days": 2
+      }
+    },
+    "themes": {
+      "The resurrection": [
+        "1 Corinthians 15:1-8",
+        "1 Corinthians 15:50-58",
+        "Romans 6:3-11",
+        "1 Peter 1:3-9"
+      ],
+      "Easter: He is risen": [
+        "Matthew 28:1-10",
+        "Mark 16:1-8",
+        "Luke 24:1-12",
+        "John 20:1-10"
+      ],
+      "Meeting the risen Lord": [
+        "John 20:11-18",
+        "Luke 24:13-35",
+        "John 20:19-29",
+        "John 21:15-19"
+      ]
+    }
+  },
+  {
+    "id": "pentecost",
+    "name": "Pentecost",
+    "from": {
+      "anchor": "easter",
+      "days": 46
+    },
+    "to": {
+      "anchor": "easter",
+      "days": 52
+    },
+    "themes": {
+      "Pentecost: the Spirit poured out": [
+        "Acts 2:1-13",
+        "Acts 2:14-21",
+        "Acts 2:37-47",
+        "Joel 2:28-29",
+        "Ezekiel 37:1-14"
+      ],
+      "The Holy Spirit": [
+        "John 14:15-27",
+        "John 16:7-15",
+        "Romans 8:9-17",
+        "Galatians 5:16-25"
+      ]
+    }
+  },
+  {
+    "id": "thanksgiving",
+    "name": "Thanksgiving",
+    "from": {
+      "anchor": "thanksgiving",
+      "days": -6
+    },
+    "to": {
+      "anchor": "thanksgiving",
+      "days": 1
+    },
+    "themes": {
+      "Thanksgiving: give thanks in all things": [
+        "Psalm 100",
+        "1 Thessalonians 5:16-18",
+        "Colossians 3:15-17",
+        "Philippians 4:4-7",
+        "Deuteronomy 8:6-18"
+      ],
+      "Gratitude": [
+        "Psalm 103:1-5",
+        "Psalm 107:1-9",
+        "Psalm 136:1-9",
+        "Luke 17:11-19"
+      ]
+    }
+  }
+]

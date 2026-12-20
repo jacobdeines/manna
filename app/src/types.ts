@@ -145,6 +145,8 @@ export interface ThemeIndex {
     /** Card id prefixes for this theme's cards (to count what a reader has seen). */
     idPrefixes?: string[];
   }[];
+  /** Church seasons and holidays from now to about a year ahead; dates inclusive. */
+  seasons?: { id: string; name: string; from: string; to: string; themes: string[] }[];
 }
 
 export type Topic = ThemeIndex["themes"][number];

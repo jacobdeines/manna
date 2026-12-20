@@ -94,6 +94,7 @@ export function Feed() {
     if (!m || filling.current === m) return;
     filling.current = m;
     try {
+      if (!m.hasSeasonal) m.setSeasonal(await source.seasonalThemes());
       while (!archiveDone.current && m.freshLeft() < FRESH_RESERVE) {
         const pack = await source.older();
         if (!pack) {

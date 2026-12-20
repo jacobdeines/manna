@@ -136,6 +136,13 @@ export class PackSource {
     return (this.themes = await loadThemeIndex());
   }
 
+  /** Topics in season today (Christmas, Easter…), from the topic index. */
+  async seasonalThemes(): Promise<string[]> {
+    const index = await this.themeIndex();
+    const today = localDate();
+    return (index?.seasons ?? []).filter((s) => s.from <= today && today <= s.to).flatMap((s) => s.themes);
+  }
+
   /** Packs on this device: the ones on screen, the cached ones and the welcome pack, as released today. */
   private async local(loaded: Pack[]): Promise<Pack[]> {
     const byDate = new Map<string, Pack>();
@@ -177,7 +184,12 @@ export class PackSource {
       }
     }
     for (const t of topics) t.dates.sort((a, b) => byNewest({ date: a }, { date: b }));
-    return topics.filter((t) => t.dates.length).sort((a, b) => byNewest({ date: a.dates[0] }, { date: b.dates[0] }));
+    // In-season topics (Christmas, Easter…) lead the list, then the most recent.
+    const seasonal = (await this.seasonalThemes()).map((s) => s.toLowerCase());
+    const inSeason = (t: Topic) => (seasonal.includes(t.theme.toLowerCase()) ? 0 : 1);
+    return topics
+      .filter((t) => t.dates.length)
+      .sort((a, b) => inSeason(a) - inSeason(b) || byNewest({ date: a.dates[0] }, { date: b.dates[0] }));
   }
 
   /**

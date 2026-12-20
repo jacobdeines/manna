@@ -20,6 +20,7 @@ import {
   type PassageExtra,
   type WalkSummary,
 } from "./claude.js";
+import { activeSeasons, upcomingWindows, type Season } from "./seasons.js";
 import { advanceWalk, loadHistory, pick, saveHistory, seededRandom, walkProgress } from "./rotation.js";
 import type { Card, DeeperFile, Pack, PackIndex, ThemeIndex } from "./types.js";
 
@@ -52,13 +53,14 @@ const config = readJson<{
   /** Days a pack is spread over when EVERY_N_DAYS isn't set (the workflow sets it). */
   releaseOverDays?: number;
   voicesPerDay: number;
-  cooldownDays: { passage: number; voice: number; theme: number };
+  cooldownDays: { passage: number; voice: number; theme: number; seasonalTheme?: number };
   chapterWalk: { enabled: boolean; start: { book: string; chapter: number } };
   deeper?: { enabled: boolean; passages: number; themesPerPack?: number };
   recentTitlesForPrompt: number;
   packsInIndex: number;
 }>(path.join(root, "config.json"));
 const themes = readJson<string[]>(path.join(root, "data", "themes.json"));
+const seasons = readJson<Season[]>(path.join(root, "data", "seasons.json"));
 const catalog = readJson<string[]>(path.join(root, "data", "passages.json"));
 const voices = readJson<{ id: string; quote: string; author: string; work: string; year?: string }[]>(
   path.join(root, "data", "voices.json"),
@@ -239,7 +241,7 @@ function themeOfCard(card: Card, pack: Pack): string | undefined {
 }
 
 /** Rebuilds themes.json from every pack and deeper file on disk. */
-function writeThemeIndex(dir: string) {
+function writeThemeIndex(dir: string, date: string) {
   const byTheme = new Map<string, ThemeIndex["themes"][number]>();
   const entryFor = (theme: string) => {
     const slug = slugify(theme);
@@ -286,6 +288,8 @@ function writeThemeIndex(dir: string) {
   const index: ThemeIndex = {
     updatedAt: new Date().toISOString(),
     themes: [...byTheme.values()].sort((a, b) => b.dates[0].localeCompare(a.dates[0])),
+    // The app favors in-season topics in the feed and the Topics list.
+    seasons: upcomingWindows(seasons, date).map(({ id, name, from, to, themes }) => ({ id, name, from, to, themes })),
   };
   fs.writeFileSync(path.join(dir, "themes.json"), JSON.stringify(index, null, 2) + "\n");
   return index.themes.length;
@@ -305,12 +309,12 @@ function shuffled<T>(items: T[], rand: () => number): T[] {
 
 async function main() {
   // --reindex only rebuilds themes.json from the packs and deeper files on disk.
+  const date = arg("date") ?? todayIn(config.timezone ?? "America/New_York");
   if (flag("reindex")) {
-    console.log(`themes.json lists ${writeThemeIndex(contentDir)} themes`);
+    console.log(`themes.json lists ${writeThemeIndex(contentDir, date)} themes`);
     return;
   }
   const dryRun = flag("dry-run");
-  const date = arg("date") ?? todayIn(config.timezone ?? "America/New_York");
   const packFile = path.join(contentDir, "packs", `${date}.json`);
   const historyFile = path.join(contentDir, "state", "history.json");
   const indexFile = path.join(contentDir, "index.json");
@@ -336,15 +340,42 @@ async function main() {
   // --- Choose today's material -------------------------------------------------
   // Each pack covers a few themes, each with a couple of passages, so the feed changes
   // subject often. Catalog passages are general; the model-suggested ones fit their theme.
-  const todaysThemes = pick(themes, history.themes, config.themesPerPack ?? 1, date, config.cooldownDays.theme, rand);
-  const catalogRefs = pick(
-    catalog,
-    history.passages,
-    (config.catalogPassagesPerTheme ?? 1) * todaysThemes.length,
-    date,
-    config.cooldownDays.passage,
-    rand,
-  );
+  // In a church season or near a holiday, one theme slot (every slot on the days around the
+  // holiday itself) goes to the season's themes, and those themes draw on the season's passages.
+  const slots = config.themesPerPack ?? 1;
+  const inSeason = activeSeasons(seasons, date);
+  const seasonFor = new Map<string, Season>();
+  for (const { season, themes: fitting } of inSeason) for (const t of fitting) if (!seasonFor.has(t)) seasonFor.set(t, season);
+  const seasonalSlots = inSeason.length === 0 ? 0 : inSeason.some((s) => s.peak) ? slots : Math.min(1, slots);
+  const seasonalThemes = pick([...seasonFor.keys()], history.themes, seasonalSlots, date, config.cooldownDays.seasonalTheme ?? 6, rand);
+  const todaysThemes = [
+    ...seasonalThemes,
+    ...pick(themes, history.themes, slots - seasonalThemes.length, date, config.cooldownDays.theme, rand, new Set(seasonalThemes)),
+  ];
+  const occasion = inSeason.length
+    ? `Season: ${inSeason.map((s) => s.season.name).join(" and ")} (today is ${date}). Let the season shape the writing where it fits naturally; don't force it.`
+    : undefined;
+  if (inSeason.length) console.log(`In season: ${inSeason.map((s) => `${s.season.name}${s.peak ? " (peak)" : ""}`).join(", ")}`);
+  const perTheme = config.catalogPassagesPerTheme ?? 1;
+  const catalogRefs: string[] = [];
+  const offCooldown = (refs: string[]) =>
+    refs.filter((r) => !history.passages[r] || Date.parse(date) - Date.parse(history.passages[r]) >= config.cooldownDays.passage * 86_400_000);
+  for (const theme of todaysThemes) {
+    const season = seasonFor.get(theme);
+    // A seasonal theme uses its own passages; once those are used this season, others from
+    // the same season; only then does a passage come back.
+    const own = season?.themes[theme];
+    const pool = !own
+      ? catalog
+      : offCooldown(own).length
+        ? own
+        : offCooldown(Object.values(season!.themes).flat()).length
+          ? [...new Set(Object.values(season!.themes).flat())]
+          : own;
+    catalogRefs.push(
+      ...pick(pool, history.passages, perTheme, date, config.cooldownDays.passage, rand, new Set(catalogRefs)),
+    );
+  }
   const todaysVoices = pick(
     voices.map((v) => v.id),
     history.voices,
@@ -358,7 +389,6 @@ async function main() {
 
   /** Today's passages, each with the theme it serves. */
   const chosen: { passage: Passage; theme: string }[] = [];
-  const perTheme = config.catalogPassagesPerTheme ?? 1;
   for (const [i, theme] of todaysThemes.entries()) {
     for (const ref of catalogRefs.slice(i * perTheme, (i + 1) * perTheme)) {
       chosen.push({ passage: await fetchPassage(ref, config.translation), theme });
@@ -375,7 +405,7 @@ async function main() {
     for (const theme of todaysThemes) {
       const avoid = [...new Set([...recentlyUsed, ...chosen.map((c) => c.passage.ref)])];
       try {
-        const { suggestions } = await writer.suggestPassages({ theme, avoid });
+        const { suggestions } = await writer.suggestPassages({ theme, avoid, occasion });
         let added = 0;
         for (const s of suggestions) {
           if (added >= aiPerTheme) break;
@@ -426,6 +456,7 @@ async function main() {
       chosen.map(({ passage: p, theme }, i) =>
         writer.passageCards({
           theme,
+          occasion,
           ref: p.ref,
           translation: p.translation,
           numberedText: numbered(p),
@@ -436,6 +467,7 @@ async function main() {
     ),
     writer.dayCards({
       themes: todaysThemes,
+      occasion,
       passages: passages.map((p) => ({ ref: p.ref, text: readingText(p) })),
       voices: todaysVoices,
       recentTitles,
@@ -647,7 +679,7 @@ async function main() {
       }
     }
   }
-  const themeCount = writeThemeIndex(contentDir);
+  const themeCount = writeThemeIndex(contentDir, date);
   console.log(`themes.json lists ${themeCount} themes`);
 
   {

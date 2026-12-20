@@ -35,6 +35,8 @@ const PASSAGE_TYPES = new Set<Card["type"]>(["verse", "explainer", "context", "w
 const RUNS_PER_BREAK = 2;
 /** Cards released within this many days (today counts as 0) are marked New. */
 const NEW_WITHIN_DAYS = 1;
+/** How much likelier an unread passage on an in-season topic is to come up next. */
+const SEASONAL_WEIGHT = 4;
 
 /** "Exodus 16:11-18" -> "Exodus 16", "1 John 4:7" -> "1 John 4". */
 export function chapterOf(ref: string): string {
@@ -128,6 +130,8 @@ export class Mixer {
   private versesFrom = new Map<string, number>();
   private verseNext = true;
   private lastRun = "";
+  /** Topics in season (Christmas, Easter…), lower-cased; null until the topic index is read. */
+  private seasonal: Set<string> | null = null;
 
   constructor(
     private seen: SeenMap,
@@ -143,6 +147,15 @@ export class Mixer {
         this.groups.push(g);
       }
     }
+  }
+
+  /** Topics in season today: unread ones come up more often, and they come back first as repeats. */
+  setSeasonal(themes: Iterable<string>) {
+    this.seasonal = new Set([...themes].map((t) => t.toLowerCase()));
+  }
+
+  get hasSeasonal() {
+    return this.seasonal !== null;
   }
 
   get size() {
@@ -194,7 +207,10 @@ export class Mixer {
         brandNew.sort((a, b) => byNewest(a, b) || a.order - b.order);
         return this.take(this.spaced(brandNew)[0], true, "New");
       }
-      const group = this.pickWeighted(this.spaced(fresh), (g) => 1 + 3 * Math.exp(-this.ageDays(g, now) / 3));
+      const group = this.pickWeighted(
+        this.spaced(fresh),
+        (g) => (1 + 3 * Math.exp(-this.ageDays(g, now) / 3)) * (this.inSeason(g) ? SEASONAL_WEIGHT : 1),
+      );
       return this.take(group, true);
     }
     let stale = this.pool((g) => !g.single);
@@ -204,8 +220,12 @@ export class Mixer {
       stale = this.pool((g) => !g.single);
       if (!stale.length) return null;
     }
-    // Longest unseen first, with a little variety among the oldest few.
+    // Longest unseen first, with a little variety among the oldest few. In a season, its
+    // topics take every other repeat while they last.
     stale.sort((a, b) => this.lastSeen(a) - this.lastSeen(b));
+    this.seasonalTurn = !this.seasonalTurn;
+    const seasonal = stale.filter((g) => this.inSeason(g));
+    if (this.seasonalTurn && seasonal.length) stale = seasonal;
     const oldest = this.spaced(stale).slice(0, 3);
     return this.take(oldest[Math.floor(this.random() * oldest.length)], false, "From earlier");
   }
@@ -316,6 +336,12 @@ export class Mixer {
   private spaced(groups: Group[]): Group[] {
     const ok = groups.filter((g) => !g.theme || !this.lastThemes.includes(g.theme));
     return ok.length ? ok : groups;
+  }
+
+  private seasonalTurn = false;
+
+  private inSeason(g: Group) {
+    return !!g.theme && !!this.seasonal?.has(g.theme.toLowerCase());
   }
 
   private isFresh(g: Group) {

@@ -26,6 +26,8 @@ Where each card comes from:
 | Voices of the church | Hand-curated, verified public-domain quotes in `generator/data/voices.json`. AI only adds a one-line note connecting the quote to the day. |
 | Explainer, background, word study, reflection, devotional, chapter summary | Written by Claude from the real passage text, labeled **AI-assisted** in the app. |
 
+**Seasons and holidays.** `generator/data/seasons.json` lists Advent and Christmas, New Year, Lent, Holy Week, Easter, Pentecost and (US) Thanksgiving. Each has its dates relative to Christmas, Easter or Thanksgiving, its own themes, and passages for each theme. Advent themes stop at Christmas and the Magi start after it (`themeDates`). In a season, one of each pack's two themes is a seasonal one; on the days around the holiday itself (`peak`: Dec 19–26, Holy Week, Easter weekend) both are. The prompts also mention the season. `content/themes.json` lists the season dates for the coming year, and the app uses them: unread passages on in-season topics come up about twice as often, they take every other repeat once everything is read, and they lead the Topics list. Seasonal themes have their own short cooldown (`cooldownDays.seasonalTheme`, 6 days), so each comes back a few times in a long season, with different passages.
+
 **Avoiding repeats.** `content/state/history.json` records when each theme, passage and quote was last used. Each one has a cooldown (`generator/config.json → cooldownDays`). Items off cooldown are picked first (never-used ones before the rest); when everything is on cooldown, the least recently used come back first, so the library cycles around on its own. With the defaults:
 
 - 60 themes, each at most once a month; at two themes every other day, a theme comes back about every two months.
@@ -95,6 +97,6 @@ iOS works from the same code. Installing on an iPhone without the App Store need
 ## Extending
 
 - **More voices:** add verified quotes to `generator/data/voices.json`, with a precise source (work, chapter or section). Public-domain sources include Spurgeon's *Morning and Evening*, Matthew Henry's commentary, Augustine, Calvin, Bunyan, à Kempis and the historic catechisms and creeds (most are on ccel.org).
-- **More passages / themes:** edit `generator/data/passages.json` and `themes.json`.
+- **More passages / themes:** edit `generator/data/passages.json` and `themes.json`; seasonal ones in `seasons.json`.
 - **Translation:** `translation` in `config.json` (`web` or `kjv`).
 - **Seed pack:** `generator/seed/seed-draft.json` is the hand-written pack bundled into the app for first launch and offline use. `npm run seed` fills in its scripture text and writes `app/assets/seed-pack.json`.

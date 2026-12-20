@@ -238,6 +238,8 @@ export class ContentWriter {
 
   passageCards(args: {
     theme: string;
+    /** The church season or holiday, when there is one. */
+    occasion?: string;
     ref: string;
     translation: string;
     numberedText: string;
@@ -247,7 +249,7 @@ export class ContentWriter {
     const wanted = ["a spotlight verse with a short kicker", "an explainer", ...args.extras.map((e) => extraNames[e])];
     return this.ask(
       passageSchema(args.extras),
-      `Today's theme: ${args.theme}
+      `${args.occasion ? `${args.occasion}\n\n` : ""}Today's theme: ${args.theme}
 
 Passage: ${args.ref} (${args.translation})
 <passage>
@@ -263,13 +265,14 @@ Write these cards for this passage: ${wanted.join(", ")}. Let the passage speak 
 
   dayCards(args: {
     themes: string[];
+    occasion?: string;
     passages: { ref: string; text: string }[];
     voices: { id: string; quote: string; author: string; work: string }[];
     recentTitles: string[];
   }): Promise<DayCards> {
     return this.ask(
       DayCards,
-      `Today's themes: ${args.themes.join("; ")}
+      `${args.occasion ? `${args.occasion}\n\n` : ""}Today's themes: ${args.themes.join("; ")}
 
 Today's passages:
 ${args.passages.map((p) => `<passage ref="${p.ref}">\n${p.text}\n</passage>`).join("\n")}
@@ -298,10 +301,10 @@ Summarize the chapter for someone reading along.`,
     );
   }
 
-  suggestPassages(args: { theme: string; avoid: string[] }): Promise<PassageSuggestions> {
+  suggestPassages(args: { theme: string; avoid: string[]; occasion?: string }): Promise<PassageSuggestions> {
     return this.ask(
       PassageSuggestions,
-      `Today's theme: ${args.theme}
+      `${args.occasion ? `${args.occasion}\n\n` : ""}Today's theme: ${args.theme}
 
 Suggest 3 Bible passages of 3-12 verses that speak to this theme. Favor passages that are less familiar but rewarding, from across both Testaments. Use standard English book names and chapter:verse references. Do not suggest any of these, which were used recently:
 ${args.avoid.join(", ")}`,
