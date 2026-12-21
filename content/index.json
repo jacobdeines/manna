@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-19T14:06:51.632Z",
+  "updatedAt": "2026-12-21T17:53:47.945Z",
   "packs": [
+    {
+      "date": "2026-12-21",
+      "theme": "Advent: waiting for the promised King & Mary's faith and song",
+      "themes": [
+        "Advent: waiting for the promised King",
+        "Mary's faith and song"
+      ],
+      "cardCount": 18
+    },
     {
       "date": "2026-12-19",
       "theme": "The character of God",

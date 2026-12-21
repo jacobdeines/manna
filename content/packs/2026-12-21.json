@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "theme": "Advent: waiting for the promised King & Mary's faith and song",
+  "themes": [
+    "Advent: waiting for the promised King",
+    "Mary's faith and song"
+  ],
+  "generatedAt": "2026-12-21T17:53:45.554Z",
+  "model": "claude-opus-5-5",
+  "translation": "BSB",
+  "cards": [
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Isaiah 11:1",
+      "text": "Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit.",
+      "translation": "BSB",
+      "kicker": "New life from a dead stump",
+      "group": "Isaiah 11:1-10",
+      "theme": "Advent: waiting for the promised King",
+      "texts": {
+        "BSB": "Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit.",
+        "WEB": "A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit.",
+        "KJV": "And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:",
+        "ASV": "And there shall come forth a shoot out of the stock of Jesse, and a branch out of his roots shall bear fruit.",
+        "YLT": "And a rod hath come out from the stock of Jesse, And a branch from his roots is fruitful."
+      }
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Isaiah 11:1-10",
+      "title": "A King worth waiting for",
+      "body": "Isaiah pictures David's royal family as a tree cut down to a stump. Yet a green shoot pushes up from it. This coming King is filled with God's Spirit. He doesn't judge by appearances. He is fair to the poor and the overlooked, and he deals with evil by his word alone. Under his rule, even nature is healed: predator and prey rest together, and a child plays safely. Christians have long seen this King in Jesus, born in David's town. He has begun this reign, and we wait for its fullness.",
+      "passageText": "1 Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit. 2 The Spirit of the LORD will rest on Him— the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD. 3 And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear, 4 but with righteousness He will judge the poor, and with equity He will decide for the lowly of the earth. He will strike the earth with the rod of His mouth and slay the wicked with the breath of His lips. 5 Righteousness will be the belt around His hips, and faithfulness the sash around His waist. 6 The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them. 7 The cow will graze with the bear, their young will lie down together, and the lion will eat straw like the ox. 8 The infant will play by the cobra’s den, and the toddler will reach into the viper’s nest. 9 They will neither harm nor destroy on all My holy mountain, for the earth will be full of the knowledge of the LORD as the sea is full of water. 10 On that day the Root of Jesse will stand as a banner for the peoples. The nations will seek Him, and His place of rest will be glorious.",
+      "translation": "BSB",
+      "group": "Isaiah 11:1-10",
+      "theme": "Advent: waiting for the promised King",
+      "passageTexts": {
+        "BSB": "1 Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit. 2 The Spirit of the LORD will rest on Him— the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD. 3 And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear, 4 but with righteousness He will judge the poor, and with equity He will decide for the lowly of the earth. He will strike the earth with the rod of His mouth and slay the wicked with the breath of His lips. 5 Righteousness will be the belt around His hips, and faithfulness the sash around His waist. 6 The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them. 7 The cow will graze with the bear, their young will lie down together, and the lion will eat straw like the ox. 8 The infant will play by the cobra’s den, and the toddler will reach into the viper’s nest. 9 They will neither harm nor destroy on all My holy mountain, for the earth will be full of the knowledge of the LORD as the sea is full of water. 10 On that day the Root of Jesse will stand as a banner for the peoples. The nations will seek Him, and His place of rest will be glorious.",
+        "WEB": "1 A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit. 2 The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD. 3 His delight will be in the fear of the LORD. He will not judge by the sight of his eyes, neither decide by the hearing of his ears; 4 but he will judge the poor with righteousness, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked. 5 Righteousness will be the belt around his waist, and faithfulness the belt around his waist. 6 The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them. 7 The cow and the bear will graze. Their young ones will lie down together. The lion will eat straw like the ox. 8 The nursing child will play near a cobra’s hole, and the weaned child will put his hand on the viper’s den. 9 They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea. 10 It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious.",
+        "KJV": "1 And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: 2 And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD; 3 And shall make him of quick understanding in the fear of the LORD: and he shall not judge after the sight of his eyes, neither reprove after the hearing of his ears: 4 But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked. 5 And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins. 6 The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them. 7 And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox. 8 And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the cockatrice’ den. 9 They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea. 10 ¶ And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.",
+        "ASV": "1 And there shall come forth a shoot out of the stock of Jesse, and a branch out of his roots shall bear fruit. 2 And the Spirit of Jehovah shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of Jehovah. 3 And his delight shall be in the fear of Jehovah; and he shall not judge after the sight of his eyes, neither decide after the hearing of his ears; 4 but with righteousness shall he judge the poor, and decide with equity for the meek of the earth; and he shall smite the earth with the rod of his mouth; and with the breath of his lips shall he slay the wicked. 5 And righteousness shall be the girdle of his waist, and faithfulness the girdle of his loins. 6 And the wolf shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them. 7 And the cow and the bear shall feed; their young ones shall lie down together; and the lion shall eat straw like the ox. 8 And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the adder’s den. 9 They shall not hurt nor destroy in all my holy mountain; for the earth shall be full of the knowledge of Jehovah, as the waters cover the sea. 10 And it shall come to pass in that day, that the root of Jesse, that standeth for an ensign of the peoples, unto him shall the nations seek; and his resting-place shall be glorious.",
+        "YLT": "1 And a rod hath come out from the stock of Jesse, And a branch from his roots is fruitful. 2 Rested on him hath the Spirit of Jehovah, The spirit of wisdom and understanding, The spirit of counsel and might, The spirit of knowledge and fear of Jehovah. 3 To refresh him in the fear of Jehovah, And by the sight of his eyes he judgeth not, Nor by the hearing of his ears decideth. 4 And he hath judged in righteousness the poor, And decided in uprightness for the humble of earth, And hath smitten earth with the rod of his mouth, And with the breath of his lips he putteth the wicked to death. 5 And righteousness hath been the girdle of his loins, And faithfulness — the girdle of his reins. 6 And a wolf hath sojourned with a lamb, And a leopard with a kid doth lie down, And calf, and young lion, and fatling [are] together, And a little youth is leader over them. 7 And cow and bear do feed, Together lie down their young ones, And a lion as an ox eateth straw. 8 And played hath a suckling by the hole of an asp, And on the den of a cockatrice Hath the weaned one put his hand. 9 Evil they do not, nor destroy in all My holy mountain, For full hath been the earth with the knowledge of Jehovah, As the waters are covering the sea. 10 And there hath been, in that day, A root of Jesse that is standing for an ensign of peoples, Unto him do nations seek, And his rest hath been — honour!"
+      }
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-reflect-3",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Isaiah 11:1-10",
+      "prompt": "What in your life looks like a stump right now? What might it mean to wait there for God to bring new growth?",
+      "group": "Isaiah 11:1-10",
+      "theme": "Advent: waiting for the promised King"
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-context-4",
+      "ai": true,
+      "type": "context",
+      "ref": "Isaiah 11:1-10",
+      "title": "Why Jesse, not David?",
+      "body": "Jesse was King David's father, a farmer in Bethlehem (1 Samuel 16). By naming Jesse, Isaiah goes back before the palace to the family's humble roots. The lines just before this chapter describe God felling a proud forest like an axe. Then, in contrast, a fragile shoot appears. Centuries later, Paul quoted verse 10 in Romans 15:12. He saw the nations' hope fulfilled in Jesus.",
+      "group": "Isaiah 11:1-10",
+      "theme": "Advent: waiting for the promised King"
+    },
+    {
+      "id": "2026-12-21-walk-16",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 5",
+      "title": "Three People No One Else Could Help",
+      "summary": "Jesus meets three people who were out of options. A man tormented by many demons lives among the tombs, and no chains can hold him. Jesus sets him free and sends him home to tell what God has done. A woman who has been bleeding for twelve years touches His cloak and is healed. Jesus calls her \"Daughter.\" Jairus's little girl dies, and Jesus takes her hand and says, \"Get up.\" Against chaos, sickness and death, Jesus is stronger, and He is tender with each person.",
+      "keyVerse": {
+        "ref": "Mark 5:36",
+        "text": "But Jesus overheard their conversation and said to Jairus, “ Do not be afraid; just believe.”",
+        "texts": {
+          "BSB": "But Jesus overheard their conversation and said to Jairus, “ Do not be afraid; just believe.”",
+          "WEB": "But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue, “Don’t be afraid, only believe.”",
+          "KJV": "As soon as Jesus heard the word that was spoken, he saith unto the ruler of the synagogue, Be not afraid, only believe.",
+          "ASV": "But Jesus, not heeding the word spoken, saith unto the ruler of the synagogue, Fear not, only believe.",
+          "YLT": "And Jesus immediately, having heard the word that is spoken, saith to the chief of the synagogue, 'Be not afraid, only believe.'"
+        }
+      },
+      "takeaway": "When every other help has failed you, Jesus is still able, and He comes close enough to call you by name and take your hand.",
+      "progress": "Mark 5 of 16"
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-verse-8",
+      "ai": false,
+      "type": "verse",
+      "ref": "Luke 2:19",
+      "text": "But Mary treasured up all these things and pondered them in her heart.",
+      "translation": "BSB",
+      "kicker": "While everyone talked, she kept",
+      "group": "Luke 2:15-19",
+      "theme": "Mary's faith and song",
+      "texts": {
+        "BSB": "But Mary treasured up all these things and pondered them in her heart.",
+        "WEB": "But Mary kept all these sayings, pondering them in her heart.",
+        "KJV": "But Mary kept all these things, and pondered them in her heart.",
+        "ASV": "But Mary kept all these sayings, pondering them in her heart.",
+        "YLT": "and Mary was preserving all these things, pondering in her heart;"
+      }
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-explainer-9",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Luke 2:15-19",
+      "title": "Amazed crowds, one quiet heart",
+      "body": "The shepherds don't keep the angels' news to themselves. They hurry to Bethlehem, find the baby just as they were told, and then tell everyone. People are amazed. Then Luke turns to Mary. She \"treasured up\" these things. The word means keeping something safe. She also \"pondered\" them, a word that pictures setting pieces side by side to see how they fit. Amazement can fade by morning. Mary holds on and keeps thinking. Her faith here isn't loud. She is paying patient attention to what God is doing, even before she understands all of it.",
+      "passageText": "15 When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.” 16 So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger. 17 After they had seen the Child, they spread the message they had received about Him. 18 And all who heard it were amazed at what the shepherds said to them. 19 But Mary treasured up all these things and pondered them in her heart.",
+      "translation": "BSB",
+      "group": "Luke 2:15-19",
+      "theme": "Mary's faith and song",
+      "passageTexts": {
+        "BSB": "15 When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.” 16 So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger. 17 After they had seen the Child, they spread the message they had received about Him. 18 And all who heard it were amazed at what the shepherds said to them. 19 But Mary treasured up all these things and pondered them in her heart.",
+        "WEB": "15 When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.” 16 They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough. 17 When they saw it, they publicized widely the saying which was spoken to them about this child. 18 All who heard it wondered at the things which were spoken to them by the shepherds. 19 But Mary kept all these sayings, pondering them in her heart.",
+        "KJV": "15 And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us. 16 And they came with haste, and found Mary, and Joseph, and the babe lying in a manger. 17 And when they had seen it, they made known abroad the saying which was told them concerning this child. 18 And all they that heard it wondered at those things which were told them by the shepherds. 19 But Mary kept all these things, and pondered them in her heart.",
+        "ASV": "15 And it came to pass, when the angels went away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing that is come to pass, which the Lord hath made known unto us. 16 And they came with haste, and found both Mary and Joseph, and the babe lying in the manger. 17 And when they saw it, they made known concerning the saying which was spoken to them about this child. 18 And all that heard it wondered at the things which were spoken unto them by the shepherds. 19 But Mary kept all these sayings, pondering them in her heart.",
+        "YLT": "15 And it came to pass, when the messengers were gone away from them to the heavens, that the men, the shepherds, said unto one another, 'We may go over indeed unto Bethlehem, and see this thing that hath come to pass, that the Lord did make known to us.' 16 And they came, having hasted, and found both Mary, and Joseph, and the babe lying in the manger, 17 and having seen, they made known abroad concerning the saying spoken to them concerning the child. 18 And all who heard, did wonder concerning the things spoken by the shepherds unto them; 19 and Mary was preserving all these things, pondering in her heart;"
+      }
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-reflect-10",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Luke 2:15-19",
+      "prompt": "This Christmas week, what has God shown you that you want to hold onto and think about, not just admire for a moment?",
+      "group": "Luke 2:15-19",
+      "theme": "Mary's faith and song"
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-voice-17",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "heidelberg-q1",
+      "quote": "What is thy only comfort in life and death? That I with body and soul, both in life and death, am not my own, but belong unto my faithful Saviour Jesus Christ.",
+      "author": "The Heidelberg Catechism",
+      "work": "Question and Answer 1",
+      "year": "1563",
+      "note": "Simeon, who waited for Israel's consolation, could face death in peace once he held Christ, which is the same comfort this answer gives to everyone who belongs to Jesus.",
+      "theme": "Advent: waiting for the promised King"
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-voice-18",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "westminster-q1",
+      "quote": "What is the chief end of man? Man's chief end is to glorify God, and to enjoy him for ever.",
+      "author": "The Westminster Shorter Catechism",
+      "work": "Question 1",
+      "year": "1647",
+      "note": "Hannah's prayer, which Mary's later song echoes, is joy in God for His own sake, and this answer says that kind of joy is what we were made for.",
+      "theme": "Mary's faith and song"
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-verse-5",
+      "ai": false,
+      "type": "verse",
+      "ref": "Luke 2:30",
+      "text": "For my eyes have seen Your salvation,",
+      "translation": "BSB",
+      "kicker": "A long wait ends in his arms",
+      "group": "Luke 2:25-32",
+      "theme": "Advent: waiting for the promised King",
+      "release": "2026-12-22",
+      "texts": {
+        "BSB": "For my eyes have seen Your salvation,",
+        "WEB": "for my eyes have seen your salvation,",
+        "KJV": "For mine eyes have seen thy salvation,",
+        "ASV": "For mine eyes have seen thy salvation,",
+        "YLT": "because mine eyes did see Thy salvation,"
+      }
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-explainer-6",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Luke 2:25-32",
+      "title": "An old man holds the promise",
+      "body": "Mary and Joseph bring baby Jesus to the temple for the rites the Law required. Simeon is already there because the Spirit led him. He has spent years waiting, holding on to God's word that he would see the Messiah before he died. Now he takes the child in his arms and sings. He calls this baby God's salvation, a light for the nations and the glory of Israel. The church has sung his song for centuries. It is known as the Nunc Dimittis, Latin for \"now you dismiss.\" Simeon's waiting ended in peace because God kept His word, and God's promises still hold.",
+      "passageText": "25 Now there was a man in Jerusalem named Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was upon him. 26 The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ. 27 Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law, 28 Simeon took Him in his arms and blessed God, saying: 29 “Sovereign Lord, as You have promised, You now dismiss Your servant in peace. 30 For my eyes have seen Your salvation, 31 which You have prepared in the sight of all people, 32 a light for revelation to the Gentiles, and for glory to Your people Israel.”",
+      "translation": "BSB",
+      "group": "Luke 2:25-32",
+      "theme": "Advent: waiting for the promised King",
+      "release": "2026-12-22",
+      "passageTexts": {
+        "BSB": "25 Now there was a man in Jerusalem named Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was upon him. 26 The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ. 27 Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law, 28 Simeon took Him in his arms and blessed God, saying: 29 “Sovereign Lord, as You have promised, You now dismiss Your servant in peace. 30 For my eyes have seen Your salvation, 31 which You have prepared in the sight of all people, 32 a light for revelation to the Gentiles, and for glory to Your people Israel.”",
+        "WEB": "25 Behold, there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, looking for the consolation of Israel, and the Holy Spirit was on him. 26 It had been revealed to him by the Holy Spirit that he should not see death before he had seen the Lord’s Christ. 27 He came in the Spirit into the temple. When the parents brought in the child, Jesus, that they might do concerning him according to the custom of the law, 28 then he received him into his arms and blessed God, and said, 29 “Now you are releasing your servant, Master, according to your word, in peace; 30 for my eyes have seen your salvation, 31 which you have prepared before the face of all peoples; 32 a light for revelation to the nations, and the glory of your people Israel.”",
+        "KJV": "25 And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him. 26 And it was revealed unto him by the Holy Ghost, that he should not see death, before he had seen the Lord’s Christ. 27 And he came by the Spirit into the temple: and when the parents brought in the child Jesus, to do for him after the custom of the law, 28 Then took he him up in his arms, and blessed God, and said, 29 Lord, now lettest thou thy servant depart in peace, according to thy word: 30 For mine eyes have seen thy salvation, 31 Which thou hast prepared before the face of all people; 32 A light to lighten the Gentiles, and the glory of thy people Israel.",
+        "ASV": "25 And behold, there was a man in Jerusalem, whose name was Simeon; and this man was righteous and devout, looking for the consolation of Israel: and the Holy Spirit was upon him. 26 And it had been revealed unto him by the Holy Spirit, that he should not see death, before he had seen the Lord’s Christ. 27 And he came in the Spirit into the temple: and when the parents brought in the child Jesus, that they might do concerning him after the custom of the law, 28 then he received him into his arms, and blessed God, and said, 29 Now lettest thou thy servant depart, Lord, According to thy word, in peace; 30 For mine eyes have seen thy salvation, 31 Which thou hast prepared before the face of all peoples; 32 A light for revelation to the Gentiles, And the glory of thy people Israel.",
+        "YLT": "25 And lo, there was a man in Jerusalem, whose name [is] Simeon, and this man is righteous and devout, looking for the comforting of Israel, and the Holy Spirit was upon him, 26 and it hath been divinely told him by the Holy Spirit — not to see death before he may see the Christ of the Lord. 27 And he came in the Spirit to the temple, and in the parents bringing in the child Jesus, for their doing according to the custom of the law regarding him, 28 then he took him in his arms, and blessed God, and he said, 29 'Now Thou dost send away Thy servant, Lord, according to Thy word, in peace, 30 because mine eyes did see Thy salvation, 31 which Thou didst prepare before the face of all the peoples, 32 a light to the uncovering of nations, and the glory of Thy people Israel.'"
+      }
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-wordstudy-7",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Luke 2:25-32",
+      "englishWord": "consolation",
+      "original": "παράκλησις",
+      "transliteration": "paraklēsis",
+      "language": "Greek",
+      "strongs": "G3874",
+      "meaning": "comfort; one called alongside to help",
+      "body": "This word carries the idea of someone coming close to bring comfort. It echoes Isaiah 40:1, \"Comfort, comfort my people,\" where the Greek Old Testament uses the related verb. Simeon was waiting for that promised comfort for his people. He found it in a baby small enough to hold. In Advent you wait with him, and the comfort God promised has already come close in Jesus.",
+      "group": "Luke 2:25-32",
+      "theme": "Advent: waiting for the promised King",
+      "release": "2026-12-22",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-21-advent-waiting-for-the-promised-king-devotional-15",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Luke 2:25-32",
+      "title": "Salvation small enough to hold",
+      "body": "Simeon was waiting. Luke says he waited for \"the consolation of Israel,\" meaning the comfort God had promised His people. The Holy Spirit had told him he would not die before he saw the Lord's Christ, God's anointed King.\n\nThen one ordinary day, led by the Spirit, he went into the temple courts. A young couple brought in their baby to do what the Law required. There was no crowd and no trumpets. Simeon took the child in his arms and blessed God.\n\nListen to what he says: \"My eyes have seen Your salvation.\" Salvation was no longer only a promise. It had a face, and it was light enough to carry. It was also bigger than one nation: a light for the Gentiles and glory for Israel. If you are waiting on God this Christmas, Simeon's story shows that God keeps His word, often more quietly than you expect.",
+      "application": "Find a quiet two minutes today and read Simeon's words in verses 29-32 aloud, slowly. Then name one promise of God you are still waiting on, and hand it back to Him.",
+      "prayer": "Sovereign Lord, You kept Your promise to Simeon and sent Your Son as a child he could hold. While I wait, teach me to trust You. Open my eyes to see Jesus, the light for all people, and give me the peace Simeon had, knowing my life rests in Your faithful hands. Amen.",
+      "theme": "Advent: waiting for the promised King",
+      "group": "Luke 2:25-32",
+      "release": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-verse-11",
+      "ai": false,
+      "type": "verse",
+      "ref": "1 Samuel 2:8",
+      "text": "He raises the poor from the dust and lifts the needy from the ash heap. He seats them among princes and bestows on them a throne of honor. For the foundations of the earth are the LORD’s, and upon them He has set the world.",
+      "translation": "BSB",
+      "kicker": "From the ash heap to a throne",
+      "group": "1 Samuel 2:1-8",
+      "theme": "Mary's faith and song",
+      "release": "2026-12-22",
+      "texts": {
+        "BSB": "He raises the poor from the dust and lifts the needy from the ash heap. He seats them among princes and bestows on them a throne of honor. For the foundations of the earth are the LORD’s, and upon them He has set the world.",
+        "WEB": "He raises up the poor out of the dust. He lifts up the needy from the dunghill to make them sit with princes and inherit the throne of glory. For the pillars of the earth are the LORD’s. He has set the world on them.",
+        "KJV": "He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the LORD’s, and he hath set the world upon them.",
+        "ASV": "He raiseth up the poor out of the dust, He lifteth up the needy from the dunghill, To make them sit with princes, And inherit the throne of glory: For the pillars of the earth are Jehovah’s, And he hath set the world upon them.",
+        "YLT": "He raiseth from the dust the poor, From a dunghill He lifteth up the needy, To cause [them] to sit with nobles, Yea, a throne of honour He doth cause them to inherit, For to Jehovah [are] the fixtures of earth, And He setteth on them the habitable world."
+      }
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-explainer-12",
+      "ai": true,
+      "type": "explainer",
+      "ref": "1 Samuel 2:1-8",
+      "title": "A Mother Sings About God's Reversals",
+      "body": "Hannah had waited for years with no child, and a rival wife mocked her for it. Now she has given birth to Samuel and brought him to serve the LORD. Her song starts with her own joy, then widens out. God breaks the bows of the strong and gives the weak strength. He feeds the hungry and lifts the poor out of the dust. Hannah sees that her answered prayer is not a one-off. It shows what God is like. He notices the overlooked, and the whole earth rests on His foundations.",
+      "passageText": "1 At that time Hannah prayed: “My heart rejoices in the LORD; my horn is exalted in the LORD. My mouth speaks boldly against my enemies, for I rejoice in Your salvation. 2 There is no one holy like the LORD. Indeed, there is no one besides You! And there is no Rock like our God. 3 Do not boast so proudly, or let arrogance come from your mouth, for the LORD is a God who knows, and by Him actions are weighed. 4 The bows of the mighty are broken, but the feeble are equipped with strength. 5 The well-fed hire themselves out for food, but the starving hunger no more. The barren woman gives birth to seven, but she who has many sons pines away. 6 The LORD brings death and gives life; He brings down to Sheol and raises up. 7 The LORD sends poverty and wealth; He humbles and He exalts. 8 He raises the poor from the dust and lifts the needy from the ash heap. He seats them among princes and bestows on them a throne of honor. For the foundations of the earth are the LORD’s, and upon them He has set the world.",
+      "translation": "BSB",
+      "group": "1 Samuel 2:1-8",
+      "theme": "Mary's faith and song",
+      "release": "2026-12-22",
+      "passageTexts": {
+        "BSB": "1 At that time Hannah prayed: “My heart rejoices in the LORD; my horn is exalted in the LORD. My mouth speaks boldly against my enemies, for I rejoice in Your salvation. 2 There is no one holy like the LORD. Indeed, there is no one besides You! And there is no Rock like our God. 3 Do not boast so proudly, or let arrogance come from your mouth, for the LORD is a God who knows, and by Him actions are weighed. 4 The bows of the mighty are broken, but the feeble are equipped with strength. 5 The well-fed hire themselves out for food, but the starving hunger no more. The barren woman gives birth to seven, but she who has many sons pines away. 6 The LORD brings death and gives life; He brings down to Sheol and raises up. 7 The LORD sends poverty and wealth; He humbles and He exalts. 8 He raises the poor from the dust and lifts the needy from the ash heap. He seats them among princes and bestows on them a throne of honor. For the foundations of the earth are the LORD’s, and upon them He has set the world.",
+        "WEB": "1 Hannah prayed, and said, “My heart exults in the LORD! My horn is exalted in the LORD. My mouth is enlarged over my enemies, because I rejoice in your salvation. 2 There is no one as holy as the LORD, for there is no one besides you, nor is there any rock like our God. 3 “Don’t keep talking so exceedingly proudly. Don’t let arrogance come out of your mouth, for the LORD is a God of knowledge. By him actions are weighed. 4 “The bows of the mighty men are broken. Those who stumbled are armed with strength. 5 Those who were full have hired themselves out for bread. Those who were hungry are satisfied. Yes, the barren has borne seven. She who has many children languishes. 6 “The LORD kills and makes alive. He brings down to Sheol and brings up. 7 The LORD makes poor and makes rich. He brings low, he also lifts up. 8 He raises up the poor out of the dust. He lifts up the needy from the dunghill to make them sit with princes and inherit the throne of glory. For the pillars of the earth are the LORD’s. He has set the world on them.",
+        "KJV": "1 And Hannah prayed, and said, My heart rejoiceth in the LORD, mine horn is exalted in the LORD: my mouth is enlarged over mine enemies; because I rejoice in thy salvation. 2 There is none holy as the LORD: for there is none beside thee: neither is there any rock like our God. 3 Talk no more so exceeding proudly; let not arrogancy come out of your mouth: for the LORD is a God of knowledge, and by him actions are weighed. 4 The bows of the mighty men are broken, and they that stumbled are girded with strength. 5 They that were full have hired out themselves for bread; and they that were hungry ceased: so that the barren hath born seven; and she that hath many children is waxed feeble. 6 The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up. 7 The LORD maketh poor, and maketh rich: he bringeth low, and lifteth up. 8 He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the LORD’s, and he hath set the world upon them.",
+        "ASV": "1 And Hannah prayed, and said: My heart exulteth in Jehovah; My horn is exalted in Jehovah; My mouth is enlarged over mine enemies; Because I rejoice in thy salvation. 2 There is none holy as Jehovah; For there is none besides thee, Neither is there any rock like our God. 3 Talk no more so exceeding proudly; Let not arrogancy come out of your mouth; For Jehovah is a God of knowledge, And by him actions are weighed. 4 The bows of the mighty men are broken; And they that stumbled are girded with strength. 5 They that were full have hired out themselves for bread; And they that were hungry have ceased to hunger: Yea, the barren hath borne seven; And she that hath many children languisheth. 6 Jehovah killeth, and maketh alive: He bringeth down to Sheol, and bringeth up. 7 Jehovah maketh poor, and maketh rich: He bringeth low, he also lifteth up. 8 He raiseth up the poor out of the dust, He lifteth up the needy from the dunghill, To make them sit with princes, And inherit the throne of glory: For the pillars of the earth are Jehovah’s, And he hath set the world upon them.",
+        "YLT": "1 And Hannah prayeth, and saith: 'My heart hath exulted in Jehovah, My horn hath been high in Jehovah, My mouth hath been large over mine enemies, For I have rejoiced in Thy salvation. 2 There is none holy like Jehovah, For there is none save Thee, And there is no rock like our God. 3 Ye multiply not — ye speak haughtily — The old saying goeth out from your mouth, For a God of knowledge [is] Jehovah, And by Him actions are weighed. 4 Bows of the mighty are broken, And the stumbling have girded on strength. 5 The satiated for bread hired themselves, And the hungry have ceased. While the barren hath borne seven, And she abounding with sons hath languished. 6 Jehovah putteth to death, and keepeth alive, He bringeth down to Sheol, and bringeth up. 7 Jehovah dispossesseth, and He maketh rich, He maketh low, yea, He maketh high. 8 He raiseth from the dust the poor, From a dunghill He lifteth up the needy, To cause [them] to sit with nobles, Yea, a throne of honour He doth cause them to inherit, For to Jehovah [are] the fixtures of earth, And He setteth on them the habitable world."
+      }
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-context-13",
+      "ai": true,
+      "type": "context",
+      "ref": "1 Samuel 2:1-8",
+      "title": "Mary sang a song much like this one",
+      "body": "About a thousand years after Hannah, a young woman in Nazareth sang her own praise song, which Luke records. Mary's song, often called the Magnificat, closely echoes Hannah's. Both women rejoice in God as Savior. Both sing of a God who brings down the proud, lifts the lowly, feeds the hungry and sends the rich away empty. It seems Mary knew Hannah's song well, and she heard its pattern in the child she was carrying.",
+      "group": "1 Samuel 2:1-8",
+      "theme": "Mary's faith and song",
+      "release": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-marys-faith-and-song-wordstudy-14",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "1 Samuel 2:1-8",
+      "englishWord": "salvation",
+      "original": "יְשׁוּעָה",
+      "transliteration": "yeshuah",
+      "language": "Hebrew",
+      "strongs": "H3444",
+      "meaning": "rescue, deliverance, salvation",
+      "body": "Hannah rejoices in God's yeshuah, His rescue. For her, that rescue looked like a baby boy after years of shame. The word comes from the same Hebrew root as the name Yeshua, or Jesus, which means \"the LORD saves.\" This week, as you get ready for Christmas, Hannah's word points ahead. The God who rescued one barren woman would one day send His Son, whose very name means salvation.",
+      "group": "1 Samuel 2:1-8",
+      "theme": "Mary's faith and song",
+      "release": "2026-12-22",
+      "translation": "BSB"
+    }
+  ],
+  "translations": [
+    "BSB",
+    "WEB",
+    "KJV",
+    "ASV",
+    "YLT"
+  ]
+}

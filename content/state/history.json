@@ -23,7 +23,14 @@
     "Isaiah 6:1-8": "2026-12-19",
     "Psalm 42": "2026-12-19",
     "Hosea 11:1-4": "2026-12-19",
-    "Micah 7:18-20": "2026-12-19"
+    "Micah 7:18-20": "2026-12-19",
+    "2 Samuel 7:12-16": "2026-12-21",
+    "Isaiah 9:2-7": "2026-12-21",
+    "Micah 5:2-5": "2026-12-21",
+    "Isaiah 11:1-10": "2026-12-21",
+    "Luke 2:25-32": "2026-12-21",
+    "Luke 2:15-19": "2026-12-21",
+    "1 Samuel 2:1-8": "2026-12-21"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -37,17 +44,21 @@
     "bunyan-down": "2026-12-18",
     "calvin-two-parts": "2026-12-19",
     "athanasius-incarnation": "2026-12-19",
-    "kempis-proposes": "2026-12-19"
+    "kempis-proposes": "2026-12-19",
+    "heidelberg-q1": "2026-12-21",
+    "westminster-q1": "2026-12-21"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
     "Discipleship": "2026-12-17",
     "Grief and comfort": "2026-12-18",
-    "The character of God": "2026-12-19"
+    "The character of God": "2026-12-19",
+    "Advent: waiting for the promised King": "2026-12-21",
+    "Mary's faith and song": "2026-12-21"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 5
+    "chapter": 6
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -81,7 +92,15 @@
     "Two psalms that may be one song (Psalm 42)",
     "Seeds, Soil, and a Silenced Storm (Mark 4)",
     "The prophet's name asks this question (Micah 7:18-20)",
-    "Matthew saw Jesus in this verse (Hosea 11:1-4)"
+    "Matthew saw Jesus in this verse (Hosea 11:1-4)",
+    "A King worth waiting for (Isaiah 11:1-10)",
+    "Why Jesse, not David? (Isaiah 11:1-10)",
+    "Three People No One Else Could Help (Mark 5)",
+    "Amazed crowds, one quiet heart (Luke 2:15-19)",
+    "An old man holds the promise (Luke 2:25-32)",
+    "Salvation small enough to hold (Luke 2:25-32)",
+    "A Mother Sings About God's Reversals (1 Samuel 2:1-8)",
+    "Mary sang a song much like this one (1 Samuel 2:1-8)"
   ],
-  "lastGenerated": "2026-12-19"
+  "lastGenerated": "2026-12-21"
 }

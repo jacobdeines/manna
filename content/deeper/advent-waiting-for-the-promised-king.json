@@ -1,0 +1,131 @@
+{
+  "theme": "Advent: waiting for the promised King",
+  "slug": "advent-waiting-for-the-promised-king",
+  "updatedAt": "2026-12-21T17:54:18.894Z",
+  "sets": [
+    {
+      "date": "2026-12-21",
+      "cards": [
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "2 Samuel 7:12-16 · Isaiah 9:2-7 · Micah 5:2-5",
+          "title": "A forever throne, a long wait",
+          "body": "Advent comes from a Latin word meaning \"coming.\" The theme starts with a promise. God tells King David that a descendant will sit on a throne that lasts forever. Then David's line stumbles. Kings fail, Jerusalem falls, and the throne sits empty. Prophets like Isaiah and Micah keep the hope alive. They describe a child born to rule and a shepherd from little Bethlehem. Centuries pass. Then the New Testament opens with Jesus, son of David, born in Bethlehem. An angel tells Mary her son will receive David's throne. Christians now live in a second wait, for the King to return and finish what he began.",
+          "group": "deeper:2026-12-21"
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "2 Samuel 7:16",
+          "text": "Your house and kingdom will endure forever before Me, and your throne will be established forever.”",
+          "translation": "BSB",
+          "group": "deeper:2 Samuel 7:12-16",
+          "texts": {
+            "BSB": "Your house and kingdom will endure forever before Me, and your throne will be established forever.”",
+            "WEB": "Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”",
+            "KJV": "And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.",
+            "ASV": "And thy house and thy kingdom shall be made sure for ever before thee: thy throne shall be established for ever.",
+            "YLT": "and stedfast [is] thy house and thy kingdom unto the age before thee, thy throne is established unto the age.'"
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "2 Samuel 7:12-16",
+          "title": "God offers to build David a house",
+          "body": "David had offered to build God a house, meaning a temple. God turns the offer around. He will build David a \"house\": a royal family line. This is the root promise the rest of the theme grows from. Look at verses 14 and 15. When the king does wrong, God will discipline him, but God's loving devotion will never be taken away. The promise rests on God's faithfulness, not on how well the king performs. Later kings would test that again and again.",
+          "passageText": "12 And when your days are fulfilled and you rest with your fathers, I will raise up your descendant after you, who will come from your own body, and I will establish his kingdom. 13 He will build a house for My Name, and I will establish the throne of his kingdom forever. 14 I will be his Father, and he will be My son. When he does wrong, I will discipline him with the rod of men and with the blows of the sons of men. 15 But My loving devotion will never be removed from him as I removed it from Saul, whom I removed from before you. 16 Your house and kingdom will endure forever before Me, and your throne will be established forever.”",
+          "translation": "BSB",
+          "group": "deeper:2 Samuel 7:12-16",
+          "passageTexts": {
+            "BSB": "12 And when your days are fulfilled and you rest with your fathers, I will raise up your descendant after you, who will come from your own body, and I will establish his kingdom. 13 He will build a house for My Name, and I will establish the throne of his kingdom forever. 14 I will be his Father, and he will be My son. When he does wrong, I will discipline him with the rod of men and with the blows of the sons of men. 15 But My loving devotion will never be removed from him as I removed it from Saul, whom I removed from before you. 16 Your house and kingdom will endure forever before Me, and your throne will be established forever.”",
+            "WEB": "12 When your days are fulfilled and you sleep with your fathers, I will set up your offspring after you, who will proceed out of your body, and I will establish his kingdom. 13 He will build a house for my name, and I will establish the throne of his kingdom forever. 14 I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of men and with the stripes of the children of men; 15 but my loving kindness will not depart from him, as I took it from Saul, whom I put away before you. 16 Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”",
+            "KJV": "12 ¶ And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. 13 He shall build an house for my name, and I will stablish the throne of his kingdom for ever. 14 I will be his father, and he shall be my son. If he commit iniquity, I will chasten him with the rod of men, and with the stripes of the children of men: 15 But my mercy shall not depart away from him, as I took it from Saul, whom I put away before thee. 16 And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.",
+            "ASV": "12 When thy days are fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, that shall proceed out of thy bowels, and I will establish his kingdom. 13 He shall build a house for my name, and I will establish the throne of his kingdom for ever. 14 I will be his father, and he shall be my son: if he commit iniquity, I will chasten him with the rod of men, and with the stripes of the children of men; 15 but my lovingkindness shall not depart from him, as I took it from Saul, whom I put away before thee. 16 And thy house and thy kingdom shall be made sure for ever before thee: thy throne shall be established for ever.",
+            "YLT": "12 'When thy days are full, and thou hast lain with thy fathers, then I have raised up thy seed after thee which goeth out from thy bowels, and have established his kingdom; 13 He doth build a house for My Name, and I have established the throne of his kingdom unto the age. 14 I am to him for a father, and he is to Me for a son; whom in his dealings perversely I have even reproved with a rod of men, and with strokes of the sons of Adam, 15 and My kindness doth not turn aside from him, as I turned it aside from Saul, whom I turned aside from before thee, 16 and stedfast [is] thy house and thy kingdom unto the age before thee, thy throne is established unto the age.'"
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 9:6",
+          "text": "For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 9:2-7",
+          "texts": {
+            "BSB": "For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+            "WEB": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+            "KJV": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+            "ASV": "For unto us a child is born, unto us a son is given; and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, Mighty God, Everlasting Father, Prince of Peace.",
+            "YLT": "For a Child hath been born to us, A Son hath been given to us, And the princely power is on his shoulder, And He doth call his name Wonderful, Counsellor, Mighty God, Father of Eternity, Prince of Peace."
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 9:2-7",
+          "title": "The King arrives as a baby",
+          "body": "Isaiah spoke during a dark time of war and foreign threat. This passage adds a surprise. The promised King comes as a child, and his names go beyond any human ruler: Mighty God, Everlasting Father. His rule brings an end to war. The boots and bloodstained clothes of battle get burned as fuel. And the last line tells you who makes it happen: \"The zeal of the LORD of Hosts will accomplish this.\" The outcome depends on God's own passion, not on human effort.",
+          "passageText": "2 The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned. 3 You have enlarged the nation and increased its joy. The people rejoice before You as they rejoice at harvest time, as men rejoice in dividing the plunder. 4 For as in the day of Midian You have shattered the yoke of their burden, the bar across their shoulders, and the rod of their oppressor. 5 For every trampling boot of battle and every garment rolled in blood will be burned as fuel for the fire. 6 For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. 7 Of the increase of His government and peace there will be no end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from that time and forevermore. The zeal of the LORD of Hosts will accomplish this.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 9:2-7",
+          "passageTexts": {
+            "BSB": "2 The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned. 3 You have enlarged the nation and increased its joy. The people rejoice before You as they rejoice at harvest time, as men rejoice in dividing the plunder. 4 For as in the day of Midian You have shattered the yoke of their burden, the bar across their shoulders, and the rod of their oppressor. 5 For every trampling boot of battle and every garment rolled in blood will be burned as fuel for the fire. 6 For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. 7 Of the increase of His government and peace there will be no end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from that time and forevermore. The zeal of the LORD of Hosts will accomplish this.",
+            "WEB": "2 The people who walked in darkness have seen a great light. The light has shined on those who lived in the land of the shadow of death. 3 You have multiplied the nation. You have increased their joy. They rejoice before you according to the joy in harvest, as men rejoice when they divide the plunder. 4 For the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, you have broken as in the day of Midian. 5 For all the armor of the armed man in the noisy battle, and the garments rolled in blood, will be for burning, fuel for the fire. 6 For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. 7 Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of the LORD of Armies will perform this.",
+            "KJV": "2 The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined. 3 Thou hast multiplied the nation, and not increased the joy: they joy before thee according to the joy in harvest, and as men rejoice when they divide the spoil. 4 For thou hast broken the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, as in the day of Midian. 5 For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire. 6 For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. 7 Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this.",
+            "ASV": "2 The people that walked in darkness have seen a great light: they that dwelt in the land of the shadow of death, upon them hath the light shined. 3 Thou hast multiplied the nation, thou hast increased their joy: they joy before thee according to the joy in harvest, as men rejoice when they divide the spoil. 4 For the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, thou hast broken as in the day of Midian. 5 For all the armor of the armed man in the tumult, and the garments rolled in blood, shall be for burning, for fuel of fire. 6 For unto us a child is born, unto us a son is given; and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, Mighty God, Everlasting Father, Prince of Peace. 7 Of the increase of his government and of peace there shall be no end, upon the throne of David, and upon his kingdom, to establish it, and to uphold it with justice and with righteousness from henceforth even for ever. The zeal of Jehovah of hosts will perform this.",
+            "YLT": "2 The people who are walking in darkness Have seen a great light, Dwellers in a land of death-shade, Light hath shone upon them. 3 Thou hast multiplied the nation, Thou hast made great its joy, They have joyed before Thee as the joy in harvest, As [men] rejoice in their apportioning spoil. 4 Because the yoke of its burden, And the staff of its shoulder, the rod of its exactor, Thou hast broken as [in] the day of Midian. 5 For every battle of a warrior [is] with rushing, and raiment rolled in blood, And it hath been for burning — fuel of fire. 6 For a Child hath been born to us, A Son hath been given to us, And the princely power is on his shoulder, And He doth call his name Wonderful, Counsellor, Mighty God, Father of Eternity, Prince of Peace. 7 To the increase of the princely power, And of peace, there is no end, On the throne of David, and on his kingdom, To establish it, and to support it, In judgment and in righteousness, Henceforth, even unto the age, The zeal of Jehovah of Hosts doth this."
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Micah 5:2",
+          "text": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel — One whose origins are of old, from the days of eternity.",
+          "translation": "BSB",
+          "group": "deeper:Micah 5:2-5",
+          "texts": {
+            "BSB": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel — One whose origins are of old, from the days of eternity.",
+            "WEB": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.",
+            "KJV": "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+            "ASV": "But thou, Beth-lehem Ephrathah, which art little to be among the thousands of Judah, out of thee shall one come forth unto me that is to be ruler in Israel; whose goings forth are from of old, from everlasting.",
+            "YLT": "And thou, Beth-Lehem Ephratah, Little to be among the chiefs of Judah! From thee to Me he cometh forth — to be ruler in Israel, And his comings forth [are] of old, From the days of antiquity."
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Micah 5:2-5",
+          "title": "Royal hope from a small town",
+          "body": "Micah names a place: Bethlehem, a town \"small among the clans of Judah\" and David's hometown. God's King will come from somewhere easy to overlook. Yet his \"origins are of old, from the days of eternity.\" He is humble on the outside and ancient beyond time. He rules as a shepherd who cares for his flock in the Lord's strength. Matthew's Gospel later points to this verse when the wise men ask where the King was born. Verse 5 sums it up: \"He will be our peace.\"",
+          "passageText": "2 But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel — One whose origins are of old, from the days of eternity. 3 Therefore Israel will be abandoned until she who is in labor has given birth; then the rest of His brothers will return to the children of Israel. 4 He will stand and shepherd His flock in the strength of the LORD, in the majestic name of the LORD His God. And they will dwell securely, for then His greatness will extend to the ends of the earth. 5 And He will be our peace when Assyria invades our land and tramples our citadels. We will raise against it seven shepherds, even eight leaders of men.",
+          "translation": "BSB",
+          "group": "deeper:Micah 5:2-5",
+          "passageTexts": {
+            "BSB": "2 But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel — One whose origins are of old, from the days of eternity. 3 Therefore Israel will be abandoned until she who is in labor has given birth; then the rest of His brothers will return to the children of Israel. 4 He will stand and shepherd His flock in the strength of the LORD, in the majestic name of the LORD His God. And they will dwell securely, for then His greatness will extend to the ends of the earth. 5 And He will be our peace when Assyria invades our land and tramples our citadels. We will raise against it seven shepherds, even eight leaders of men.",
+            "WEB": "2 But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. 3 Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel. 4 He shall stand, and shall shepherd in the strength of the LORD, in the majesty of the name of the LORD his God. They will live, for then he will be great to the ends of the earth. 5 He will be our peace when Assyria invades our land and when he marches through our fortresses, then we will raise against him seven shepherds, and eight leaders of men.",
+            "KJV": "2 But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting. 3 Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel. 4 ¶ And he shall stand and feed in the strength of the LORD, in the majesty of the name of the LORD his God; and they shall abide: for now shall he be great unto the ends of the earth. 5 And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men.",
+            "ASV": "2 But thou, Beth-lehem Ephrathah, which art little to be among the thousands of Judah, out of thee shall one come forth unto me that is to be ruler in Israel; whose goings forth are from of old, from everlasting. 3 Therefore will he give them up, until the time that she who travaileth hath brought forth: then the residue of his brethren shall return unto the children of Israel. 4 And he shall stand, and shall feed his flock in the strength of Jehovah, in the majesty of the name of Jehovah his God: and they shall abide; for now shall he be great unto the ends of the earth. 5 And this man shall be our peace. When the Assyrian shall come into our land, and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men.",
+            "YLT": "2 And thou, Beth-Lehem Ephratah, Little to be among the chiefs of Judah! From thee to Me he cometh forth — to be ruler in Israel, And his comings forth [are] of old, From the days of antiquity. 3 Therefore he doth give them out till the time She who bringeth forth hath brought forth, And the remnant of his brethren return to the sons of Israel. 4 And he hath stood and delighted in the strength of Jehovah, In the excellency of the name of Jehovah his God, And they have remained, For now he is great unto the ends of earth. 5 And this [one] hath been peace, Asshur! when he doth come into our land, And when he doth tread in our palaces, We have raised against him seven shepherds, And eight anointed of man."
+          }
+        },
+        {
+          "id": "2026-12-21-advent-waiting-for-the-promised-king-deeper-reflect-8",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "What are you waiting on right now, and how might trusting this promised King change the way you wait?",
+          "group": "deeper:2026-12-21"
+        }
+      ]
+    }
+  ]
+}
