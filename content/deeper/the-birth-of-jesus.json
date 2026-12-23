@@ -1,0 +1,131 @@
+{
+  "theme": "The birth of Jesus",
+  "slug": "the-birth-of-jesus",
+  "updatedAt": "2026-12-23T15:47:14.694Z",
+  "sets": [
+    {
+      "date": "2026-12-23",
+      "cards": [
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Genesis 3:13-15 · Isaiah 7:10-14 · Luke 1:30-35",
+          "title": "A promise kept in a manger",
+          "body": "The birth of Jesus doesn't begin in Bethlehem. It begins in a garden, right after everything went wrong. There God promises that a child of the woman will one day crush the serpent, though he will be wounded too. Centuries later, Isaiah tells a frightened king about a son called Immanuel, which means \"God with us.\" In the New Testament, these threads come together in one baby. Through the Holy Spirit, Mary conceives a son who is fully human, born of a woman, and also the Son of God. Christmas is God keeping a very old promise, and keeping it in person.",
+          "group": "deeper:2026-12-23"
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Genesis 3:15",
+          "text": "And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”",
+          "translation": "BSB",
+          "group": "deeper:Genesis 3:13-15",
+          "texts": {
+            "BSB": "And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”",
+            "WEB": "I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”",
+            "KJV": "And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.",
+            "ASV": "and I will put enmity between thee and the woman, and between thy seed and her seed: he shall bruise thy head, and thou shalt bruise his heel.",
+            "YLT": "and enmity I put between thee and the woman, and between thy seed and her seed; he doth bruise thee — the head, and thou dost bruise him — the heel.'"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Genesis 3:13-15",
+          "title": "The first promise of a child",
+          "body": "Right after the first sin, God speaks words of judgment. But hope is tucked inside them. He promises lasting hostility between the serpent and the woman. One day a descendant of hers (her \"seed\") will crush the serpent's head. The win will cost something, though, because his heel will be struck. Christians have long seen this verse as the first hint of the gospel. Even before the blame is settled, God has already planned a rescue, and it will come through a birth.",
+          "passageText": "13 Then the LORD God said to the woman, “What is this you have done?” “The serpent deceived me,” she replied, “and I ate.” 14 So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life. 15 And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”",
+          "translation": "BSB",
+          "group": "deeper:Genesis 3:13-15",
+          "passageTexts": {
+            "BSB": "13 Then the LORD God said to the woman, “What is this you have done?” “The serpent deceived me,” she replied, “and I ate.” 14 So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life. 15 And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”",
+            "WEB": "13 The LORD God said to the woman, “What have you done?” The woman said, “The serpent deceived me, and I ate.” 14 The LORD God said to the serpent, “Because you have done this, you are cursed above all livestock, and above every animal of the field. You shall go on your belly and you shall eat dust all the days of your life. 15 I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”",
+            "KJV": "13 And the LORD God said unto the woman, What is this that thou hast done? And the woman said, The serpent beguiled me, and I did eat. 14 And the LORD God said unto the serpent, Because thou hast done this, thou art cursed above all cattle, and above every beast of the field; upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life: 15 And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.",
+            "ASV": "13 And Jehovah God said unto the woman, What is this thou hast done? And the woman said, The serpent beguiled me, and I did eat. 14 And Jehovah God said unto the serpent, Because thou hast done this, cursed art thou above all cattle, and above every beast of the field; upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life: 15 and I will put enmity between thee and the woman, and between thy seed and her seed: he shall bruise thy head, and thou shalt bruise his heel.",
+            "YLT": "13 And Jehovah God saith to the woman, 'What [is] this thou hast done?' and the woman saith, 'The serpent hath caused me to forget — and I do eat.' 14 And Jehovah God saith unto the serpent, 'Because thou hast done this, cursed [art] thou above all the cattle, and above every beast of the field: on thy belly dost thou go, and dust thou dost eat, all days of thy life; 15 and enmity I put between thee and the woman, and between thy seed and her seed; he doth bruise thee — the head, and thou dost bruise him — the heel.'"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 7:14",
+          "text": "Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 7:10-14",
+          "texts": {
+            "BSB": "Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+            "WEB": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.",
+            "KJV": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+            "ASV": "Therefore the Lord himself will give you a sign: behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+            "YLT": "Therefore the Lord Himself giveth to you a sign, Lo, the Virgin is conceiving, And is bringing forth a son, And hath called his name Immanuel,"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 7:10-14",
+          "title": "A sign for a king who wouldn't ask",
+          "body": "King Ahaz was afraid. Two nearby kingdoms were threatening Judah, and he turned down God's offer of a sign. God gave one anyway. The Hebrew word here, almah, means a young woman of age to marry. The ancient Greek translation used the word for \"virgin,\" and Matthew quotes this verse about Mary. The child's name, Immanuel, means \"God with us.\" This passage shows that you don't earn God's presence by already having strong faith. He comes even to people who hold back.",
+          "passageText": "10 Again the LORD spoke to Ahaz, saying, 11 “Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of heaven.” 12 But Ahaz replied, “I will not ask; I will not test the LORD.” 13 Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well? 14 Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 7:10-14",
+          "passageTexts": {
+            "BSB": "10 Again the LORD spoke to Ahaz, saying, 11 “Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of heaven.” 12 But Ahaz replied, “I will not ask; I will not test the LORD.” 13 Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well? 14 Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.",
+            "WEB": "10 The LORD spoke again to Ahaz, saying, 11 “Ask a sign of the LORD your God; ask it either in the depth, or in the height above.” 12 But Ahaz said, “I won’t ask. I won’t tempt the LORD.” 13 He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also? 14 Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.",
+            "KJV": "10 ¶ Moreover the LORD spake again unto Ahaz, saying, 11 Ask thee a sign of the LORD thy God; ask it either in the depth, or in the height above. 12 But Ahaz said, I will not ask, neither will I tempt the LORD. 13 And he said, Hear ye now, O house of David; Is it a small thing for you to weary men, but will ye weary my God also? 14 Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+            "ASV": "10 And Jehovah spake again unto Ahaz, saying, 11 Ask thee a sign of Jehovah thy God; ask it either in the depth, or in the height above. 12 But Ahaz said, I will not ask, neither will I tempt Jehovah. 13 And he said, Hear ye now, O house of David: Is it a small thing for you to weary men, that ye will weary my God also? 14 Therefore the Lord himself will give you a sign: behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+            "YLT": "10 And Jehovah addeth to speak unto Ahaz, saying: 11 'Ask for thee a sign from Jehovah thy God, Make deep the request, or make [it] high upwards.' 12 And Ahaz saith, 'I do not ask nor try Jehovah.' 13 And he saith, 'Hear, I pray you, O house of David, Is it a little thing for you to weary men, That ye weary also my God? 14 Therefore the Lord Himself giveth to you a sign, Lo, the Virgin is conceiving, And is bringing forth a son, And hath called his name Immanuel,"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Luke 1:35",
+          "text": "The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.",
+          "translation": "BSB",
+          "group": "deeper:Luke 1:30-35",
+          "texts": {
+            "BSB": "The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.",
+            "WEB": "The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God.",
+            "KJV": "And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God.",
+            "ASV": "And the angel answered and said unto her, The Holy Spirit shall come upon thee, and the power of the Most High shall overshadow thee: wherefore also the holy thing which is begotten shall be called the Son of God.",
+            "YLT": "And the messenger answering said to her, 'The Holy Spirit shall come upon thee, and the power of the Highest shall overshadow thee, therefore also the holy-begotten thing shall be called Son of God;"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Luke 1:30-35",
+          "title": "Mary's honest question, God's answer",
+          "body": "Here the old promises take on flesh. The angel tells Mary her son will receive David's throne and reign forever. Mary asks an honest question: how can this happen, since she is a virgin? The answer is God's own power. The word \"overshadow\" echoes the Greek Old Testament, where God's glory-cloud settled over the tabernacle, the tent where God lived among his people. The child is truly Mary's son and truly the Son of God. God didn't brush Mary's question aside. He answered it.",
+          "passageText": "30 So the angel told her, “Do not be afraid, Mary, for you have found favor with God. 31 Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus. 32 He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David, 33 and He will reign over the house of Jacob forever. His kingdom will never end!” 34 “How can this be,” Mary asked the angel, “since I am a virgin?” 35 The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.",
+          "translation": "BSB",
+          "group": "deeper:Luke 1:30-35",
+          "passageTexts": {
+            "BSB": "30 So the angel told her, “Do not be afraid, Mary, for you have found favor with God. 31 Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus. 32 He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David, 33 and He will reign over the house of Jacob forever. His kingdom will never end!” 34 “How can this be,” Mary asked the angel, “since I am a virgin?” 35 The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.",
+            "WEB": "30 The angel said to her, “Don’t be afraid, Mary, for you have found favor with God. 31 Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’ 32 He will be great and will be called the Son of the Most High. The Lord God will give him the throne of his father David, 33 and he will reign over the house of Jacob forever. There will be no end to his Kingdom.” 34 Mary said to the angel, “How can this be, seeing I am a virgin?” 35 The angel answered her, “The Holy Spirit will come on you, and the power of the Most High will overshadow you. Therefore also the holy one who is born from you will be called the Son of God.",
+            "KJV": "30 And the angel said unto her, Fear not, Mary: for thou hast found favour with God. 31 And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. 32 He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: 33 And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end. 34 Then said Mary unto the angel, How shall this be, seeing I know not a man? 35 And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God.",
+            "ASV": "30 And the angel said unto her, Fear not, Mary: for thou hast found favor with God. 31 And behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. 32 He shall be great, and shall be called the Son of the Most High: and the Lord God shall give unto him the throne of his father David: 33 and he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end. 34 And Mary said unto the angel, How shall this be, seeing I know not a man? 35 And the angel answered and said unto her, The Holy Spirit shall come upon thee, and the power of the Most High shall overshadow thee: wherefore also the holy thing which is begotten shall be called the Son of God.",
+            "YLT": "30 And the messenger said to her, 'Fear not, Mary, for thou hast found favour with God; 31 and lo, thou shalt conceive in the womb, and shalt bring forth a son, and call his name Jesus; 32 he shall be great, and Son of the Highest he shall be called, and the Lord God shall give him the throne of David his father, 33 and he shall reign over the house of Jacob to the ages; and of his reign there shall be no end.' 34 And Mary said unto the messenger, 'How shall this be, seeing a husband I do not know?' 35 And the messenger answering said to her, 'The Holy Spirit shall come upon thee, and the power of the Highest shall overshadow thee, therefore also the holy-begotten thing shall be called Son of God;"
+          }
+        },
+        {
+          "id": "2026-12-23-the-birth-of-jesus-deeper-reflect-8",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "Like Ahaz holding back or Mary asking how, what hesitation or honest question are you bringing to God this Christmas?",
+          "group": "deeper:2026-12-23"
+        }
+      ]
+    }
+  ]
+}

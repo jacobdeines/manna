@@ -30,7 +30,14 @@
     "Isaiah 11:1-10": "2026-12-21",
     "Luke 2:25-32": "2026-12-21",
     "Luke 2:15-19": "2026-12-21",
-    "1 Samuel 2:1-8": "2026-12-21"
+    "1 Samuel 2:1-8": "2026-12-21",
+    "Genesis 3:13-15": "2026-12-23",
+    "Isaiah 7:10-14": "2026-12-23",
+    "Luke 1:30-35": "2026-12-23",
+    "Matthew 1:18-25": "2026-12-23",
+    "Galatians 4:4-7": "2026-12-23",
+    "Hebrews 1:1-4": "2026-12-23",
+    "Hebrews 2:14-18": "2026-12-23"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -46,7 +53,9 @@
     "athanasius-incarnation": "2026-12-19",
     "kempis-proposes": "2026-12-19",
     "heidelberg-q1": "2026-12-21",
-    "westminster-q1": "2026-12-21"
+    "westminster-q1": "2026-12-21",
+    "irenaeus-glory": "2026-12-23",
+    "newton-amazing-grace": "2026-12-23"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
@@ -54,11 +63,13 @@
     "Grief and comfort": "2026-12-18",
     "The character of God": "2026-12-19",
     "Advent: waiting for the promised King": "2026-12-21",
-    "Mary's faith and song": "2026-12-21"
+    "Mary's faith and song": "2026-12-21",
+    "The birth of Jesus": "2026-12-23",
+    "The Incarnation: God with us": "2026-12-23"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 6
+    "chapter": 7
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -100,7 +111,15 @@
     "An old man holds the promise (Luke 2:25-32)",
     "Salvation small enough to hold (Luke 2:25-32)",
     "A Mother Sings About God's Reversals (1 Samuel 2:1-8)",
-    "Mary sang a song much like this one (1 Samuel 2:1-8)"
+    "Mary sang a song much like this one (1 Samuel 2:1-8)",
+    "A good man's plan, overruled by grace (Matthew 1:18-25)",
+    "Engaged, but legally bound (Matthew 1:18-25)",
+    "Joseph says nothing, then obeys (Matthew 1:18-25)",
+    "God's last word is a person (Hebrews 1:1-4)",
+    "A word borrowed from coin-making (Hebrews 1:1-4)",
+    "Why the Son came near (Galatians 4:4-7)",
+    "A Shepherd for a Shepherdless Crowd (Mark 6)",
+    "He came all the way in (Hebrews 2:14-18)"
   ],
-  "lastGenerated": "2026-12-21"
+  "lastGenerated": "2026-12-23"
 }

@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "theme": "The birth of Jesus & The Incarnation: God with us",
+  "themes": [
+    "The birth of Jesus",
+    "The Incarnation: God with us"
+  ],
+  "generatedAt": "2026-12-23T15:46:40.729Z",
+  "model": "claude-opus-5-5",
+  "translation": "BSB",
+  "cards": [
+    {
+      "id": "2026-12-23-the-birth-of-jesus-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Matthew 1:23",
+      "text": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us” ).",
+      "translation": "BSB",
+      "kicker": "The name that explains Christmas",
+      "group": "Matthew 1:18-25",
+      "theme": "The birth of Jesus",
+      "texts": {
+        "BSB": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us” ).",
+        "WEB": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”",
+        "KJV": "Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.",
+        "ASV": "Behold, the virgin shall be with child, and shall bring forth a son, And they shall call his name Immanuel; which is, being interpreted, God with us.",
+        "YLT": "'Lo, the virgin shall conceive, and she shall bring forth a son, and they shall call his name Emmanuel,' which is, being interpreted 'With us [he is] God.'"
+      }
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Matthew 1:18-25",
+      "title": "A good man's plan, overruled by grace",
+      "body": "Joseph finds out that Mary is pregnant, and he knows the child isn't his. He's a righteous man, so he plans a quiet divorce that would spare her public shame. Then God steps in through a dream. The child is from the Holy Spirit. Joseph is to marry Mary and name the boy Jesus, because he will save his people from their sins. Naming the child also makes Joseph his legal father, so Jesus joins the line of David. Joseph says nothing in this passage. He just wakes up and does what God told him.",
+      "passageText": "18 This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit. 19 Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly. 20 But after he had pondered these things, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One conceived in her is from the Holy Spirit. 21 She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.” 22 All this took place to fulfill what the Lord had said through the prophet: 23 “Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us” ). 24 When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife. 25 But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus.",
+      "translation": "BSB",
+      "group": "Matthew 1:18-25",
+      "theme": "The birth of Jesus",
+      "passageTexts": {
+        "BSB": "18 This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit. 19 Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly. 20 But after he had pondered these things, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One conceived in her is from the Holy Spirit. 21 She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.” 22 All this took place to fulfill what the Lord had said through the prophet: 23 “Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us” ). 24 When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife. 25 But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus.",
+        "WEB": "18 Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit. 19 Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly. 20 But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit. 21 She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.” 22 Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, 23 “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.” 24 Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself; 25 and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.",
+        "KJV": "18 ¶ Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost. 19 Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily. 20 But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost. 21 And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. 22 Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying, 23 Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us. 24 Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife: 25 And knew her not till she had brought forth her firstborn son: and he called his name JESUS.",
+        "ASV": "18 Now the birth of Jesus Christ was on this wise: When his mother Mary had been betrothed to Joseph, before they came together she was found with child of the Holy Spirit. 19 And Joseph her husband, being a righteous man, and not willing to make her a public example, was minded to put her away privily. 20 But when he thought on these things, behold, an angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Spirit. 21 And she shall bring forth a son; and thou shalt call his name JESUS; for it is he that shall save his people from their sins. 22 Now all this is come to pass, that it might be fulfilled which was spoken by the Lord through the prophet, saying, 23 Behold, the virgin shall be with child, and shall bring forth a son, And they shall call his name Immanuel; which is, being interpreted, God with us. 24 And Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took unto him his wife; 25 and knew her not till she had brought forth a son: and he called his name JESUS.",
+        "YLT": "18 And of Jesus Christ, the birth was thus: For his mother Mary having been betrothed to Joseph, before their coming together she was found to have conceived from the Holy Spirit, 19 and Joseph her husband being righteous, and not willing to make her an example, did wish privately to send her away. 20 And on his thinking of these things, lo, a messenger of the Lord in a dream appeared to him, saying, 'Joseph, son of David, thou mayest not fear to receive Mary thy wife, for that which in her was begotten [is] of the Holy Spirit, 21 and she shall bring forth a son, and thou shalt call his name Jesus, for he shall save his people from their sins.' 22 And all this hath come to pass, that it may be fulfilled that was spoken by the Lord through the prophet, saying, 23 'Lo, the virgin shall conceive, and she shall bring forth a son, and they shall call his name Emmanuel,' which is, being interpreted 'With us [he is] God.' 24 And Joseph, having risen from the sleep, did as the messenger of the Lord directed him, and received his wife, 25 and did not know her till she brought forth her son — the first-born, and he called his name Jesus."
+      }
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-context-3",
+      "ai": true,
+      "type": "context",
+      "ref": "Matthew 1:18-25",
+      "title": "Engaged, but legally bound",
+      "body": "In first-century Jewish life, betrothal was much stronger than engagement is today. It was a binding agreement, and the couple could be called husband and wife before they lived together. Ending it took a formal divorce. That's why Matthew calls Joseph Mary's \"husband\" and talks about divorce. The name Jesus is the Greek form of the Hebrew Yeshua, or Joshua, which means \"the LORD saves.\"",
+      "group": "Matthew 1:18-25",
+      "theme": "The birth of Jesus"
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-reflect-4",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Matthew 1:18-25",
+      "prompt": "Joseph changed his plans when God showed him something better. Is there a plan you're holding tightly this Christmas that God might be asking you to open up?",
+      "group": "Matthew 1:18-25",
+      "theme": "The birth of Jesus"
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-devotional-15",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Matthew 1:18-25",
+      "title": "Joseph says nothing, then obeys",
+      "body": "Joseph had a plan, and it was a kind one. Mary was pregnant, and the child was not his. He was a righteous man, so he decided to end the engagement quietly and spare her public shame.\n\nThen God stepped in. In a dream, an angel told Joseph not to be afraid. This child came from the Holy Spirit. Joseph was to name Him Jesus, a name that means \"the Lord saves,\" because He would save His people from their sins. He would also be called Immanuel, which means \"God with us.\"\n\nNotice what Joseph does next. He never speaks in this story. He wakes up and takes Mary home as his wife. He gives the boy the name he was told to give. Two days before Christmas, Joseph shows you a quiet way to take in this news. God has come close. He isn't an idea. He's a baby with a name, and that name is a promise.",
+      "application": "Before you check your phone tomorrow morning, say the name Jesus out loud. Then say what it means: \"the Lord saves.\" Let that be the first thing you hear about your day.",
+      "prayer": "Father, thank You for sending Your Son, Jesus, to save us from our sins. Thank You that You aren't distant but are God with us. When my plans run into Yours, give me Joseph's trust. Help me hear You, let go of my fear and do what You ask. Let me take in the gift of Christmas with a quiet, glad heart. Amen.",
+      "theme": "The birth of Jesus",
+      "group": "Matthew 1:18-25"
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-verse-8",
+      "ai": false,
+      "type": "verse",
+      "ref": "Hebrews 1:3",
+      "text": "The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high.",
+      "translation": "BSB",
+      "kicker": "What God looks like, up close",
+      "group": "Hebrews 1:1-4",
+      "theme": "The Incarnation: God with us",
+      "texts": {
+        "BSB": "The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high.",
+        "WEB": "His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,",
+        "KJV": "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;",
+        "ASV": "who being the effulgence of his glory, and the very image of his substance, and upholding all things by the word of his power, when he had made purification of sins, sat down on the right hand of the Majesty on high;",
+        "YLT": "who being the brightness of the glory, and the impress of His subsistence, bearing up also the all things by the saying of his might — through himself having made a cleansing of our sins, sat down at the right hand of the greatness in the highest,"
+      }
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-explainer-9",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Hebrews 1:1-4",
+      "title": "God's last word is a person",
+      "body": "For centuries God spoke in pieces, through many prophets at many times. Hebrews says all of that was heading somewhere: God has now spoken by his Son. This Son is not just another messenger. He made the universe and holds it together by his word. He shows God's glory the way light comes from the sun. Then he did what no prophet could. He made purification for sins, and then he sat down, because the work was finished. At Christmas, this is the one lying in the manger.",
+      "passageText": "1 On many past occasions and in many different ways, God spoke to our fathers through the prophets. 2 But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe. 3 The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high. 4 So He became as far superior to the angels as the name He has inherited is excellent beyond theirs.",
+      "translation": "BSB",
+      "group": "Hebrews 1:1-4",
+      "theme": "The Incarnation: God with us",
+      "passageTexts": {
+        "BSB": "1 On many past occasions and in many different ways, God spoke to our fathers through the prophets. 2 But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe. 3 The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high. 4 So He became as far superior to the angels as the name He has inherited is excellent beyond theirs.",
+        "WEB": "1 God, having in the past spoken to the fathers through the prophets at many times and in various ways, 2 has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds. 3 His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high, 4 having become as much better than the angels as the more excellent name he has inherited is better than theirs.",
+        "KJV": "1 God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, 2 Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds; 3 Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high; 4 Being made so much better than the angels, as he hath by inheritance obtained a more excellent name than they.",
+        "ASV": "1 God, having of old time spoken unto the fathers in the prophets by divers portions and in divers manners, 2 hath at the end of these days spoken unto us in his Son, whom he appointed heir of all things, through whom also he made the worlds; 3 who being the effulgence of his glory, and the very image of his substance, and upholding all things by the word of his power, when he had made purification of sins, sat down on the right hand of the Majesty on high; 4 having become by so much better than the angels, as he hath inherited a more excellent name than they.",
+        "YLT": "1 In many parts, and many ways, God of old having spoken to the fathers in the prophets, 2 in these last days did speak to us in a Son, whom He appointed heir of all things, through whom also He did make the ages; 3 who being the brightness of the glory, and the impress of His subsistence, bearing up also the all things by the saying of his might — through himself having made a cleansing of our sins, sat down at the right hand of the greatness in the highest, 4 having become so much better than the messengers, as he did inherit a more excellent name than they."
+      }
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-context-10",
+      "ai": true,
+      "type": "context",
+      "ref": "Hebrews 1:1-4",
+      "title": "A word borrowed from coin-making",
+      "body": "\"Exact representation\" translates the Greek word charaktēr. It was used for the mark a stamp or seal pressed into wax or metal, like the image struck onto a coin. The impression matches the die exactly. The writer uses that picture for the Son: look at him and you see the true likeness of God. In Greek, verses 1 to 4 are one long, carefully built sentence.",
+      "group": "Hebrews 1:1-4",
+      "theme": "The Incarnation: God with us"
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-verse-5",
+      "ai": false,
+      "type": "verse",
+      "ref": "Galatians 4:4",
+      "text": "But when the time had fully come, God sent His Son, born of a woman, born under the law,",
+      "translation": "BSB",
+      "kicker": "Christmas in one sentence",
+      "group": "Galatians 4:4-7",
+      "theme": "The birth of Jesus",
+      "release": "2026-12-24",
+      "texts": {
+        "BSB": "But when the time had fully come, God sent His Son, born of a woman, born under the law,",
+        "WEB": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,",
+        "KJV": "But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,",
+        "ASV": "but when the fulness of the time came, God sent forth his Son, born of a woman, born under the law,",
+        "YLT": "and when the fulness of time did come, God sent forth His Son, come of a woman, come under law,"
+      }
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-explainer-6",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Galatians 4:4-7",
+      "title": "Why the Son came near",
+      "body": "Paul doesn't tell the manger story here. He gives you what it means. At the time God chose, His Son was \"born of a woman\". He was fully human, a real baby. He was also \"born under the law\", living inside the same rules that held everyone else. He came to redeem, which means to buy back, people who couldn't free themselves. The goal wasn't only rescue. It was family. God adopts you, then sends the Spirit of His Son into your heart, so you can pray as Jesus prayed. You are not a slave hoping to be kept on. You are a child, and an heir.",
+      "passageText": "4 But when the time had fully come, God sent His Son, born of a woman, born under the law, 5 to redeem those under the law, that we might receive our adoption as sons. 6 And because you are sons, God sent the Spirit of His Son into our hearts, crying out, “Abba, Father!” 7 So you are no longer a slave, but a son; and since you are a son, you are also an heir through God.",
+      "translation": "BSB",
+      "group": "Galatians 4:4-7",
+      "theme": "The birth of Jesus",
+      "release": "2026-12-24",
+      "passageTexts": {
+        "BSB": "4 But when the time had fully come, God sent His Son, born of a woman, born under the law, 5 to redeem those under the law, that we might receive our adoption as sons. 6 And because you are sons, God sent the Spirit of His Son into our hearts, crying out, “Abba, Father!” 7 So you are no longer a slave, but a son; and since you are a son, you are also an heir through God.",
+        "WEB": "4 But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, 5 that he might redeem those who were under the law, that we might receive the adoption as children. 6 And because you are children, God sent out the Spirit of his Son into your hearts, crying, “Abba, Father!” 7 So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.",
+        "KJV": "4 But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, 5 To redeem them that were under the law, that we might receive the adoption of sons. 6 And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father. 7 Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ.",
+        "ASV": "4 but when the fulness of the time came, God sent forth his Son, born of a woman, born under the law, 5 that he might redeem them that were under the law, that we might receive the adoption of sons. 6 And because ye are sons, God sent forth the Spirit of his Son into our hearts, crying, Abba, Father. 7 So that thou art no longer a bondservant, but a son; and if a son, then an heir through God.",
+        "YLT": "4 and when the fulness of time did come, God sent forth His Son, come of a woman, come under law, 5 that those under law he may redeem, that the adoption of sons we may receive; 6 and because ye are sons, God did send forth the spirit of His Son into your hearts, crying, 'Abba, Father!' 7 so that thou art no more a servant, but a son, and if a son, also an heir of God through Christ."
+      }
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-wordstudy-7",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Galatians 4:4-7",
+      "englishWord": "Abba",
+      "original": "אַבָּא",
+      "transliteration": "abba",
+      "language": "Aramaic",
+      "strongs": "G5",
+      "meaning": "Father, the word used at home",
+      "body": "Paul writes in Greek but keeps this Aramaic word. It's the everyday word for father that was spoken in Jewish homes. Mark records Jesus using it in Gethsemane: \"Abba, Father.\" Now the Spirit puts that same word in your mouth. The Son born at Bethlehem didn't just bring you a message about God. He shares His own way of speaking to His Father with you.",
+      "group": "Galatians 4:4-7",
+      "theme": "The birth of Jesus",
+      "release": "2026-12-24",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-23-walk-16",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 6",
+      "title": "A Shepherd for a Shepherdless Crowd",
+      "summary": "Jesus goes back to His hometown, but the people who watched Him grow up take offense. Their unbelief limits what He does there. He sends the Twelve out in pairs with almost nothing to preach repentance and heal. Meanwhile, Herod, troubled by guilt, remembers how he had John the Baptist beheaded so he would not lose face at a party. Then Jesus sees a hungry crowd with compassion and feeds five thousand men from five loaves and two fish. That night, He walks on the sea to His frightened disciples.",
+      "keyVerse": {
+        "ref": "Mark 6:34",
+        "text": "When Jesus stepped ashore and saw a large crowd, He had compassion on them, because they were like sheep without a shepherd. And He began to teach them many things.",
+        "texts": {
+          "BSB": "When Jesus stepped ashore and saw a large crowd, He had compassion on them, because they were like sheep without a shepherd. And He began to teach them many things.",
+          "WEB": "Jesus came out, saw a great multitude, and he had compassion on them because they were like sheep without a shepherd; and he began to teach them many things.",
+          "KJV": "And Jesus, when he came out, saw much people, and was moved with compassion toward them, because they were as sheep not having a shepherd: and he began to teach them many things.",
+          "ASV": "And he came forth and saw a great multitude, and he had compassion on them, because they were as sheep not having a shepherd: and he began to teach them many things.",
+          "YLT": "and having come forth, Jesus saw a great multitude, and was moved with compassion on them, that they were as sheep not having a shepherd, and he began to teach many things."
+        }
+      },
+      "takeaway": "When you feel tired, small or afraid, Jesus sees you with compassion and says, \"Take courage! It is I.\"",
+      "progress": "Mark 6 of 16",
+      "release": "2026-12-24"
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-verse-11",
+      "ai": false,
+      "type": "verse",
+      "ref": "Hebrews 2:14",
+      "text": "Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,",
+      "translation": "BSB",
+      "kicker": "Why God took on skin",
+      "group": "Hebrews 2:14-18",
+      "theme": "The Incarnation: God with us",
+      "release": "2026-12-24",
+      "texts": {
+        "BSB": "Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,",
+        "WEB": "Since then the children have shared in flesh and blood, he also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil,",
+        "KJV": "Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil;",
+        "ASV": "Since then the children are sharers in flesh and blood, he also himself in like manner partook of the same; that through death he might bring to nought him that had the power of death, that is, the devil;",
+        "YLT": "Seeing, then, the children have partaken of flesh and blood, he himself also in like manner did take part of the same, that through death he might destroy him having the power of death — that is, the devil —"
+      }
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-explainer-12",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Hebrews 2:14-18",
+      "title": "He came all the way in",
+      "body": "Hebrews explains why the Son of God became human. We are flesh and blood, so He took on flesh and blood too. He didn't come close to our condition. He came all the way into it. That let Him die, and by dying He broke the devil's hold over death. It also freed people who had lived their whole lives afraid of it. In Israel a high priest stood between God and the people and offered sacrifices for their sins. Jesus became that priest by being made like us in every way. The baby in the manger is already on His way to the cross for you.",
+      "passageText": "14 Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil, 15 and free those who all their lives were held in slavery by their fear of death. 16 For surely it is not the angels He helps, but the descendants of Abraham. 17 For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people. 18 Because He Himself suffered when He was tempted, He is able to help those who are being tempted.",
+      "translation": "BSB",
+      "group": "Hebrews 2:14-18",
+      "theme": "The Incarnation: God with us",
+      "release": "2026-12-24",
+      "passageTexts": {
+        "BSB": "14 Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil, 15 and free those who all their lives were held in slavery by their fear of death. 16 For surely it is not the angels He helps, but the descendants of Abraham. 17 For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people. 18 Because He Himself suffered when He was tempted, He is able to help those who are being tempted.",
+        "WEB": "14 Since then the children have shared in flesh and blood, he also himself in the same way partook of the same, that through death he might bring to nothing him who had the power of death, that is, the devil, 15 and might deliver all of them who through fear of death were all their lifetime subject to bondage. 16 For most certainly, he doesn’t give help to angels, but he gives help to the offspring of Abraham. 17 Therefore he was obligated in all things to be made like his brothers, that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people. 18 For in that he himself has suffered being tempted, he is able to help those who are tempted.",
+        "KJV": "14 Forasmuch then as the children are partakers of flesh and blood, he also himself likewise took part of the same; that through death he might destroy him that had the power of death, that is, the devil; 15 And deliver them who through fear of death were all their lifetime subject to bondage. 16 For verily he took not on him the nature of angels; but he took on him the seed of Abraham. 17 Wherefore in all things it behoved him to be made like unto his brethren, that he might be a merciful and faithful high priest in things pertaining to God, to make reconciliation for the sins of the people. 18 For in that he himself hath suffered being tempted, he is able to succour them that are tempted.",
+        "ASV": "14 Since then the children are sharers in flesh and blood, he also himself in like manner partook of the same; that through death he might bring to nought him that had the power of death, that is, the devil; 15 and might deliver all them who through fear of death were all their lifetime subject to bondage. 16 For verily not to angels doth he give help, but he giveth help to the seed of Abraham. 17 Wherefore it behooved him in all things to be made like unto his brethren, that he might become a merciful and faithful high priest in things pertaining to God, to make propitiation for the sins of the people. 18 For in that he himself hath suffered being tempted, he is able to succor them that are tempted.",
+        "YLT": "14 Seeing, then, the children have partaken of flesh and blood, he himself also in like manner did take part of the same, that through death he might destroy him having the power of death — that is, the devil — 15 and might deliver those, whoever, with fear of death, throughout all their life, were subjects of bondage, 16 for, doubtless, of messengers it doth not lay hold, but of seed of Abraham it layeth hold, 17 wherefore it did behove him in all things to be made like to the brethren, that he might become a kind and stedfast chief-priest in the things with God, to make propitiation for the sins of the people, 18 for in that he suffered, himself being tempted, he is able to help those who are tempted."
+      }
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-reflect-13",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Hebrews 2:14-18",
+      "prompt": "What temptation or fear would you bring to Jesus today, knowing He has felt that pull from the inside?",
+      "group": "Hebrews 2:14-18",
+      "theme": "The Incarnation: God with us",
+      "release": "2026-12-24"
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-wordstudy-14",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Hebrews 2:14-18",
+      "englishWord": "merciful",
+      "original": "ἐλεήμων",
+      "transliteration": "eleēmōn",
+      "language": "Greek",
+      "strongs": "G1655",
+      "meaning": "full of mercy, actively compassionate",
+      "body": "This word appears only twice in the New Testament. One is here, and the other is in Jesus' words \"Blessed are the merciful\" (Matthew 5:7). It describes mercy that acts, not pity from a distance. Hebrews connects Jesus' mercy to His becoming human. Because He lived in a body and was tempted, His mercy comes from shared experience. When you come to Him, He isn't guessing at what you feel. He knows it.",
+      "group": "Hebrews 2:14-18",
+      "theme": "The Incarnation: God with us",
+      "release": "2026-12-24",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-23-the-incarnation-god-with-us-voice-17",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "irenaeus-glory",
+      "quote": "The glory of God is a living man; and the life of man consists in beholding God.",
+      "author": "Irenaeus of Lyons",
+      "work": "Against Heresies, IV.20.7",
+      "year": "c. 180",
+      "note": "Hebrews 2:14 says the Son shared our flesh and blood, and Irenaeus shows why that matters: God takes delight in human life made whole as it turns to see Him.",
+      "theme": "The Incarnation: God with us",
+      "release": "2026-12-24"
+    },
+    {
+      "id": "2026-12-23-the-birth-of-jesus-voice-18",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "newton-amazing-grace",
+      "quote": "Amazing grace! how sweet the sound that saved a wretch like me! I once was lost, but now am found, was blind, but now I see.",
+      "author": "John Newton",
+      "work": "Amazing Grace (Olney Hymns)",
+      "year": "1779",
+      "note": "Newton's testimony shows what the angel promised Joseph would come true, that the child named Jesus would save His people from their sins.",
+      "theme": "The birth of Jesus",
+      "release": "2026-12-24"
+    }
+  ],
+  "translations": [
+    "BSB",
+    "WEB",
+    "KJV",
+    "ASV",
+    "YLT"
+  ]
+}
