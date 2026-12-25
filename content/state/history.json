@@ -37,7 +37,14 @@
     "Matthew 1:18-25": "2026-12-23",
     "Galatians 4:4-7": "2026-12-23",
     "Hebrews 1:1-4": "2026-12-23",
-    "Hebrews 2:14-18": "2026-12-23"
+    "Hebrews 2:14-18": "2026-12-23",
+    "Genesis 1:1-5": "2026-12-25",
+    "Psalm 139:7-12": "2026-12-25",
+    "Isaiah 60:1-5": "2026-12-25",
+    "John 1:4-9": "2026-12-25",
+    "Luke 1:76-79": "2026-12-25",
+    "Zephaniah 3:14-17": "2026-12-25",
+    "Isaiah 40:9-11": "2026-12-25"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -55,7 +62,9 @@
     "heidelberg-q1": "2026-12-21",
     "westminster-q1": "2026-12-21",
     "irenaeus-glory": "2026-12-23",
-    "newton-amazing-grace": "2026-12-23"
+    "newton-amazing-grace": "2026-12-23",
+    "wesley-aldersgate": "2026-12-25",
+    "julian-all-shall-be-well": "2026-12-25"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
@@ -65,11 +74,13 @@
     "Advent: waiting for the promised King": "2026-12-21",
     "Mary's faith and song": "2026-12-21",
     "The birth of Jesus": "2026-12-23",
-    "The Incarnation: God with us": "2026-12-23"
+    "The Incarnation: God with us": "2026-12-23",
+    "Christmas: light in the darkness": "2026-12-25",
+    "The shepherds and the angels": "2026-12-25"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 7
+    "chapter": 8
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -119,7 +130,15 @@
     "A word borrowed from coin-making (Hebrews 1:1-4)",
     "Why the Son came near (Galatians 4:4-7)",
     "A Shepherd for a Shepherdless Crowd (Mark 6)",
-    "He came all the way in (Hebrews 2:14-18)"
+    "He came all the way in (Hebrews 2:14-18)",
+    "The witness who pointed away from himself (John 1:4-9)",
+    "Clean Hands, Unclean Hearts, Open Ears (Mark 7)",
+    "A stern book ends in song (Zephaniah 3:14-17)",
+    "A father sings over two babies (Luke 1:76-79)",
+    "\"Dawn\" also meant a growing Branch (Luke 1:76-79)",
+    "The Dawn comes to those in shadow (Luke 1:76-79)",
+    "A King who arrives as a shepherd (Isaiah 40:9-11)",
+    "The verb behind the angel's announcement (Isaiah 40:9-11)"
   ],
-  "lastGenerated": "2026-12-23"
+  "lastGenerated": "2026-12-25"
 }

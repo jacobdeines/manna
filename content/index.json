@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T15:46:41.379Z",
+  "updatedAt": "2026-12-25T15:42:02.997Z",
   "packs": [
+    {
+      "date": "2026-12-25",
+      "theme": "Christmas: light in the darkness & The shepherds and the angels",
+      "themes": [
+        "Christmas: light in the darkness",
+        "The shepherds and the angels"
+      ],
+      "cardCount": 18
+    },
     {
       "date": "2026-12-23",
       "theme": "The birth of Jesus & The Incarnation: God with us",

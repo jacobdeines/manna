@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "theme": "Christmas: light in the darkness & The shepherds and the angels",
+  "themes": [
+    "Christmas: light in the darkness",
+    "The shepherds and the angels"
+  ],
+  "generatedAt": "2026-12-25T15:42:01.627Z",
+  "model": "claude-opus-5-5",
+  "translation": "BSB",
+  "cards": [
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "John 1:5",
+      "text": "The Light shines in the darkness, and the darkness has not overcome it.",
+      "translation": "BSB",
+      "kicker": "Christmas night, and the light still shines",
+      "group": "John 1:4-9",
+      "theme": "Christmas: light in the darkness",
+      "texts": {
+        "BSB": "The Light shines in the darkness, and the darkness has not overcome it.",
+        "WEB": "The light shines in the darkness, and the darkness hasn’t overcome it.",
+        "KJV": "And the light shineth in darkness; and the darkness comprehended it not.",
+        "ASV": "And the light shineth in the darkness; and the darkness apprehended it not.",
+        "YLT": "and the light in the darkness did shine, and the darkness did not perceive it."
+      }
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "John 1:4-9",
+      "title": "The witness who pointed away from himself",
+      "body": "John's Gospel opens with \"In the beginning,\" the same words Genesis starts with. In Genesis, God's first creative word is \"Let there be light.\" Here John says the Word, the Son, holds life itself, and that life is light for people. Then a different John appears: John the Baptist. He is sent by God, but he is not the Light. His whole job is to point. Verse 9 brings it home: the true Light was coming into the world. That is Christmas. The light did not stay far off. It came in, and the darkness has not put it out.",
+      "passageText": "4 In Him was life, and that life was the light of men. 5 The Light shines in the darkness, and the darkness has not overcome it. 6 There came a man who was sent from God. His name was John. 7 He came as a witness to testify about the Light, so that through him everyone might believe. 8 He himself was not the Light, but he came to testify about the Light. 9 The true Light, who gives light to everyone, was coming into the world.",
+      "translation": "BSB",
+      "group": "John 1:4-9",
+      "theme": "Christmas: light in the darkness",
+      "passageTexts": {
+        "BSB": "4 In Him was life, and that life was the light of men. 5 The Light shines in the darkness, and the darkness has not overcome it. 6 There came a man who was sent from God. His name was John. 7 He came as a witness to testify about the Light, so that through him everyone might believe. 8 He himself was not the Light, but he came to testify about the Light. 9 The true Light, who gives light to everyone, was coming into the world.",
+        "WEB": "4 In him was life, and the life was the light of men. 5 The light shines in the darkness, and the darkness hasn’t overcome it. 6 There came a man sent from God, whose name was John. 7 The same came as a witness, that he might testify about the light, that all might believe through him. 8 He was not the light, but was sent that he might testify about the light. 9 The true light that enlightens everyone was coming into the world.",
+        "KJV": "4 In him was life; and the life was the light of men. 5 And the light shineth in darkness; and the darkness comprehended it not. 6 ¶ There was a man sent from God, whose name was John. 7 The same came for a witness, to bear witness of the Light, that all men through him might believe. 8 He was not that Light, but was sent to bear witness of that Light. 9 That was the true Light, which lighteth every man that cometh into the world.",
+        "ASV": "4 In him was life; and the life was the light of men. 5 And the light shineth in the darkness; and the darkness apprehended it not. 6 There came a man, sent from God, whose name was John. 7 The same came for witness, that he might bear witness of the light, that all might believe through him. 8 He was not the light, but came that he might bear witness of the light. 9 There was the true light, even the light which lighteth every man, coming into the world.",
+        "YLT": "4 In him was life, and the life was the light of men, 5 and the light in the darkness did shine, and the darkness did not perceive it. 6 There came a man — having been sent from God — whose name [is] John, 7 this one came for testimony, that he might testify about the Light, that all might believe through him; 8 that one was not the Light, but — that he might testify about the Light. 9 He was the true Light, which doth enlighten every man, coming to the world;"
+      }
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-wordstudy-3",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "John 1:4-9",
+      "englishWord": "overcome",
+      "original": "κατέλαβεν",
+      "transliteration": "katelaben (from katalambanō)",
+      "language": "Greek",
+      "strongs": "G2638",
+      "meaning": "to seize, grasp, or take hold of",
+      "body": "This verb can mean to seize or overpower something. It can also mean to grasp it with the mind. That is why older translations say the darkness \"comprehended it not,\" while newer ones say it \"has not overcome it.\" John may mean both. The darkness does not understand the Light, and it cannot snuff it out either. Whatever darkness you are carrying tonight, it has not got the last word.",
+      "group": "John 1:4-9",
+      "theme": "Christmas: light in the darkness",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-reflect-4",
+      "ai": true,
+      "type": "reflect",
+      "ref": "John 1:4-9",
+      "prompt": "Where does the darkness feel strongest for you this Christmas, and what would it mean to trust that it hasn't won?",
+      "group": "John 1:4-9",
+      "theme": "Christmas: light in the darkness"
+    },
+    {
+      "id": "2026-12-25-walk-16",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 7",
+      "title": "Clean Hands, Unclean Hearts, Open Ears",
+      "summary": "Religious leaders from Jerusalem criticize Jesus' disciples for eating without ceremonial handwashing. Jesus turns the question around. They guard human traditions while sidestepping God's commands. They even use \"Corban,\" a vow giving money to God, as a loophole to avoid caring for their parents. What makes a person unclean, he says, comes from the heart, not from food. Then he goes into non-Jewish territory. A Greek mother's humble, quick-witted faith wins healing for her daughter. A deaf man hears Jesus say, \"Be opened!\" The chapter shows that our real problem is inside us, and that Jesus' mercy reaches outsiders.",
+      "keyVerse": {
+        "ref": "Mark 7:15",
+        "text": "Nothing that enters a man from the outside can defile him; but the things that come out of a man, these are what defile him.”",
+        "texts": {
+          "BSB": "Nothing that enters a man from the outside can defile him; but the things that come out of a man, these are what defile him.”",
+          "WEB": "There is nothing from outside of the man that going into him can defile him; but the things which proceed out of the man are those that defile the man.",
+          "KJV": "There is nothing from without a man, that entering into him can defile him: but the things which come out of him, those are they that defile the man.",
+          "ASV": "there is nothing from without the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man.",
+          "YLT": "there is nothing from without the man entering into him that is able to defile him, but the things coming out from him, those are the things defiling the man."
+        }
+      },
+      "takeaway": "Jesus looks past clean hands to the heart, and he welcomes anyone who comes to him with open hands, even people who seem to be outsiders.",
+      "progress": "Mark 7 of 16"
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-verse-8",
+      "ai": false,
+      "type": "verse",
+      "ref": "Zephaniah 3:17",
+      "text": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”",
+      "translation": "BSB",
+      "kicker": "The God who sings over you",
+      "group": "Zephaniah 3:14-17",
+      "theme": "The shepherds and the angels",
+      "texts": {
+        "BSB": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”",
+        "WEB": "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+        "KJV": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+        "ASV": "Jehovah thy God is in the midst of thee, a mighty one who will save; he will rejoice over thee with joy; he will rest in his love; he will joy over thee with singing.",
+        "YLT": "Jehovah thy God [is] in thy midst, A mighty one doth save, He rejoiceth over thee with joy, He doth work in His love, He joyeth over thee with singing.'"
+      }
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-explainer-9",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Zephaniah 3:14-17",
+      "title": "A stern book ends in song",
+      "body": "Zephaniah's short book is mostly warning. It speaks of a coming \"day of the LORD\" when God judges sin. Then, at the very end, the tone changes completely. God calls his people to sing because he has taken away their punishment and come to live among them. Then comes the surprise: God sings too. He rejoices over his people. On Christmas night, a field of frightened shepherds heard \"Do not fear\" and a sky full of praise. Zephaniah shows you the heart behind that night. God doesn't come near grudgingly. He comes gladly.",
+      "passageText": "14 Sing for joy, O Daughter of Zion; shout aloud, O Israel! Be glad and rejoice with all your heart, O Daughter of Jerusalem! 15 The LORD has taken away your punishment; He has turned back your enemy. Israel’s King, the LORD, is among you; no longer will you fear any harm. 16 On that day they will say to Jerusalem: “Do not fear, O Zion; do not let your hands fall limp. 17 The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”",
+      "translation": "BSB",
+      "group": "Zephaniah 3:14-17",
+      "theme": "The shepherds and the angels",
+      "passageTexts": {
+        "BSB": "14 Sing for joy, O Daughter of Zion; shout aloud, O Israel! Be glad and rejoice with all your heart, O Daughter of Jerusalem! 15 The LORD has taken away your punishment; He has turned back your enemy. Israel’s King, the LORD, is among you; no longer will you fear any harm. 16 On that day they will say to Jerusalem: “Do not fear, O Zion; do not let your hands fall limp. 17 The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”",
+        "WEB": "14 Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem. 15 The LORD has taken away your judgments. He has thrown out your enemy. The King of Israel, the LORD, is among you. You will not be afraid of evil any more. 16 In that day, it will be said to Jerusalem, “Don’t be afraid, Zion. Don’t let your hands be weak.” 17 The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+        "KJV": "14 ¶ Sing, O daughter of Zion; shout, O Israel; be glad and rejoice with all the heart, O daughter of Jerusalem. 15 The LORD hath taken away thy judgments, he hath cast out thine enemy: the king of Israel, even the LORD, is in the midst of thee: thou shalt not see evil any more. 16 In that day it shall be said to Jerusalem, Fear thou not: and to Zion, Let not thine hands be slack. 17 The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+        "ASV": "14 Sing, O daughter of Zion; shout, O Israel; be glad and rejoice with all the heart, O daughter of Jerusalem. 15 Jehovah hath taken away thy judgments, he hath cast out thine enemy: the King of Israel, even Jehovah, is in the midst of thee; thou shalt not fear evil any more. 16 In that day it shall be said to Jerusalem, Fear thou not; O Zion, let not thy hands be slack. 17 Jehovah thy God is in the midst of thee, a mighty one who will save; he will rejoice over thee with joy; he will rest in his love; he will joy over thee with singing.",
+        "YLT": "14 Cry aloud, O daughter of Zion, shout, O Israel, Rejoice and exult with the whole heart, O daughter of Jerusalem. 15 Jehovah hath turned aside thy judgments, He hath faced thine enemy, The king of Israel, Jehovah, [is] in thy midst, Thou seest evil no more. 16 In that day it is said to Jerusalem, 'Fear not, O Zion, let not thy hands be feeble. 17 Jehovah thy God [is] in thy midst, A mighty one doth save, He rejoiceth over thee with joy, He doth work in His love, He joyeth over thee with singing.'"
+      }
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-wordstudy-10",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Zephaniah 3:14-17",
+      "englishWord": "among you",
+      "original": "בְּקִרְבֵּךְ",
+      "transliteration": "beqirbek",
+      "language": "Hebrew",
+      "strongs": "H7130",
+      "meaning": "in your midst, in your inner part",
+      "body": "The root word, qereb, means the middle or the inside of something. It can even mean a person's inner being. Zephaniah uses it twice here (verses 15 and 17). God is not cheering from a distance. He stands right in the middle of his people. Christians see this promise reach its fullest meaning in Bethlehem. There God came into the middle of human life as a baby, laid in a manger.",
+      "group": "Zephaniah 3:14-17",
+      "theme": "The shepherds and the angels",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-voice-17",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "wesley-aldersgate",
+      "quote": "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone, for salvation.",
+      "author": "John Wesley",
+      "work": "Journal, May 24, 1738",
+      "year": "1738",
+      "note": "Wesley's experience shows what Zechariah calls \"the knowledge of salvation through the forgiveness of sins\": the light reaching one person's heart and turning it toward trust in Christ.",
+      "theme": "Christmas: light in the darkness"
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-voice-18",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "julian-all-shall-be-well",
+      "quote": "All shall be well, and all shall be well, and all manner of thing shall be well.",
+      "author": "Julian of Norwich",
+      "work": "Revelations of Divine Love, ch. 27",
+      "year": "c. 1395",
+      "note": "Like the angels' message to frightened shepherds, and Zephaniah's \"Do not fear, O Zion,\" Julian's words rest on the promise that God has come close and will finish what he has begun.",
+      "theme": "The shepherds and the angels"
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-verse-5",
+      "ai": false,
+      "type": "verse",
+      "ref": "Luke 1:79",
+      "text": "to shine on those who live in darkness and in the shadow of death, to guide our feet into the path of peace.”",
+      "translation": "BSB",
+      "kicker": "Morning comes for people in the dark",
+      "group": "Luke 1:76-79",
+      "theme": "Christmas: light in the darkness",
+      "release": "2026-12-26",
+      "texts": {
+        "BSB": "to shine on those who live in darkness and in the shadow of death, to guide our feet into the path of peace.”",
+        "WEB": "to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”",
+        "KJV": "To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+        "ASV": "To shine upon them that sit in darkness and the shadow of death; To guide our feet into the way of peace.",
+        "YLT": "To give light to those sitting in darkness and death-shade, To guide our feet to a way of peace.'"
+      }
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-explainer-6",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Luke 1:76-79",
+      "title": "A father sings over two babies",
+      "body": "Zechariah is holding his newborn son, John. He tells him he will be a prophet who goes ahead of the Lord. Then the song turns away from John to Someone greater, the Dawn who is coming. That is Jesus. Salvation doesn't arrive as a demand. It arrives as forgiveness, and it starts with God's \"tender mercy,\" compassion felt deep inside. People sitting in darkness and the shadow of death aren't told to find the light themselves. The light comes and finds them, then guides their feet onto the path of peace.",
+      "passageText": "76 And you, child, will be called a prophet of the Most High; for you will go on before the Lord to prepare the way for Him, 77 to give to His people the knowledge of salvation through the forgiveness of their sins, 78 because of the tender mercy of our God, by which the Dawn will visit us from on high, 79 to shine on those who live in darkness and in the shadow of death, to guide our feet into the path of peace.”",
+      "translation": "BSB",
+      "group": "Luke 1:76-79",
+      "theme": "Christmas: light in the darkness",
+      "release": "2026-12-26",
+      "passageTexts": {
+        "BSB": "76 And you, child, will be called a prophet of the Most High; for you will go on before the Lord to prepare the way for Him, 77 to give to His people the knowledge of salvation through the forgiveness of their sins, 78 because of the tender mercy of our God, by which the Dawn will visit us from on high, 79 to shine on those who live in darkness and in the shadow of death, to guide our feet into the path of peace.”",
+        "WEB": "76 And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways, 77 to give knowledge of salvation to his people by the remission of their sins, 78 because of the tender mercy of our God, by which the dawn from on high will visit us, 79 to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”",
+        "KJV": "76 And thou, child, shalt be called the prophet of the Highest: for thou shalt go before the face of the Lord to prepare his ways; 77 To give knowledge of salvation unto his people by the remission of their sins, 78 Through the tender mercy of our God; whereby the dayspring from on high hath visited us, 79 To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.",
+        "ASV": "76 Yea and thou, child, shalt be called the prophet of the Most High: For thou shalt go before the face of the Lord to make ready his ways; 77 To give knowledge of salvation unto his people In the remission of their sins, 78 Because of the tender mercy of our God, Whereby the dayspring from on high shall visit us, 79 To shine upon them that sit in darkness and the shadow of death; To guide our feet into the way of peace.",
+        "YLT": "76 And thou, child, Prophet of the Highest Shalt thou be called; For thou shalt go before the face of the Lord, To prepare His ways. 77 To give knowledge of salvation to His people In remission of their sins, 78 Through the tender mercies of our God, In which the rising from on high did look upon us, 79 To give light to those sitting in darkness and death-shade, To guide our feet to a way of peace.'"
+      }
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-context-7",
+      "ai": true,
+      "type": "context",
+      "ref": "Luke 1:76-79",
+      "title": "\"Dawn\" also meant a growing Branch",
+      "body": "The Greek word Luke uses for \"Dawn\" is anatolē. It means a rising, like the sun coming up in the east. In the Greek Old Testament, the same word translates the promised \"Branch\" from David's line in Jeremiah and Zechariah. So one word holds two pictures: sunrise breaking over the dark, and a royal shoot growing from David's family. Both point to the child born at Christmas.",
+      "group": "Luke 1:76-79",
+      "theme": "Christmas: light in the darkness",
+      "release": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-christmas-light-in-the-darkness-devotional-15",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Luke 1:76-79",
+      "title": "The Dawn comes to those in shadow",
+      "body": "Zechariah sings these words over his newborn son, John. But by verse 78 he is looking past the baby in his arms to Someone greater: \"the Dawn will visit us from on high.\"\n\nThink about what a dawn is like. You can't hurry it or switch it on. It just comes, first as a gray edge, then as full light, and it reaches everyone in its path. Zechariah says it comes \"because of the tender mercy of our God.\" The world didn't earn it. It comes because God is kind.\n\nNow look at who it's for: \"those who live in darkness and in the shadow of death.\" If this Christmas feels more like shadow than sparkle, these words are aimed right at you. The Dawn doesn't wait for you to find your own way out. It comes to where you are. Then it guides your feet, one step at a time, into the path of peace.",
+      "application": "Today, read Luke 1:78-79 out loud at a window. Then name one dark or heavy place in your life where you're asking the Dawn to shine.",
+      "prayer": "Tender and merciful God, thank you for sending your Son as the Dawn from on high. You did not wait for us to climb out of the dark. You came to us. Shine on the shadows I carry today. Forgive my sins, quiet my fears, and guide my feet into your peace, one step at a time. In Jesus' name, amen.",
+      "theme": "Christmas: light in the darkness",
+      "group": "Luke 1:76-79",
+      "release": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-verse-11",
+      "ai": false,
+      "type": "verse",
+      "ref": "Isaiah 40:11",
+      "text": "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
+      "translation": "BSB",
+      "kicker": "The mighty arm that carries lambs",
+      "group": "Isaiah 40:9-11",
+      "theme": "The shepherds and the angels",
+      "release": "2026-12-26",
+      "texts": {
+        "BSB": "He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
+        "WEB": "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+        "KJV": "He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.",
+        "ASV": "He will feed his flock like a shepherd, he will gather the lambs in his arm, and carry them in his bosom, and will gently lead those that have their young.",
+        "YLT": "As a shepherd His flock He feedeth, With His arm He gathereth lambs, And in His bosom He carrieth [them]: Suckling ones He leadeth."
+      }
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-explainer-12",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Isaiah 40:9-11",
+      "title": "A King who arrives as a shepherd",
+      "body": "Isaiah tells Jerusalem to climb a mountain and shout so every town can hear: \"Here is your God!\" God is coming back to his people. The picture starts with power. His arm rules, and he brings his reward with him. Then the same arm does something gentle. It scoops up lambs and holds them close to his heart. He doesn't rush the mothers still nursing their young. God's strength and his tenderness don't pull against each other. The ruler and the shepherd are the same God, and the weakest in the flock get carried.",
+      "passageText": "9 Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up, do not be afraid! Say to the cities of Judah, “Here is your God!” 10 Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. 11 He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
+      "translation": "BSB",
+      "group": "Isaiah 40:9-11",
+      "theme": "The shepherds and the angels",
+      "release": "2026-12-26",
+      "passageTexts": {
+        "BSB": "9 Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up, do not be afraid! Say to the cities of Judah, “Here is your God!” 10 Behold, the Lord GOD comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. 11 He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.",
+        "WEB": "9 You who tell good news to Zion, go up on a high mountain. You who tell good news to Jerusalem, lift up your voice with strength! Lift it up! Don’t be afraid! Say to the cities of Judah, “Behold, your God!” 10 Behold, the Lord GOD will come as a mighty one, and his arm will rule for him. Behold, his reward is with him, and his recompense before him. 11 He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
+        "KJV": "9 ¶ O Zion, that bringest good tidings, get thee up into the high mountain; O Jerusalem, that bringest good tidings, lift up thy voice with strength; lift it up, be not afraid; say unto the cities of Judah, Behold your God! 10 Behold, the Lord GOD will come with strong hand, and his arm shall rule for him: behold, his reward is with him, and his work before him. 11 He shall feed his flock like a shepherd: he shall gather the lambs with his arm, and carry them in his bosom, and shall gently lead those that are with young.",
+        "ASV": "9 O thou that tellest good tidings to Zion, get thee up on a high mountain; O thou that tellest good tidings to Jerusalem, lift up thy voice with strength; lift it up, be not afraid; say unto the cities of Judah, Behold, your God! 10 Behold, the Lord Jehovah will come as a mighty one, and his arm will rule for him: Behold, his reward is with him, and his recompense before him. 11 He will feed his flock like a shepherd, he will gather the lambs in his arm, and carry them in his bosom, and will gently lead those that have their young.",
+        "YLT": "9 On a high mountain get thee up, O Zion, Proclaiming tidings, Lift up with power thy voice, O Jerusalem, proclaiming tidings, Lift up, fear not, say to cities of Judah, 'Lo, your God.' 10 Lo, the Lord Jehovah with strength cometh, And His arm is ruling for Him, Lo, His hire [is] with Him, and His wage before Him. 11 As a shepherd His flock He feedeth, With His arm He gathereth lambs, And in His bosom He carrieth [them]: Suckling ones He leadeth."
+      }
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-reflect-13",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Isaiah 40:9-11",
+      "prompt": "Do you picture God's power as something to brace against or as arms strong enough to carry you? What would change if you believed the second?",
+      "group": "Isaiah 40:9-11",
+      "theme": "The shepherds and the angels",
+      "release": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-the-shepherds-and-the-angels-context-14",
+      "ai": true,
+      "type": "context",
+      "ref": "Isaiah 40:9-11",
+      "title": "The verb behind the angel's announcement",
+      "body": "Isaiah's Hebrew word for \"herald of good news\" is mebasser. When Jewish scholars translated Isaiah into Greek before Jesus was born, they used a form of euangelizo. That word family gives us \"gospel\" and \"evangelist.\" On the first Christmas night, Luke records that an angel told frightened shepherds, \"Do not be afraid,\" and used this same verb for bringing good news. The shepherds then went to see the Shepherd Isaiah had promised.",
+      "group": "Isaiah 40:9-11",
+      "theme": "The shepherds and the angels",
+      "release": "2026-12-26"
+    }
+  ],
+  "translations": [
+    "BSB",
+    "WEB",
+    "KJV",
+    "ASV",
+    "YLT"
+  ]
+}

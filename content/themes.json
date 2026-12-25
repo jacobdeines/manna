@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-23T15:47:14.698Z",
+  "updatedAt": "2026-12-25T15:42:41.413Z",
   "themes": [
+    {
+      "theme": "Christmas: light in the darkness",
+      "slug": "christmas-light-in-the-darkness",
+      "dates": [
+        "2026-12-25"
+      ],
+      "cardCount": 9,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-25-christmas-light-in-the-darkness-"
+      ]
+    },
+    {
+      "theme": "The shepherds and the angels",
+      "slug": "the-shepherds-and-the-angels",
+      "dates": [
+        "2026-12-25"
+      ],
+      "cardCount": 8,
+      "deeperCount": 0,
+      "idPrefixes": [
+        "2026-12-25-the-shepherds-and-the-angels-"
+      ]
+    },
     {
       "theme": "The birth of Jesus",
       "slug": "the-birth-of-jesus",

@@ -1,0 +1,131 @@
+{
+  "theme": "Christmas: light in the darkness",
+  "slug": "christmas-light-in-the-darkness",
+  "updatedAt": "2026-12-25T15:42:41.409Z",
+  "sets": [
+    {
+      "date": "2026-12-25",
+      "cards": [
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Genesis 1:1-5 · Psalm 139:7-12 · Isaiah 60:1-5",
+          "title": "The dawn that the darkness cannot stop",
+          "body": "Scripture opens in darkness, and God's first spoken word is light. From then on, light marks his presence and his saving work. The psalmists learn that no night is too thick for God to see through. The prophets, speaking to a people in ruin and gloom, promise a dawn that will rise over Israel and draw the nations in. The New Testament announces that this dawn has come in a person. John's Gospel opens with echoes of Genesis: the true light has come into the world, and the darkness has not overcome it. Christmas celebrates that arrival. The Bible closes with a city that needs no sun, because God himself is its light.",
+          "group": "deeper:2026-12-25"
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Genesis 1:3",
+          "text": "And God said, “Let there be light,” and there was light.",
+          "translation": "BSB",
+          "group": "deeper:Genesis 1:1-5",
+          "texts": {
+            "BSB": "And God said, “Let there be light,” and there was light.",
+            "WEB": "God said, “Let there be light,” and there was light.",
+            "KJV": "And God said, Let there be light: and there was light.",
+            "ASV": "And God said, Let there be light: and there was light.",
+            "YLT": "and God saith, 'Let light be;' and light is."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Genesis 1:1-5",
+          "title": "Light came before the sun",
+          "body": "Notice the order. Light appears on day one, but the sun and moon aren't made until day four. This light begins with God's word, not with a star. The darkness and chaos of verse 2 are no rival power. God simply speaks, and they give way. John's Gospel opens with the same words, \"In the beginning,\" to show that the Word who spoke light has now come among us. That same voice still speaks into the dark.",
+          "passageText": "1 In the beginning God created the heavens and the earth. 2 Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters. 3 And God said, “Let there be light,” and there was light. 4 And God saw that the light was good, and He separated the light from the darkness. 5 God called the light “day,” and the darkness He called “night.” And there was evening, and there was morning — the first day.",
+          "translation": "BSB",
+          "group": "deeper:Genesis 1:1-5",
+          "passageTexts": {
+            "BSB": "1 In the beginning God created the heavens and the earth. 2 Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters. 3 And God said, “Let there be light,” and there was light. 4 And God saw that the light was good, and He separated the light from the darkness. 5 God called the light “day,” and the darkness He called “night.” And there was evening, and there was morning — the first day.",
+            "WEB": "1 In the beginning, God created the heavens and the earth. 2 The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters. 3 God said, “Let there be light,” and there was light. 4 God saw the light, and saw that it was good. God divided the light from the darkness. 5 God called the light “day”, and the darkness he called “night”. There was evening and there was morning, the first day.",
+            "KJV": "1 In the beginning God created the heaven and the earth. 2 And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. 3 And God said, Let there be light: and there was light. 4 And God saw the light, that it was good: and God divided the light from the darkness. 5 And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+            "ASV": "1 In the beginning God created the heavens and the earth. 2 And the earth was waste and void; and darkness was upon the face of the deep: and the Spirit of God moved upon the face of the waters. 3 And God said, Let there be light: and there was light. 4 And God saw the light, that it was good: and God divided the light from the darkness. 5 And God called the light Day, and the darkness he called Night. And there was evening and there was morning, one day.",
+            "YLT": "1 In the beginning of God's preparing the heavens and the earth — 2 the earth hath existed waste and void, and darkness [is] on the face of the deep, and the Spirit of God fluttering on the face of the waters, 3 and God saith, 'Let light be;' and light is. 4 And God seeth the light that [it is] good, and God separateth between the light and the darkness, 5 and God calleth to the light 'Day,' and to the darkness He hath called 'Night;' and there is an evening, and there is a morning — day one."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Psalm 139:12",
+          "text": "even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
+          "translation": "BSB",
+          "group": "deeper:Psalm 139:7-12",
+          "texts": {
+            "BSB": "even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
+            "WEB": "even the darkness doesn’t hide from you, but the night shines as the day. The darkness is like light to you.",
+            "KJV": "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.",
+            "ASV": "Even the darkness hideth not from thee, But the night shineth as the day: The darkness and the light are both alike to thee.",
+            "YLT": "Also darkness hideth not from Thee, And night as day shineth, as [is] darkness so [is] light."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Psalm 139:7-12",
+          "title": "No night God cannot see through",
+          "body": "The psalmist imagines every hiding place: the heights, Sheol (the Hebrew name for the realm of the dead), the far edge of the sea, the cover of night. God is already in each one. Genesis shows God pushing darkness back. This psalm adds that darkness was never dark to him at all. That could feel unsettling, but the psalmist hears it as care: \"Your right hand will hold me fast.\" Your darkest season isn't hidden from God. He holds you there.",
+          "passageText": "7 Where can I go to escape Your Spirit? Where can I flee from Your presence? 8 If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there. 9 If I rise on the wings of the dawn, if I settle by the farthest sea, 10 even there Your hand will guide me; Your right hand will hold me fast. 11 If I say, “Surely the darkness will hide me, and the light become night around me”— 12 even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
+          "translation": "BSB",
+          "group": "deeper:Psalm 139:7-12",
+          "passageTexts": {
+            "BSB": "7 Where can I go to escape Your Spirit? Where can I flee from Your presence? 8 If I ascend to the heavens, You are there; if I make my bed in Sheol, You are there. 9 If I rise on the wings of the dawn, if I settle by the farthest sea, 10 even there Your hand will guide me; Your right hand will hold me fast. 11 If I say, “Surely the darkness will hide me, and the light become night around me”— 12 even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.",
+            "WEB": "7 Where could I go from your Spirit? Or where could I flee from your presence? 8 If I ascend up into heaven, you are there. If I make my bed in Sheol, behold, you are there! 9 If I take the wings of the dawn, and settle in the uttermost parts of the sea, 10 even there your hand will lead me, and your right hand will hold me. 11 If I say, “Surely the darkness will overwhelm me. The light around me will be night,” 12 even the darkness doesn’t hide from you, but the night shines as the day. The darkness is like light to you.",
+            "KJV": "7 Whither shall I go from thy spirit? or whither shall I flee from thy presence? 8 If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there. 9 If I take the wings of the morning, and dwell in the uttermost parts of the sea; 10 Even there shall thy hand lead me, and thy right hand shall hold me. 11 If I say, Surely the darkness shall cover me; even the night shall be light about me. 12 Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.",
+            "ASV": "7 Whither shall I go from thy Spirit? Or whither shall I flee from thy presence? 8 If I ascend up into heaven, thou art there: If I make my bed in Sheol, behold, thou art there. 9 If I take the wings of the morning, And dwell in the uttermost parts of the sea; 10 Even there shall thy hand lead me, And thy right hand shall hold me. 11 If I say, Surely the darkness shall overwhelm me, And the light about me shall be night; 12 Even the darkness hideth not from thee, But the night shineth as the day: The darkness and the light are both alike to thee.",
+            "YLT": "7 Whither do I go from Thy Spirit? And whither from Thy face do I flee? 8 If I ascend the heavens — there Thou [art], And spread out a couch in Sheol, lo, Thee! 9 I take the wings of morning, I dwell in the uttermost part of the sea, 10 Also there Thy hand doth lead me, And Thy right hand doth hold me. 11 And I say, 'Surely darkness bruiseth me, Then night [is] light to me. 12 Also darkness hideth not from Thee, And night as day shineth, as [is] darkness so [is] light."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 60:1",
+          "text": "Arise, shine, for your light has come, and the glory of the LORD rises upon you.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 60:1-5",
+          "texts": {
+            "BSB": "Arise, shine, for your light has come, and the glory of the LORD rises upon you.",
+            "WEB": "“Arise, shine; for your light has come, and the LORD’s glory has risen on you!",
+            "KJV": "Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.",
+            "ASV": "Arise, shine; for thy light is come, and the glory of Jehovah is risen upon thee.",
+            "YLT": "Arise, be bright, for come hath thy light, And the honour of Jehovah hath risen on thee."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 60:1-5",
+          "title": "A dawn the whole world comes to",
+          "body": "Isaiah speaks to a people surrounded by thick darkness and tells them to get up, because their light has come. They don't make this light themselves. It is the glory of the LORD, rising over them like the sun. Then the circle widens, and nations and kings stream toward that brightness. Matthew tells of wise men from the east who followed a star to the infant Jesus. Christians have long seen this hope starting to come true there. The light of Christmas was always meant for the whole world.",
+          "passageText": "1 Arise, shine, for your light has come, and the glory of the LORD rises upon you. 2 For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you. 3 Nations will come to your light, and kings to the brightness of your dawn. 4 Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm. 5 Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you.",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 60:1-5",
+          "passageTexts": {
+            "BSB": "1 Arise, shine, for your light has come, and the glory of the LORD rises upon you. 2 For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you. 3 Nations will come to your light, and kings to the brightness of your dawn. 4 Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm. 5 Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you.",
+            "WEB": "1 “Arise, shine; for your light has come, and the LORD’s glory has risen on you! 2 For behold, darkness will cover the earth, and thick darkness the peoples; but the LORD will arise on you, and his glory shall be seen on you. 3 Nations will come to your light, and kings to the brightness of your rising. 4 “Lift up your eyes all around, and see: they all gather themselves together. They come to you. Your sons will come from far away, and your daughters will be carried in arms. 5 Then you shall see and be radiant, and your heart will thrill and be enlarged; because the abundance of the sea will be turned to you. The wealth of the nations will come to you.",
+            "KJV": "1 Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee. 2 For, behold, the darkness shall cover the earth, and gross darkness the people: but the LORD shall arise upon thee, and his glory shall be seen upon thee. 3 And the Gentiles shall come to thy light, and kings to the brightness of thy rising. 4 Lift up thine eyes round about, and see: all they gather themselves together, they come to thee: thy sons shall come from far, and thy daughters shall be nursed at thy side. 5 Then thou shalt see, and flow together, and thine heart shall fear, and be enlarged; because the abundance of the sea shall be converted unto thee, the forces of the Gentiles shall come unto thee.",
+            "ASV": "1 Arise, shine; for thy light is come, and the glory of Jehovah is risen upon thee. 2 For, behold, darkness shall cover the earth, and gross darkness the peoples; but Jehovah will arise upon thee, and his glory shall be seen upon thee. 3 And nations shall come to thy light, and kings to the brightness of thy rising. 4 Lift up thine eyes round about, and see: they all gather themselves together, they come to thee; thy sons shall come from far, and thy daughters shall be carried in the arms. 5 Then thou shalt see and be radiant, and thy heart shall thrill and be enlarged; because the abundance of the sea shall be turned unto thee, the wealth of the nations shall come unto thee.",
+            "YLT": "1 Arise, be bright, for come hath thy light, And the honour of Jehovah hath risen on thee. 2 For, lo, the darkness doth cover the earth, And thick darkness the peoples, And on thee rise doth Jehovah, And His honour on thee is seen. 3 And come have nations to thy light, And kings to the brightness of thy rising. 4 Lift up round about thine eyes and see, All of them have been gathered, they have come to thee, Thy sons from afar do come, And thy daughters on the side are supported. 5 Then thou seest, and hast become bright, And thine heart hath been afraid and enlarged, For turn unto thee doth the multitude of the sea, The forces of nations do come to thee."
+          }
+        },
+        {
+          "id": "2026-12-25-christmas-light-in-the-darkness-deeper-reflect-8",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "Where in your life does it feel darkest right now, and what would it mean to believe Christ's light has already come there?",
+          "group": "deeper:2026-12-25"
+        }
+      ]
+    }
+  ]
+}
