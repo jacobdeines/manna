@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "theme": "The Magi: a King for the nations & Purity of heart",
+  "themes": [
+    "The Magi: a King for the nations",
+    "Purity of heart"
+  ],
+  "generatedAt": "2026-12-27T15:18:07.920Z",
+  "model": "claude-opus-5-5",
+  "translation": "BSB",
+  "cards": [
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Isaiah 60:3",
+      "text": "Nations will come to your light, and kings to the brightness of your dawn.",
+      "translation": "BSB",
+      "kicker": "Kings follow the morning light",
+      "group": "Isaiah 60:1-6",
+      "theme": "The Magi: a King for the nations",
+      "texts": {
+        "BSB": "Nations will come to your light, and kings to the brightness of your dawn.",
+        "WEB": "Nations will come to your light, and kings to the brightness of your rising.",
+        "KJV": "And the Gentiles shall come to thy light, and kings to the brightness of thy rising.",
+        "ASV": "And nations shall come to thy light, and kings to the brightness of thy rising.",
+        "YLT": "And come have nations to thy light, And kings to the brightness of thy rising."
+      }
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Isaiah 60:1-6",
+      "title": "A borrowed light that draws the world",
+      "body": "Isaiah speaks to Zion, the city of Jerusalem, a place that had known ruin. Notice where its light comes from. The city does not make it. The glory of the LORD rises on it, the way dawn rises on a dark hill. Darkness still covers the peoples, but that light pulls them in. Scattered sons and daughters come home. Nations and kings arrive with gifts, and they come praising God. Christians see this picture begin to come true when foreigners from the east came to worship the child Jesus.",
+      "passageText": "1 Arise, shine, for your light has come, and the glory of the LORD rises upon you. 2 For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you. 3 Nations will come to your light, and kings to the brightness of your dawn. 4 Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm. 5 Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you. 6 Caravans of camels will cover your land, young camels of Midian and Ephah, and all from Sheba will come, bearing gold and frankincense and proclaiming the praises of the LORD.",
+      "translation": "BSB",
+      "group": "Isaiah 60:1-6",
+      "theme": "The Magi: a King for the nations",
+      "passageTexts": {
+        "BSB": "1 Arise, shine, for your light has come, and the glory of the LORD rises upon you. 2 For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you. 3 Nations will come to your light, and kings to the brightness of your dawn. 4 Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm. 5 Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you. 6 Caravans of camels will cover your land, young camels of Midian and Ephah, and all from Sheba will come, bearing gold and frankincense and proclaiming the praises of the LORD.",
+        "WEB": "1 “Arise, shine; for your light has come, and the LORD’s glory has risen on you! 2 For behold, darkness will cover the earth, and thick darkness the peoples; but the LORD will arise on you, and his glory shall be seen on you. 3 Nations will come to your light, and kings to the brightness of your rising. 4 “Lift up your eyes all around, and see: they all gather themselves together. They come to you. Your sons will come from far away, and your daughters will be carried in arms. 5 Then you shall see and be radiant, and your heart will thrill and be enlarged; because the abundance of the sea will be turned to you. The wealth of the nations will come to you. 6 A multitude of camels will cover you, the dromedaries of Midian and Ephah. All from Sheba will come. They will bring gold and frankincense, and will proclaim the praises of the LORD.",
+        "KJV": "1 Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee. 2 For, behold, the darkness shall cover the earth, and gross darkness the people: but the LORD shall arise upon thee, and his glory shall be seen upon thee. 3 And the Gentiles shall come to thy light, and kings to the brightness of thy rising. 4 Lift up thine eyes round about, and see: all they gather themselves together, they come to thee: thy sons shall come from far, and thy daughters shall be nursed at thy side. 5 Then thou shalt see, and flow together, and thine heart shall fear, and be enlarged; because the abundance of the sea shall be converted unto thee, the forces of the Gentiles shall come unto thee. 6 The multitude of camels shall cover thee, the dromedaries of Midian and Ephah; all they from Sheba shall come: they shall bring gold and incense; and they shall shew forth the praises of the LORD.",
+        "ASV": "1 Arise, shine; for thy light is come, and the glory of Jehovah is risen upon thee. 2 For, behold, darkness shall cover the earth, and gross darkness the peoples; but Jehovah will arise upon thee, and his glory shall be seen upon thee. 3 And nations shall come to thy light, and kings to the brightness of thy rising. 4 Lift up thine eyes round about, and see: they all gather themselves together, they come to thee; thy sons shall come from far, and thy daughters shall be carried in the arms. 5 Then thou shalt see and be radiant, and thy heart shall thrill and be enlarged; because the abundance of the sea shall be turned unto thee, the wealth of the nations shall come unto thee. 6 The multitude of camels shall cover thee, the dromedaries of Midian and Ephah; all they from Sheba shall come; they shall bring gold and frankincense, and shall proclaim the praises of Jehovah.",
+        "YLT": "1 Arise, be bright, for come hath thy light, And the honour of Jehovah hath risen on thee. 2 For, lo, the darkness doth cover the earth, And thick darkness the peoples, And on thee rise doth Jehovah, And His honour on thee is seen. 3 And come have nations to thy light, And kings to the brightness of thy rising. 4 Lift up round about thine eyes and see, All of them have been gathered, they have come to thee, Thy sons from afar do come, And thy daughters on the side are supported. 5 Then thou seest, and hast become bright, And thine heart hath been afraid and enlarged, For turn unto thee doth the multitude of the sea, The forces of nations do come to thee. 6 A company of camels covereth thee, Dromedaries of Midian and Ephah, All of them from Sheba do come, Gold and frankincense they bear, And of the praises of Jehovah they proclaim the tidings."
+      }
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-reflect-3",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Isaiah 60:1-6",
+      "prompt": "Where are you trying to make your own light, when God is offering to rise on you instead?",
+      "group": "Isaiah 60:1-6",
+      "theme": "The Magi: a King for the nations"
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-context-4",
+      "ai": true,
+      "type": "context",
+      "ref": "Isaiah 60:1-6",
+      "title": "Why the Magi are often called kings",
+      "body": "Matthew never says the Magi were kings, and he never says there were three. Later Christians read Matthew 2 alongside Isaiah 60 and Psalm 72, where kings bring gifts. That is how the Magi came to be pictured as kings. Gold and frankincense appear in both Isaiah and Matthew, and Matthew adds myrrh. Many churches still read Isaiah 60:1-6 with Matthew 2 at Epiphany, on January 6.",
+      "group": "Isaiah 60:1-6",
+      "theme": "The Magi: a King for the nations"
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-devotional-15",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Isaiah 60:1-6",
+      "title": "Camels, gold, and a light for outsiders",
+      "body": "Isaiah's words speak to people who knew darkness: ruin, exile and worn-out hope. God's message to them opens with a command that sounds almost impossible: \"Arise, shine.\" They are not told to find light inside themselves. They can shine \"for your light has come.\"\n\nThen the picture widens. Whole nations walk toward that light. Kings come to \"the brightness of your dawn.\" Camels cross the desert from Sheba, carrying gold and frankincense and praising the LORD.\n\nMatthew's Christmas story sounds a lot like this scene. Foreigners from the east follow a star, find the child, and open their treasures of gold, frankincense and myrrh. The King Israel waited for welcomes outsiders. If you have ever felt you came from too far away to belong, this is your story too. The light was never meant to stay with one people. It rises over you, and it invites you to come.",
+      "application": "Name one way you feel far from God, and bring it to him in prayer today, the way the Magi brought what they had.",
+      "prayer": "Lord God, your light has come into a dark world, and you have not shut anyone out. Thank you for drawing people from far away to your Son. Lift my eyes to see your glory. Take what I bring, little as it is, and make my heart glad in Jesus, the King of all nations. Amen.",
+      "theme": "The Magi: a King for the nations",
+      "group": "Isaiah 60:1-6"
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-verse-8",
+      "ai": false,
+      "type": "verse",
+      "ref": "Matthew 7:25",
+      "text": "The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock.",
+      "translation": "BSB",
+      "kicker": "Both houses got the same weather",
+      "group": "Matthew 7:24-27",
+      "theme": "Purity of heart",
+      "texts": {
+        "BSB": "The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock.",
+        "WEB": "The rain came down, the floods came, and the winds blew and beat on that house; and it didn’t fall, for it was founded on the rock.",
+        "KJV": "And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock.",
+        "ASV": "and the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon the rock.",
+        "YLT": "and the rain did descend, and the streams came, and the winds blew, and they beat on that house, and it fell not, for it had been founded on the rock."
+      }
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-explainer-9",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Matthew 7:24-27",
+      "title": "Same storm, different foundation",
+      "body": "These are the closing lines of the Sermon on the Mount. Look at what the two builders have in common. Both hear Jesus, and both face the same rain, floods and wind. Following Jesus doesn't keep you out of storms. The difference is hidden underground: did hearing turn into doing? Earlier in this sermon Jesus blessed the pure in heart, people whose inner life and outward life are all of one piece. This picture shows what that looks like. And notice what Jesus calls the bedrock: \"these words of Mine.\" The child whose birth we just celebrated grew up and said his own words can hold a life together.",
+      "passageText": "24 Therefore everyone who hears these words of Mine and acts on them is like a wise man who built his house on the rock. 25 The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock. 26 But everyone who hears these words of Mine and does not act on them is like a foolish man who built his house on sand. 27 The rain fell, the torrents raged, and the winds blew and beat against that house, and it fell— and great was its collapse!”",
+      "translation": "BSB",
+      "group": "Matthew 7:24-27",
+      "theme": "Purity of heart",
+      "passageTexts": {
+        "BSB": "24 Therefore everyone who hears these words of Mine and acts on them is like a wise man who built his house on the rock. 25 The rain fell, the torrents raged, and the winds blew and beat against that house; yet it did not fall, because its foundation was on the rock. 26 But everyone who hears these words of Mine and does not act on them is like a foolish man who built his house on sand. 27 The rain fell, the torrents raged, and the winds blew and beat against that house, and it fell— and great was its collapse!”",
+        "WEB": "24 “Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock. 25 The rain came down, the floods came, and the winds blew and beat on that house; and it didn’t fall, for it was founded on the rock. 26 Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand. 27 The rain came down, the floods came, and the winds blew and beat on that house; and it fell—and its fall was great.”",
+        "KJV": "24 ¶ Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock: 25 And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock. 26 And every one that heareth these sayings of mine, and doeth them not, shall be likened unto a foolish man, which built his house upon the sand: 27 And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it.",
+        "ASV": "24 Every one therefore that heareth these words of mine, and doeth them, shall be likened unto a wise man, who built his house upon the rock: 25 and the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon the rock. 26 And every one that heareth these words of mine, and doeth them not, shall be likened unto a foolish man, who built his house upon the sand: 27 and the rain descended, and the floods came, and the winds blew, and smote upon that house; and it fell: and great was the fall thereof.",
+        "YLT": "24 'Therefore, every one who doth hear of me these words, and doth do them, I will liken him to a wise man who built his house upon the rock; 25 and the rain did descend, and the streams came, and the winds blew, and they beat on that house, and it fell not, for it had been founded on the rock. 26 'And every one who is hearing of me these words, and is not doing them, shall be likened to a foolish man who built his house upon the sand; 27 and the rain did descend, and the streams came, and the winds blew, and they beat on that house, and it fell, and its fall was great.'"
+      }
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-reflect-10",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Matthew 7:24-27",
+      "prompt": "Which words of Jesus have you heard many times but not yet built your life on?",
+      "group": "Matthew 7:24-27",
+      "theme": "Purity of heart"
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-verse-5",
+      "ai": false,
+      "type": "verse",
+      "ref": "Psalm 72:14",
+      "text": "He will redeem them from oppression and violence, for their blood is precious in his sight.",
+      "translation": "BSB",
+      "kicker": "Why kings would kneel to him",
+      "group": "Psalm 72:8-14",
+      "theme": "The Magi: a King for the nations",
+      "release": "2026-12-28",
+      "texts": {
+        "BSB": "He will redeem them from oppression and violence, for their blood is precious in his sight.",
+        "WEB": "He will redeem their soul from oppression and violence. Their blood will be precious in his sight.",
+        "KJV": "He shall redeem their soul from deceit and violence: and precious shall their blood be in his sight.",
+        "ASV": "He will redeem their soul from oppression and violence; And precious will their blood be in his sight:",
+        "YLT": "From fraud and from violence he redeemeth their soul, And precious is their blood in his eyes."
+      }
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-explainer-6",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Psalm 72:8-14",
+      "title": "The tiny word that explains the gifts",
+      "body": "This psalm is a prayer for Israel's king. Its heading links it to Solomon. It asks that his rule would reach the ends of the earth, and that kings from far shores and from Sheba would bring gifts. Then comes one small word: \"For.\" The nations bow because this king hears the needy who have no one else. Power on its own doesn't win their loyalty. His care for the weak does. No king of Israel lived up to this prayer. Christians have long seen it come true in Jesus, whom faraway Magi found as a child and worshiped with gifts.",
+      "passageText": "8 May he rule from sea to sea, and from the Euphrates to the ends of the earth. 9 May the nomads bow before him, and his enemies lick the dust. 10 May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts. 11 May all kings bow down to him and all nations serve him. 12 For he will deliver the needy who cry out and the afflicted who have no helper. 13 He will take pity on the poor and needy and save the lives of the oppressed. 14 He will redeem them from oppression and violence, for their blood is precious in his sight.",
+      "translation": "BSB",
+      "group": "Psalm 72:8-14",
+      "theme": "The Magi: a King for the nations",
+      "release": "2026-12-28",
+      "passageTexts": {
+        "BSB": "8 May he rule from sea to sea, and from the Euphrates to the ends of the earth. 9 May the nomads bow before him, and his enemies lick the dust. 10 May the kings of Tarshish and distant shores bring tribute; may the kings of Sheba and Seba offer gifts. 11 May all kings bow down to him and all nations serve him. 12 For he will deliver the needy who cry out and the afflicted who have no helper. 13 He will take pity on the poor and needy and save the lives of the oppressed. 14 He will redeem them from oppression and violence, for their blood is precious in his sight.",
+        "WEB": "8 He shall have dominion also from sea to sea, from the River to the ends of the earth. 9 Those who dwell in the wilderness shall bow before him. His enemies shall lick the dust. 10 The kings of Tarshish and of the islands will bring tribute. The kings of Sheba and Seba shall offer gifts. 11 Yes, all kings shall fall down before him. All nations shall serve him. 12 For he will deliver the needy when he cries; the poor, who has no helper. 13 He will have pity on the poor and needy. He will save the souls of the needy. 14 He will redeem their soul from oppression and violence. Their blood will be precious in his sight.",
+        "KJV": "8 He shall have dominion also from sea to sea, and from the river unto the ends of the earth. 9 They that dwell in the wilderness shall bow before him; and his enemies shall lick the dust. 10 The kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts. 11 Yea, all kings shall fall down before him: all nations shall serve him. 12 For he shall deliver the needy when he crieth; the poor also, and him that hath no helper. 13 He shall spare the poor and needy, and shall save the souls of the needy. 14 He shall redeem their soul from deceit and violence: and precious shall their blood be in his sight.",
+        "ASV": "8 He shall have dominion also from sea to sea, And from the River unto the ends of the earth. 9 They that dwell in the wilderness shall bow before him; And his enemies shall lick the dust. 10 The kings of Tarshish and of the isles shall render tribute: The kings of Sheba and Seba shall offer gifts. 11 Yea, all kings shall fall down before him; All nations shall serve him. 12 For he will deliver the needy when he crieth, And the poor, that hath no helper. 13 He will have pity on the poor and needy, And the souls of the needy he will save. 14 He will redeem their soul from oppression and violence; And precious will their blood be in his sight:",
+        "YLT": "8 And he ruleth from sea unto sea, And from the river unto the ends of earth. 9 Before him bow do the inhabitants of the dry places, And his enemies lick the dust. 10 Kings of Tarshish and of the isles send back a present. Kings of Sheba and Seba a reward bring near. 11 And all kings do bow themselves to him, All nations do serve him, 12 For he delivereth the needy who crieth, And the poor when he hath no helper, 13 He hath pity on the poor and needy, And the souls of the needy he saveth, 14 From fraud and from violence he redeemeth their soul, And precious is their blood in his eyes."
+      }
+    },
+    {
+      "id": "2026-12-27-the-magi-a-king-for-the-nations-wordstudy-7",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Psalm 72:8-14",
+      "englishWord": "redeem",
+      "original": "גָּאַל",
+      "transliteration": "ga'al",
+      "language": "Hebrew",
+      "strongs": "H1350",
+      "meaning": "to act as next of kin and rescue",
+      "body": "This is a family word. In Israel, the go'el was your closest relative. He bought back land you had lost, freed you if you were sold into debt, and stood up for you when someone shed your blood. So when the psalm says the king will \"redeem\" the oppressed, it pictures him stepping in as their kin. To him, their lives are not cheap. Their blood is precious.",
+      "group": "Psalm 72:8-14",
+      "theme": "The Magi: a King for the nations",
+      "release": "2026-12-28",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-27-walk-16",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 8",
+      "title": "Seeing Jesus Clearly, One Touch at a Time",
+      "summary": "Moved by compassion, Jesus feeds four thousand hungry people with seven loaves. Yet the Pharisees still demand a sign, and the disciples worry about bread, forgetting what they just saw. Then Jesus heals a blind man in two stages. At first people look like walking trees, and then he sees clearly. The disciples are like him. Peter sees that Jesus is the Christ, the promised King, but he cannot accept that this King must suffer, die and rise. Jesus then shows what following him means: you lose your life for his sake, and in losing it you truly find it.",
+      "keyVerse": {
+        "ref": "Mark 8:29",
+        "text": "“But what about you?” Jesus asked. “Who do you say I am?” Peter answered, “You are the Christ.”",
+        "texts": {
+          "BSB": "“But what about you?” Jesus asked. “Who do you say I am?” Peter answered, “You are the Christ.”",
+          "WEB": "He said to them, “But who do you say that I am?” Peter answered, “You are the Christ.”",
+          "KJV": "And he saith unto them, But whom say ye that I am? And Peter answereth and saith unto him, Thou art the Christ.",
+          "ASV": "And he asked them, But who say ye that I am? Peter answereth and saith unto him, Thou art the Christ.",
+          "YLT": "And he saith to them, 'And ye — who do ye say me to be?' and Peter answering saith to him, 'Thou art the Christ.'"
+        }
+      },
+      "takeaway": "Jesus is patient when you only half see him, and he keeps putting his hands on you until you see him as he is: the Christ who goes to the cross and rises again.",
+      "progress": "Mark 8 of 16",
+      "release": "2026-12-28"
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-verse-11",
+      "ai": false,
+      "type": "verse",
+      "ref": "Titus 2:11",
+      "text": "For the grace of God has appeared, bringing salvation to everyone.",
+      "translation": "BSB",
+      "kicker": "Grace arrived and had a name",
+      "group": "Titus 2:11-14",
+      "theme": "Purity of heart",
+      "release": "2026-12-28",
+      "texts": {
+        "BSB": "For the grace of God has appeared, bringing salvation to everyone.",
+        "WEB": "For the grace of God has appeared, bringing salvation to all men,",
+        "KJV": "For the grace of God that bringeth salvation hath appeared to all men,",
+        "ASV": "For the grace of God hath appeared, bringing salvation to all men,",
+        "YLT": "For the saving grace of God was manifested to all men,"
+      }
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-explainer-12",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Titus 2:11-14",
+      "title": "Living between two appearings",
+      "body": "Paul tells you that grace has appeared. He means Jesus, who came into the world. That same grace also teaches. It trains you, the way a parent raises a child, to turn from what pulls you away from God and to live sensible, upright lives right now. You are not left trying to improve yourself alone. You wait for a second appearing, when Christ returns in glory. Between the two, he is at work. He gave himself to set you free and make you clean, so you belong to him.",
+      "passageText": "11 For the grace of God has appeared, bringing salvation to everyone. 12 It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age, 13 as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ. 14 He gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own possession, zealous for good deeds.",
+      "translation": "BSB",
+      "group": "Titus 2:11-14",
+      "theme": "Purity of heart",
+      "release": "2026-12-28",
+      "passageTexts": {
+        "BSB": "11 For the grace of God has appeared, bringing salvation to everyone. 12 It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age, 13 as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ. 14 He gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own possession, zealous for good deeds.",
+        "WEB": "11 For the grace of God has appeared, bringing salvation to all men, 12 instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age; 13 looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ, 14 who gave himself for us, that he might redeem us from all iniquity and purify for himself a people for his own possession, zealous for good works.",
+        "KJV": "11 For the grace of God that bringeth salvation hath appeared to all men, 12 Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world; 13 Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ; 14 Who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a peculiar people, zealous of good works.",
+        "ASV": "11 For the grace of God hath appeared, bringing salvation to all men, 12 instructing us, to the intent that, denying ungodliness and worldly lusts, we should live soberly and righteously and godly in this present world; 13 looking for the blessed hope and appearing of the glory of the great God and our Saviour Jesus Christ; 14 who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a people for his own possession, zealous of good works.",
+        "YLT": "11 For the saving grace of God was manifested to all men, 12 teaching us, that denying the impiety and the worldly desires, soberly and righteously and piously we may live in the present age, 13 waiting for the blessed hope and manifestation of the glory of our great God and Saviour Jesus Christ, 14 who did give himself for us, that he might ransom us from all lawlessness, and might purify to himself a peculiar people, zealous of good works;"
+      }
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-context-13",
+      "ai": true,
+      "type": "context",
+      "ref": "Titus 2:11-14",
+      "title": "A Christmas reading with \"epiphany\" inside",
+      "body": "Many churches read this passage at Christmas, often on Christmas Eve. Its key verb, \"has appeared,\" comes from the Greek root that gives us the word \"epiphany.\" Paul uses the idea twice here: grace appeared when Jesus was born, and glory will appear when Christ returns. Verse 13 is also one of the clearest places in the New Testament where Jesus is called \"our great God and Savior.\"",
+      "group": "Titus 2:11-14",
+      "theme": "Purity of heart",
+      "release": "2026-12-28"
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-wordstudy-14",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Titus 2:11-14",
+      "englishWord": "purify",
+      "original": "καθαρίζω",
+      "transliteration": "katharizō",
+      "language": "Greek",
+      "strongs": "G2511",
+      "meaning": "to cleanse, make clean",
+      "body": "The Gospels use this word when Jesus heals people with leprosy and makes them clean. In Titus, Christ is the one who does the cleansing. A pure heart is not something you produce first so that he will accept you. He gave himself in order to make a people clean \"for Himself.\" Purity starts as his gift, and it grows into a life that is eager to do good.",
+      "group": "Titus 2:11-14",
+      "theme": "Purity of heart",
+      "release": "2026-12-28",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-voice-17",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "luther-thesis-1",
+      "quote": "When our Lord and Master Jesus Christ said, 'Repent', he willed the entire life of believers to be one of repentance.",
+      "author": "Martin Luther",
+      "work": "The Ninety-Five Theses, Thesis 1",
+      "year": "1517",
+      "note": "Titus 2:12 describes the same thing: grace teaches us to turn from ungodliness every day for the rest of our lives, not just once.",
+      "theme": "Purity of heart",
+      "release": "2026-12-28"
+    },
+    {
+      "id": "2026-12-27-purity-of-heart-voice-18",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "bcp-collect-purity",
+      "quote": "Almighty God, unto whom all hearts be open, all desires known, and from whom no secrets are hid: Cleanse the thoughts of our hearts by the inspiration of thy Holy Spirit, that we may perfectly love thee, and worthily magnify thy holy Name.",
+      "author": "The Book of Common Prayer",
+      "work": "The Collect for Purity",
+      "year": "1549",
+      "note": "This prayer asks God to do the cleansing that Titus 2:14 says Christ came to do: purify a people for himself.",
+      "theme": "Purity of heart",
+      "release": "2026-12-28"
+    }
+  ],
+  "translations": [
+    "BSB",
+    "WEB",
+    "KJV",
+    "ASV",
+    "YLT"
+  ]
+}

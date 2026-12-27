@@ -44,7 +44,14 @@
     "John 1:4-9": "2026-12-25",
     "Luke 1:76-79": "2026-12-25",
     "Zephaniah 3:14-17": "2026-12-25",
-    "Isaiah 40:9-11": "2026-12-25"
+    "Isaiah 40:9-11": "2026-12-25",
+    "Genesis 12:1-3": "2026-12-27",
+    "Numbers 24:15-19": "2026-12-27",
+    "Isaiah 49:5-7": "2026-12-27",
+    "Isaiah 60:1-6": "2026-12-27",
+    "Psalm 72:8-14": "2026-12-27",
+    "Matthew 7:24-27": "2026-12-27",
+    "Titus 2:11-14": "2026-12-27"
   },
   "voices": {
     "pascal-heart-reasons": "2026-12-16",
@@ -64,7 +71,9 @@
     "irenaeus-glory": "2026-12-23",
     "newton-amazing-grace": "2026-12-23",
     "wesley-aldersgate": "2026-12-25",
-    "julian-all-shall-be-well": "2026-12-25"
+    "julian-all-shall-be-well": "2026-12-25",
+    "luther-thesis-1": "2026-12-27",
+    "bcp-collect-purity": "2026-12-27"
   },
   "themes": {
     "Money and contentment": "2026-12-16",
@@ -76,11 +85,13 @@
     "The birth of Jesus": "2026-12-23",
     "The Incarnation: God with us": "2026-12-23",
     "Christmas: light in the darkness": "2026-12-25",
-    "The shepherds and the angels": "2026-12-25"
+    "The shepherds and the angels": "2026-12-25",
+    "The Magi: a King for the nations": "2026-12-27",
+    "Purity of heart": "2026-12-27"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 8
+    "chapter": 9
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -138,7 +149,15 @@
     "\"Dawn\" also meant a growing Branch (Luke 1:76-79)",
     "The Dawn comes to those in shadow (Luke 1:76-79)",
     "A King who arrives as a shepherd (Isaiah 40:9-11)",
-    "The verb behind the angel's announcement (Isaiah 40:9-11)"
+    "The verb behind the angel's announcement (Isaiah 40:9-11)",
+    "A borrowed light that draws the world (Isaiah 60:1-6)",
+    "Why the Magi are often called kings (Isaiah 60:1-6)",
+    "Camels, gold, and a light for outsiders (Isaiah 60:1-6)",
+    "Same storm, different foundation (Matthew 7:24-27)",
+    "The tiny word that explains the gifts (Psalm 72:8-14)",
+    "Seeing Jesus Clearly, One Touch at a Time (Mark 8)",
+    "Living between two appearings (Titus 2:11-14)",
+    "A Christmas reading with \"epiphany\" inside (Titus 2:11-14)"
   ],
-  "lastGenerated": "2026-12-25"
+  "lastGenerated": "2026-12-27"
 }

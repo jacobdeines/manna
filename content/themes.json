@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T15:42:41.413Z",
+  "updatedAt": "2026-12-27T15:18:43.307Z",
   "themes": [
+    {
+      "theme": "The Magi: a King for the nations",
+      "slug": "the-magi-a-king-for-the-nations",
+      "dates": [
+        "2026-12-27"
+      ],
+      "cardCount": 8,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-27-the-magi-a-king-for-the-nations-"
+      ]
+    },
+    {
+      "theme": "Purity of heart",
+      "slug": "purity-of-heart",
+      "dates": [
+        "2026-12-27"
+      ],
+      "cardCount": 9,
+      "deeperCount": 0,
+      "idPrefixes": [
+        "2026-12-27-purity-of-heart-"
+      ]
+    },
     {
       "theme": "Christmas: light in the darkness",
       "slug": "christmas-light-in-the-darkness",

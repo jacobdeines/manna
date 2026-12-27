@@ -1,0 +1,131 @@
+{
+  "theme": "The Magi: a King for the nations",
+  "slug": "the-magi-a-king-for-the-nations",
+  "updatedAt": "2026-12-27T15:18:43.302Z",
+  "sets": [
+    {
+      "date": "2026-12-27",
+      "cards": [
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-context-1",
+          "ai": true,
+          "type": "context",
+          "label": "Across Scripture",
+          "ref": "Genesis 12:1-3 · Numbers 24:15-19 · Isaiah 49:5-7",
+          "title": "Strangers from afar kneel to Israel's King",
+          "body": "Matthew tells of Magi, foreign scholars from the east, who followed a star to worship Israel's newborn King. Their journey did not come out of nowhere. At the very start, God promised Abram that all the families of the earth would be blessed through him. Later a foreign seer, Balaam, saw a star and a scepter rising from Jacob. Isaiah heard God call His Servant to be a light for the nations, with kings bowing before Him. When the Magi knelt in Bethlehem, these threads came together. Jesus is Israel's King. He is also the King the nations had been walking toward all along, and that includes you.",
+          "group": "deeper:2026-12-27"
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-verse-2",
+          "ai": false,
+          "type": "verse",
+          "ref": "Genesis 12:3",
+          "text": "I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
+          "translation": "BSB",
+          "group": "deeper:Genesis 12:1-3",
+          "texts": {
+            "BSB": "I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
+            "WEB": "I will bless those who bless you, and I will curse him who treats you with contempt. All the families of the earth will be blessed through you.”",
+            "KJV": "And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+            "ASV": "and I will bless them that bless thee, and him that curseth thee will I curse: and in thee shall all the families of the earth be blessed.",
+            "YLT": "And I bless those blessing thee, and him who is disesteeming thee I curse, and blessed in thee have been all families of the ground.'"
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-explainer-3",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Genesis 12:1-3",
+          "title": "The plan included everyone from day one",
+          "body": "Before there was a nation of Israel, God already had the whole world in view. He called one man, Abram, to leave everything, and promised to make him a great nation. But the goal was bigger than one family: \"all the families of the earth will be blessed through you.\" Choosing Abram did not mean God was turning away from other peoples. It was how He planned to reach them. Centuries later, foreign visitors came to worship Abraham's descendant. That was this promise starting to come true.",
+          "passageText": "1 Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. 2 I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. 3 I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
+          "translation": "BSB",
+          "group": "deeper:Genesis 12:1-3",
+          "passageTexts": {
+            "BSB": "1 Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. 2 I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. 3 I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”",
+            "WEB": "1 Now the LORD said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you. 2 I will make of you a great nation. I will bless you and make your name great. You will be a blessing. 3 I will bless those who bless you, and I will curse him who treats you with contempt. All the families of the earth will be blessed through you.”",
+            "KJV": "1 Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee: 2 And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: 3 And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+            "ASV": "1 Now Jehovah said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father’s house, unto the land that I will show thee: 2 and I will make of thee a great nation, and I will bless thee, and make thy name great; and be thou a blessing: 3 and I will bless them that bless thee, and him that curseth thee will I curse: and in thee shall all the families of the earth be blessed.",
+            "YLT": "1 And Jehovah saith unto Abram, 'Go for thyself, from thy land, and from thy kindred, and from the house of thy father, unto the land which I shew thee. 2 And I make thee become a great nation, and bless thee, and make thy name great; and be thou a blessing. 3 And I bless those blessing thee, and him who is disesteeming thee I curse, and blessed in thee have been all families of the ground.'"
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-verse-4",
+          "ai": false,
+          "type": "verse",
+          "ref": "Numbers 24:17",
+          "text": "I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth.",
+          "translation": "BSB",
+          "group": "deeper:Numbers 24:15-19",
+          "texts": {
+            "BSB": "I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth.",
+            "WEB": "I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth.",
+            "KJV": "I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth.",
+            "ASV": "I see him, but not now; I behold him, but not nigh: There shall come forth a star out of Jacob, And a sceptre shall rise out of Israel, And shall smite through the corners of Moab, And break down all the sons of tumult.",
+            "YLT": "I see it, but not now; I behold it, but not near; A star hath proceeded from Jacob, And a sceptre hath risen from Israel, And hath smitten corners of Moab, And hath destroyed all sons of Sheth."
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-explainer-5",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Numbers 24:15-19",
+          "title": "An outsider sees the star first",
+          "body": "Balaam was not an Israelite. Moab's king hired him to curse Israel, yet God kept turning his words into blessing. Here he sees someone far off: \"A star will come forth from Jacob, and a scepter will arise from Israel.\" A star and a scepter both point to a coming king. Christians have long linked this oracle with the star the Magi followed. However you read that link, God let an outsider catch an early glimpse of Israel's King.",
+          "passageText": "15 Then Balaam lifted up an oracle, saying, “This is the prophecy of Balaam son of Beor, the prophecy of a man whose eyes are open, 16 the prophecy of one who hears the words of God, who has knowledge from the Most High, who sees a vision from the Almighty, who bows down with eyes wide open: 17 I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth. 18 Edom will become a possession, as will Seir, his enemy; but Israel will perform with valor. 19 A ruler will come from Jacob and destroy the survivors of the city.”",
+          "translation": "BSB",
+          "group": "deeper:Numbers 24:15-19",
+          "passageTexts": {
+            "BSB": "15 Then Balaam lifted up an oracle, saying, “This is the prophecy of Balaam son of Beor, the prophecy of a man whose eyes are open, 16 the prophecy of one who hears the words of God, who has knowledge from the Most High, who sees a vision from the Almighty, who bows down with eyes wide open: 17 I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel. He will crush the skulls of Moab and strike down all the sons of Sheth. 18 Edom will become a possession, as will Seir, his enemy; but Israel will perform with valor. 19 A ruler will come from Jacob and destroy the survivors of the city.”",
+            "WEB": "15 He took up his parable, and said, “Balaam the son of Beor says, the man whose eyes are open says; 16 he says, who hears the words of God, knows the knowledge of the Most High, and who sees the vision of the Almighty, falling down, and having his eyes open: 17 I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth. 18 Edom shall be a possession. Seir, his enemy, also shall be a possession, while Israel does valiantly. 19 Out of Jacob shall one have dominion, and shall destroy the remnant from the city.”",
+            "KJV": "15 ¶ And he took up his parable, and said, Balaam the son of Beor hath said, and the man whose eyes are open hath said: 16 He hath said, which heard the words of God, and knew the knowledge of the most High, which saw the vision of the Almighty, falling into a trance, but having his eyes open: 17 I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth. 18 And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly. 19 Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city.",
+            "ASV": "15 And he took up his parable, and said, Balaam the son of Beor saith, And the man whose eye was closed saith; 16 He saith, who heareth the words of God, And knoweth the knowledge of the Most High, Who seeth the vision of the Almighty, Falling down, and having his eyes open: 17 I see him, but not now; I behold him, but not nigh: There shall come forth a star out of Jacob, And a sceptre shall rise out of Israel, And shall smite through the corners of Moab, And break down all the sons of tumult. 18 And Edom shall be a possession, Seir also shall be a possession, who were his enemies; While Israel doeth valiantly. 19 And out of Jacob shall one have dominion, And shall destroy the remnant from the city.",
+            "YLT": "15 And he taketh up his simile, and saith: 'An affirmation of Balaam son of Beor — And an affirmation of the man whose eyes [are] shut — 16 An affirmation of him who is hearing sayings of God — And knowing knowledge of the Most High; A vision of the Almighty he seeth, Falling — and eyes uncovered: 17 I see it, but not now; I behold it, but not near; A star hath proceeded from Jacob, And a sceptre hath risen from Israel, And hath smitten corners of Moab, And hath destroyed all sons of Sheth. 18 And Edom hath been a possession, And Seir hath been a possession, [for] its enemies, And Israel is doing valiantly; 19 And [one] doth rule out of Jacob, And hath destroyed a remnant from Ar.'"
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-verse-6",
+          "ai": false,
+          "type": "verse",
+          "ref": "Isaiah 49:6",
+          "text": "He says: “It is not enough for You to be My Servant, to raise up the tribes of Jacob, and to restore the protected ones of Israel. I will also make You a light for the nations, to bring My salvation to the ends of the earth.”",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 49:5-7",
+          "texts": {
+            "BSB": "He says: “It is not enough for You to be My Servant, to raise up the tribes of Jacob, and to restore the protected ones of Israel. I will also make You a light for the nations, to bring My salvation to the ends of the earth.”",
+            "WEB": "Indeed, he says, “It is too light a thing that you should be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel. I will also give you as a light to the nations, that you may be my salvation to the end of the earth.”",
+            "KJV": "And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.",
+            "ASV": "yea, he saith, It is too light a thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.",
+            "YLT": "And He saith, 'It hath been a light thing That thou art to Me for a servant To raise up the tribes of Jacob, And the preserved of Israel to bring back, And I have given thee for a light of nations, To be My salvation unto the end of the earth.'"
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-explainer-7",
+          "ai": true,
+          "type": "explainer",
+          "ref": "Isaiah 49:5-7",
+          "title": "Light that reaches the ends of the earth",
+          "body": "Gathering Israel back would already be a huge task. God says it is \"not enough\" for His Servant. He will also be \"a light for the nations\" and bring salvation to the ends of the earth. Then comes a surprise. This Servant is \"despised and abhorred,\" and yet kings will rise and princes will bow. Christians see this fulfilled in Jesus. Many rejected Him, but foreign wise men worshiped Him as a child. His honor came through being lowly.",
+          "passageText": "5 And now says the LORD, who formed Me from the womb to be His Servant, to bring Jacob back to Him, that Israel might be gathered to Him— for I am honored in the sight of the LORD, and My God is My strength— 6 He says: “It is not enough for You to be My Servant, to raise up the tribes of Jacob, and to restore the protected ones of Israel. I will also make You a light for the nations, to bring My salvation to the ends of the earth.” 7 Thus says the LORD, the Redeemer and Holy One of Israel, to Him who was despised and abhorred by the nation, to the Servant of rulers: “Kings will see You and rise, and princes will bow down, because of the LORD, who is faithful, the Holy One of Israel, who has chosen You.”",
+          "translation": "BSB",
+          "group": "deeper:Isaiah 49:5-7",
+          "passageTexts": {
+            "BSB": "5 And now says the LORD, who formed Me from the womb to be His Servant, to bring Jacob back to Him, that Israel might be gathered to Him— for I am honored in the sight of the LORD, and My God is My strength— 6 He says: “It is not enough for You to be My Servant, to raise up the tribes of Jacob, and to restore the protected ones of Israel. I will also make You a light for the nations, to bring My salvation to the ends of the earth.” 7 Thus says the LORD, the Redeemer and Holy One of Israel, to Him who was despised and abhorred by the nation, to the Servant of rulers: “Kings will see You and rise, and princes will bow down, because of the LORD, who is faithful, the Holy One of Israel, who has chosen You.”",
+            "WEB": "5 Now the LORD, he who formed me from the womb to be his servant, says to bring Jacob again to him, and to gather Israel to him, for I am honorable in the LORD’s eyes, and my God has become my strength. 6 Indeed, he says, “It is too light a thing that you should be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel. I will also give you as a light to the nations, that you may be my salvation to the end of the earth.” 7 The LORD, the Redeemer of Israel, and his Holy One, says to him whom man despises, to him whom the nation abhors, to a servant of rulers: “Kings shall see and rise up, princes, and they shall worship, because of the LORD who is faithful, even the Holy One of Israel, who has chosen you.”",
+            "KJV": "5 ¶ And now, saith the LORD that formed me from the womb to be his servant, to bring Jacob again to him, Though Israel be not gathered, yet shall I be glorious in the eyes of the LORD, and my God shall be my strength. 6 And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth. 7 Thus saith the LORD, the Redeemer of Israel, and his Holy One, to him whom man despiseth, to him whom the nation abhorreth, to a servant of rulers, Kings shall see and arise, princes also shall worship, because of the LORD that is faithful, and the Holy One of Israel, and he shall choose thee.",
+            "ASV": "5 And now saith Jehovah that formed me from the womb to be his servant, to bring Jacob again to him, and that Israel be gathered unto him (for I am honorable in the eyes of Jehovah, and my God is become my strength); 6 yea, he saith, It is too light a thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth. 7 Thus saith Jehovah, the Redeemer of Israel, and his Holy One, to him whom man despiseth, to him whom the nation abhorreth, to a servant of rulers: Kings shall see and arise; princes, and they shall worship; because of Jehovah that is faithful, even the Holy One of Israel, who hath chosen thee.",
+            "YLT": "5 And now, said Jehovah, who is forming me from the belly for a servant to Him, To bring back Jacob unto Him, (Though Israel is not gathered, Yet I am honoured in the eyes of Jehovah, And my God hath been my strength.) 6 And He saith, 'It hath been a light thing That thou art to Me for a servant To raise up the tribes of Jacob, And the preserved of Israel to bring back, And I have given thee for a light of nations, To be My salvation unto the end of the earth.' 7 Thus said Jehovah, Redeemer of Israel, His Holy One, To the despised in soul, To the abominated of a nation, To the servant of rulers: 'Kings see, and have risen, princes, and worship, For the sake of Jehovah, who is faithful, The Holy of Israel, and He chooseth thee.'"
+          }
+        },
+        {
+          "id": "2026-12-27-the-magi-a-king-for-the-nations-deeper-reflect-8",
+          "ai": true,
+          "type": "reflect",
+          "prompt": "Who in your life feels like an outsider to faith? How might God already be drawing them toward Jesus?",
+          "group": "deeper:2026-12-27"
+        }
+      ]
+    }
+  ]
+}
