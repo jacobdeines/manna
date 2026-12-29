@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-27T15:18:43.307Z",
+  "updatedAt": "2026-12-29T16:31:09.950Z",
   "themes": [
+    {
+      "theme": "The Incarnation: God with us",
+      "slug": "the-incarnation-god-with-us",
+      "dates": [
+        "2026-12-29",
+        "2026-12-23"
+      ],
+      "cardCount": 16,
+      "deeperCount": 0,
+      "idPrefixes": [
+        "2026-12-23-the-incarnation-god-with-us-",
+        "2026-12-29-the-incarnation-god-with-us-"
+      ]
+    },
+    {
+      "theme": "Patience",
+      "slug": "patience",
+      "dates": [
+        "2026-12-29"
+      ],
+      "cardCount": 9,
+      "deeperCount": 0,
+      "idPrefixes": [
+        "2026-12-29-patience-"
+      ]
+    },
     {
       "theme": "The Magi: a King for the nations",
       "slug": "the-magi-a-king-for-the-nations",
@@ -59,18 +85,6 @@
       "deeperCount": 8,
       "idPrefixes": [
         "2026-12-23-the-birth-of-jesus-"
-      ]
-    },
-    {
-      "theme": "The Incarnation: God with us",
-      "slug": "the-incarnation-god-with-us",
-      "dates": [
-        "2026-12-23"
-      ],
-      "cardCount": 8,
-      "deeperCount": 0,
-      "idPrefixes": [
-        "2026-12-23-the-incarnation-god-with-us-"
       ]
     },
     {

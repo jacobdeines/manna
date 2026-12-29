@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27T15:18:08.681Z",
+  "updatedAt": "2026-12-29T16:31:01.985Z",
   "packs": [
+    {
+      "date": "2026-12-29",
+      "theme": "The Incarnation: God with us & Patience",
+      "themes": [
+        "The Incarnation: God with us",
+        "Patience"
+      ],
+      "cardCount": 18
+    },
     {
       "date": "2026-12-27",
       "theme": "The Magi: a King for the nations & Purity of heart",
