@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "theme": "New mercies and new beginnings & God's love",
+  "themes": [
+    "New mercies and new beginnings",
+    "God's love"
+  ],
+  "generatedAt": "2026-12-31T16:23:07.747Z",
+  "model": "claude-opus-5-5",
+  "translation": "BSB",
+  "cards": [
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-verse-1",
+      "ai": false,
+      "type": "verse",
+      "ref": "Psalm 90:12",
+      "text": "So teach us to number our days, that we may present a heart of wisdom.",
+      "translation": "BSB",
+      "kicker": "A prayer for the year's last night",
+      "group": "Psalm 90:1-12",
+      "theme": "New mercies and new beginnings",
+      "texts": {
+        "BSB": "So teach us to number our days, that we may present a heart of wisdom.",
+        "WEB": "So teach us to count our days, that we may gain a heart of wisdom.",
+        "KJV": "So teach us to number our days, that we may apply our hearts unto wisdom.",
+        "ASV": "So teach us to number our days, That we may get us a heart of wisdom.",
+        "YLT": "To number our days aright let [us] know, And we bring the heart to wisdom."
+      }
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-explainer-2",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Psalm 90:1-12",
+      "title": "A short life with an eternal home",
+      "body": "This psalm sets two things side by side. God has no beginning and no end, and he was God before the mountains existed. We are like grass that springs up new in the morning and withers by evening. The psalm is honest about sin too: nothing is hidden from God's sight. It doesn't end in despair. It ends in a prayer: teach us to number our days. Counting your days is not meant to frighten you. It helps you live wisely, and the God who outlasts every year is your dwelling place, your home.",
+      "passageText": "1 Lord, You have been our dwelling place through all generations. 2 Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God. 3 You return man to dust, saying, “Return, O sons of mortals.” 4 For in Your sight a thousand years are but a day that passes, or a watch of the night. 5 You sweep them away in their sleep; they are like the new grass of the morning— 6 in the morning it springs up new, but by evening it fades and withers. 7 For we are consumed by Your anger and terrified by Your wrath. 8 You have set our iniquities before You, our secret sins in the light of Your presence. 9 For all our days decline in Your fury; we finish our years with a sigh. 10 The length of our days is seventy years — or eighty if we are strong — yet their pride is but labor and sorrow, for they quickly pass, and we fly away. 11 Who knows the power of Your anger? Your wrath matches the fear You are due. 12 So teach us to number our days, that we may present a heart of wisdom.",
+      "translation": "BSB",
+      "group": "Psalm 90:1-12",
+      "theme": "New mercies and new beginnings",
+      "passageTexts": {
+        "BSB": "1 Lord, You have been our dwelling place through all generations. 2 Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God. 3 You return man to dust, saying, “Return, O sons of mortals.” 4 For in Your sight a thousand years are but a day that passes, or a watch of the night. 5 You sweep them away in their sleep; they are like the new grass of the morning— 6 in the morning it springs up new, but by evening it fades and withers. 7 For we are consumed by Your anger and terrified by Your wrath. 8 You have set our iniquities before You, our secret sins in the light of Your presence. 9 For all our days decline in Your fury; we finish our years with a sigh. 10 The length of our days is seventy years — or eighty if we are strong — yet their pride is but labor and sorrow, for they quickly pass, and we fly away. 11 Who knows the power of Your anger? Your wrath matches the fear You are due. 12 So teach us to number our days, that we may present a heart of wisdom.",
+        "WEB": "1 Lord, you have been our dwelling place for all generations. 2 Before the mountains were born, before you had formed the earth and the world, even from everlasting to everlasting, you are God. 3 You turn man to destruction, saying, “Return, you children of men.” 4 For a thousand years in your sight are just like yesterday when it is past, like a watch in the night. 5 You sweep them away as they sleep. In the morning they sprout like new grass. 6 In the morning it sprouts and springs up. By evening, it is withered and dry. 7 For we are consumed in your anger. We are troubled in your wrath. 8 You have set our iniquities before you, our secret sins in the light of your presence. 9 For all our days have passed away in your wrath. We bring our years to an end as a sigh. 10 The days of our years are seventy, or even by reason of strength eighty years; yet their pride is but labor and sorrow, for it passes quickly, and we fly away. 11 Who knows the power of your anger, your wrath according to the fear that is due to you? 12 So teach us to count our days, that we may gain a heart of wisdom.",
+        "KJV": "1 Lord, thou hast been our dwelling place in all generations. 2 Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God. 3 Thou turnest man to destruction; and sayest, Return, ye children of men. 4 For a thousand years in thy sight are but as yesterday when it is past, and as a watch in the night. 5 Thou carriest them away as with a flood; they are as a sleep: in the morning they are like grass which groweth up. 6 In the morning it flourisheth, and groweth up; in the evening it is cut down, and withereth. 7 For we are consumed by thine anger, and by thy wrath are we troubled. 8 Thou hast set our iniquities before thee, our secret sins in the light of thy countenance. 9 For all our days are passed away in thy wrath: we spend our years as a tale that is told. 10 The days of our years are threescore years and ten; and if by reason of strength they be fourscore years, yet is their strength labour and sorrow; for it is soon cut off, and we fly away. 11 Who knoweth the power of thine anger? even according to thy fear, so is thy wrath. 12 So teach us to number our days, that we may apply our hearts unto wisdom.",
+        "ASV": "1 Lord, thou hast been our dwelling-place In all generations. 2 Before the mountains were brought forth, Or ever thou hadst formed the earth and the world, Even from everlasting to everlasting, thou art God. 3 Thou turnest man to destruction, And sayest, Return, ye children of men. 4 For a thousand years in thy sight Are but as yesterday when it is past, And as a watch in the night. 5 Thou carriest them away as with a flood; they are as a sleep: In the morning they are like grass which groweth up. 6 In the morning it flourisheth, and groweth up; In the evening it is cut down, and withereth. 7 For we are consumed in thine anger, And in thy wrath are we troubled. 8 Thou hast set our iniquities before thee, Our secret sins in the light of thy countenance. 9 For all our days are passed away in thy wrath: We bring our years to an end as a sigh. 10 The days of our years are threescore years and ten, Or even by reason of strength fourscore years; Yet is their pride but labor and sorrow; For it is soon gone, and we fly away. 11 Who knoweth the power of thine anger, And thy wrath according to the fear that is due unto thee? 12 So teach us to number our days, That we may get us a heart of wisdom.",
+        "YLT": "1 A Prayer of Moses, the man of God. Lord, a habitation Thou — Thou hast been, To us — in generation and generation, 2 Before mountains were brought forth, And Thou dost form the earth and the world, Even from age unto age Thou [art] God. 3 Thou turnest man unto a bruised thing, And sayest, Turn back, ye sons of men. 4 For a thousand years in Thine eyes [are] as yesterday, For it passeth on, yea, a watch by night. 5 Thou hast inundated them, they are asleep, In the morning as grass he changeth. 6 In the morning it flourisheth, and hath changed, At evening it is cut down, and hath withered. 7 For we were consumed in Thine anger, And in Thy fury we have been troubled. 8 Thou hast set our iniquities before Thee, Our hidden things at the light of Thy face, 9 For all our days pined away in Thy wrath, We consumed our years as a meditation. 10 Days of our years, in them [are] seventy years, And if, by reason of might, eighty years, Yet [is] their enlargement labour and vanity, For it hath been cut off hastily, and we fly away. 11 Who knoweth the power of Thine anger? And according to Thy fear — Thy wrath? 12 To number our days aright let [us] know, And we bring the heart to wisdom."
+      }
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-context-3",
+      "ai": true,
+      "type": "context",
+      "ref": "Psalm 90:1-12",
+      "title": "The only psalm credited to Moses",
+      "body": "In its heading, Psalm 90 is called a prayer of Moses, the man of God. It is the only psalm credited to him, and it opens the fourth of the Psalter's five books. Centuries later, Isaac Watts turned it into the hymn \"O God, Our Help in Ages Past\" (1719). Many churches still sing it at New Year and at funerals, times when people feel how short life is.",
+      "group": "Psalm 90:1-12",
+      "theme": "New mercies and new beginnings"
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-reflect-4",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Psalm 90:1-12",
+      "prompt": "As this year ends, what would numbering your days with wisdom, not dread, look like for you in the year ahead?",
+      "group": "Psalm 90:1-12",
+      "theme": "New mercies and new beginnings"
+    },
+    {
+      "id": "2026-12-31-walk-16",
+      "ai": true,
+      "type": "walk",
+      "ref": "Mark 10",
+      "title": "Two Requests on the Road to Jerusalem",
+      "summary": "On the road to Jerusalem, Jesus turns upside down the usual ideas about who matters. He points the Pharisees back to God's design for marriage. He welcomes the children his disciples tried to turn away. A rich man walks away sad, held back by his wealth. Yet Jesus says what is impossible for people is possible with God. James and John, and later blind Bartimaeus, hear the same question: \"What do you want Me to do for you?\" The brothers ask for power. Bartimaeus asks to see, and then he follows. Jesus came not to be served, but to serve and to give his life.",
+      "keyVerse": {
+        "ref": "Mark 10:45",
+        "text": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+        "texts": {
+          "BSB": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+          "WEB": "For the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.”",
+          "KJV": "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+          "ASV": "For the Son of man also came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+          "YLT": "for even the Son of Man came not to be ministered to, but to minister, and to give his life a ransom for many.'"
+        }
+      },
+      "takeaway": "Jesus asks you what you want, and the One who gave his life as a ransom welcomes those who come with empty hands, like a child or a blind beggar.",
+      "progress": "Mark 10 of 16"
+    },
+    {
+      "id": "2026-12-31-gods-love-verse-8",
+      "ai": false,
+      "type": "verse",
+      "ref": "Deuteronomy 8:3",
+      "text": "He humbled you, and in your hunger He gave you manna to eat, which neither you nor your fathers had known, so that you might understand that man does not live on bread alone, but on every word that comes from the mouth of the LORD.",
+      "translation": "BSB",
+      "kicker": "Fed in the hungry places",
+      "group": "Deuteronomy 8:1-5",
+      "theme": "God's love",
+      "texts": {
+        "BSB": "He humbled you, and in your hunger He gave you manna to eat, which neither you nor your fathers had known, so that you might understand that man does not live on bread alone, but on every word that comes from the mouth of the LORD.",
+        "WEB": "He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth.",
+        "KJV": "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live.",
+        "ASV": "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by everything that proceedeth out of the mouth of Jehovah doth man live.",
+        "YLT": "'And He doth humble thee, and cause thee to hunger and doth cause thee to eat the manna (which thou hast not known, even thy fathers have not known), in order to cause thee to know that not by bread alone doth man live, but by every produce of the mouth of Jehovah man doth live."
+      }
+    },
+    {
+      "id": "2026-12-31-gods-love-explainer-9",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Deuteronomy 8:1-5",
+      "title": "Look back over the whole road",
+      "body": "Moses speaks to Israel just before they enter the promised land. Before they move on, he asks them to remember. The forty hard years were not wasted. God led them \"all the way.\" Hunger came, but so did manna, a food no one had seen before. It taught them that life comes from God's word, not from bread alone. Even their sandals and cloaks held up. Moses calls this a father's discipline, which means training, not rejection. On the last day of the year, you can look back the same way and trace where God carried and fed you.",
+      "passageText": "1 You must carefully follow every commandment I am giving you today, so that you may live and multiply, and enter and possess the land that the LORD swore to give your fathers. 2 Remember that these forty years the LORD your God led you all the way in the wilderness, so that He might humble you and test you in order to know what was in your heart, whether or not you would keep His commandments. 3 He humbled you, and in your hunger He gave you manna to eat, which neither you nor your fathers had known, so that you might understand that man does not live on bread alone, but on every word that comes from the mouth of the LORD. 4 Your clothing did not wear out and your feet did not swell during these forty years. 5 So know in your heart that just as a man disciplines his son, so the LORD your God disciplines you.",
+      "translation": "BSB",
+      "group": "Deuteronomy 8:1-5",
+      "theme": "God's love",
+      "passageTexts": {
+        "BSB": "1 You must carefully follow every commandment I am giving you today, so that you may live and multiply, and enter and possess the land that the LORD swore to give your fathers. 2 Remember that these forty years the LORD your God led you all the way in the wilderness, so that He might humble you and test you in order to know what was in your heart, whether or not you would keep His commandments. 3 He humbled you, and in your hunger He gave you manna to eat, which neither you nor your fathers had known, so that you might understand that man does not live on bread alone, but on every word that comes from the mouth of the LORD. 4 Your clothing did not wear out and your feet did not swell during these forty years. 5 So know in your heart that just as a man disciplines his son, so the LORD your God disciplines you.",
+        "WEB": "1 You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers. 2 You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that he might humble you, to test you, to know what was in your heart, whether you would keep his commandments or not. 3 He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth. 4 Your clothing didn’t grow old on you, neither did your foot swell, these forty years. 5 You shall consider in your heart that as a man disciplines his son, so the LORD your God disciplines you.",
+        "KJV": "1 All the commandments which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which the LORD sware unto your fathers. 2 And thou shalt remember all the way which the LORD thy God led thee these forty years in the wilderness, to humble thee, and to prove thee, to know what was in thine heart, whether thou wouldest keep his commandments, or no. 3 And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live. 4 Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years. 5 Thou shalt also consider in thine heart, that, as a man chasteneth his son, so the LORD thy God chasteneth thee.",
+        "ASV": "1 All the commandment which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which Jehovah sware unto your fathers. 2 And thou shalt remember all the way which Jehovah thy God hath led thee these forty years in the wilderness, that he might humble thee, to prove thee, to know what was in thy heart, whether thou wouldest keep his commandments, or not. 3 And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by everything that proceedeth out of the mouth of Jehovah doth man live. 4 Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years. 5 And thou shalt consider in thy heart, that, as a man chasteneth his son, so Jehovah thy God chasteneth thee.",
+        "YLT": "1 'All the command which I am commanding thee to-day ye observe to do, so that ye live, and have multiplied, and gone in, and possessed the land which Jehovah hath sworn to your fathers; 2 and thou hast remembered all the way which Jehovah thy God hath caused thee to go these forty years in the wilderness, in order to humble thee to try thee, to know that which [is] in thy heart, whether thou dost keep His commands or not. 3 'And He doth humble thee, and cause thee to hunger and doth cause thee to eat the manna (which thou hast not known, even thy fathers have not known), in order to cause thee to know that not by bread alone doth man live, but by every produce of the mouth of Jehovah man doth live. 4 'Thy raiment hath not worn out from off thee, and thy foot hath not swelled these forty years, 5 and thou hast known, with thy heart, that as a man chastiseth his son Jehovah thy God is chastising thee,"
+      }
+    },
+    {
+      "id": "2026-12-31-gods-love-context-10",
+      "ai": true,
+      "type": "context",
+      "ref": "Deuteronomy 8:1-5",
+      "title": "Jesus answered temptation with this verse",
+      "body": "When Jesus fasted forty days in the wilderness, the devil told him to turn stones into bread. Jesus answered with Deuteronomy 8:3: man does not live on bread alone (Matthew 4:4; Luke 4:4). The echo is deliberate. Israel spent forty years in the wilderness and often grumbled. Jesus, the true Son, spent forty days there and trusted his Father completely. He walked faithfully where his people had stumbled.",
+      "group": "Deuteronomy 8:1-5",
+      "theme": "God's love"
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-voice-17",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "pascal-heart-reasons",
+      "quote": "The heart has its reasons, which reason does not know.",
+      "author": "Blaise Pascal",
+      "work": "Pensées, 277",
+      "year": "1670",
+      "note": "The poet's hope in Lamentations 3 doesn't come from anything around him in the ruins. It comes from what his heart chooses to remember about God.",
+      "theme": "New mercies and new beginnings"
+    },
+    {
+      "id": "2026-12-31-gods-love-voice-18",
+      "ai": false,
+      "type": "voice",
+      "voiceId": "watts-survey",
+      "quote": "Were the whole realm of nature mine, that were a present far too small; love so amazing, so divine, demands my soul, my life, my all.",
+      "author": "Isaac Watts",
+      "work": "When I Survey the Wondrous Cross",
+      "year": "1707",
+      "note": "Watts responds to the cross the way Jeremiah 31:3 calls for: an everlasting love that draws us is met by giving our whole selves back.",
+      "theme": "God's love"
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-verse-5",
+      "ai": false,
+      "type": "verse",
+      "ref": "Lamentations 3:23",
+      "text": "They are new every morning; great is Your faithfulness!",
+      "translation": "BSB",
+      "kicker": "Written in the ruins, not after",
+      "group": "Lamentations 3:19-26",
+      "theme": "New mercies and new beginnings",
+      "release": "2027-01-01",
+      "texts": {
+        "BSB": "They are new every morning; great is Your faithfulness!",
+        "WEB": "They are new every morning. Great is your faithfulness.",
+        "KJV": "They are new every morning: great is thy faithfulness.",
+        "ASV": "They are new every morning; great is thy faithfulness.",
+        "YLT": "New every morning, abundant [is] thy faithfulness."
+      }
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-explainer-6",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Lamentations 3:19-26",
+      "title": "Hope that starts with remembering",
+      "body": "Lamentations grieves Jerusalem's fall to Babylon in 586 BC. The city is burned and the temple is gone. Here the poet doesn't hide the bitterness. He calls it wormwood and gall, two bitter plants. Then comes a turn: \"Yet I call this to mind.\" Nothing around him has changed. What changes is what he chooses to remember: the LORD's steady love and His mercies, new every morning. These verses sit near the center of the book, with sorrow on every side. On the last night of the year, you can bring your losses honestly to God and still wait quietly for Him.",
+      "passageText": "19 Remember my affliction and wandering, the wormwood and the gall. 20 Surely my soul remembers and is humbled within me. 21 Yet I call this to mind, and therefore I have hope: 22 Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. 23 They are new every morning; great is Your faithfulness! 24 “The LORD is my portion,” says my soul, “therefore I will hope in Him.” 25 The LORD is good to those who wait for Him, to the soul who seeks Him. 26 It is good to wait quietly for the salvation of the LORD.",
+      "translation": "BSB",
+      "group": "Lamentations 3:19-26",
+      "theme": "New mercies and new beginnings",
+      "release": "2027-01-01",
+      "passageTexts": {
+        "BSB": "19 Remember my affliction and wandering, the wormwood and the gall. 20 Surely my soul remembers and is humbled within me. 21 Yet I call this to mind, and therefore I have hope: 22 Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. 23 They are new every morning; great is Your faithfulness! 24 “The LORD is my portion,” says my soul, “therefore I will hope in Him.” 25 The LORD is good to those who wait for Him, to the soul who seeks Him. 26 It is good to wait quietly for the salvation of the LORD.",
+        "WEB": "19 Remember my affliction and my misery, the wormwood and the bitterness. 20 My soul still remembers them, and is bowed down within me. 21 This I recall to my mind; therefore I have hope. 22 It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. 23 They are new every morning. Great is your faithfulness. 24 “The LORD is my portion,” says my soul. “Therefore I will hope in him.” 25 The LORD is good to those who wait for him, to the soul who seeks him. 26 It is good that a man should hope and quietly wait for the salvation of the LORD.",
+        "KJV": "19 Remembering mine affliction and my misery, the wormwood and the gall. 20 My soul hath them still in remembrance, and is humbled in me. 21 This I recall to my mind, therefore have I hope. 22 ¶ It is of the LORD’s mercies that we are not consumed, because his compassions fail not. 23 They are new every morning: great is thy faithfulness. 24 The LORD is my portion, saith my soul; therefore will I hope in him. 25 The LORD is good unto them that wait for him, to the soul that seeketh him. 26 It is good that a man should both hope and quietly wait for the salvation of the LORD.",
+        "ASV": "19 Remember mine affliction and my misery, the wormwood and the gall. 20 My soul hath them still in remembrance, and is bowed down within me. 21 This I recall to my mind; therefore have I hope. 22 It is of Jehovah’s lovingkindnesses that we are not consumed, because his compassions fail not. 23 They are new every morning; great is thy faithfulness. 24 Jehovah is my portion, saith my soul; therefore will I hope in him. 25 Jehovah is good unto them that wait for him, to the soul that seeketh him. 26 It is good that a man should hope and quietly wait for the salvation of Jehovah.",
+        "YLT": "19 Remember my affliction and my mourning, Wormwood and gall! 20 Remember well, and bow down doth my soul in me. 21 This I turn to my heart — therefore I hope. 22 The kindnesses of Jehovah! For we have not been consumed, For not ended have His mercies. 23 New every morning, abundant [is] thy faithfulness. 24 My portion [is] Jehovah, hath my soul said, Therefore I hope for Him. 25 Good [is] Jehovah to those waiting for Him, To the soul [that] seeketh Him. 26 Good! when one doth stay and stand still For the salvation of Jehovah."
+      }
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-wordstudy-7",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Lamentations 3:19-26",
+      "englishWord": "portion",
+      "original": "חֵלֶק",
+      "transliteration": "cheleq",
+      "language": "Hebrew",
+      "strongs": "H2506",
+      "meaning": "share, allotted part, inheritance",
+      "body": "In Israel, cheleq often meant a family's share of the land. The priests got no land. Instead God told them, \"I am your portion\" (Numbers 18:20). Here the poet has lost land, city and temple. Even so, he says the LORD Himself is his share. The things he could lose were taken. The one thing that lasts was never taken from him, and that is where his hope rests.",
+      "group": "Lamentations 3:19-26",
+      "theme": "New mercies and new beginnings",
+      "release": "2027-01-01",
+      "translation": "BSB"
+    },
+    {
+      "id": "2026-12-31-new-mercies-and-new-beginnings-devotional-15",
+      "ai": true,
+      "type": "devotional",
+      "ref": "Lamentations 3:19-26",
+      "title": "Mercy that arrives before the new year",
+      "body": "Lamentations was written in the ruins of Jerusalem, after the city fell. The poet does not pretend things are fine. He names the bitterness: wormwood and gall, two of the bitterest things he knew. His soul remembers, and it sinks.\n\nThen the poem turns: \"Yet I call this to mind.\" He does not wait until he feels better. He chooses what to remember. And what he remembers is God: His loving devotion, His mercies that never fail, His faithfulness that is great.\n\nTonight one year ends and another begins. You may carry some of this year's losses into the next, and that is honest. But the poet's hope does not rest on a fresh calendar. It rests on a God whose mercies come new every morning, including the first morning of 2027. You do not have to earn tomorrow's mercy. It is already on its way, as sure as the sunrise.",
+      "application": "Before bed tonight, write down one hard thing from this year and, beside it, one way God was faithful in it. Tomorrow morning, read verse 23 out loud before you check your phone.",
+      "prayer": "Faithful God, You know what this year held for me, the bitter and the sweet. I call to mind tonight that Your loving devotion has kept me. Thank You that Your mercies do not run out with the year. Be my portion in the year ahead. Teach me to wait quietly for You, and to trust that You are good. Amen.",
+      "theme": "New mercies and new beginnings",
+      "group": "Lamentations 3:19-26",
+      "release": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-gods-love-verse-11",
+      "ai": false,
+      "type": "verse",
+      "ref": "Jeremiah 31:3",
+      "text": "The LORD appeared to us in the past, saying: “I have loved you with an everlasting love; therefore I have drawn you with loving devotion.",
+      "translation": "BSB",
+      "kicker": "A love older than your worst year",
+      "group": "Jeremiah 31:2-6",
+      "theme": "God's love",
+      "release": "2027-01-01",
+      "texts": {
+        "BSB": "The LORD appeared to us in the past, saying: “I have loved you with an everlasting love; therefore I have drawn you with loving devotion.",
+        "WEB": "The LORD appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness.",
+        "KJV": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+        "ASV": "Jehovah appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+        "YLT": "From afar Jehovah hath appeared to me, With love age-during I have loved thee, Therefore I have drawn thee [with] kindness."
+      }
+    },
+    {
+      "id": "2026-12-31-gods-love-explainer-12",
+      "ai": true,
+      "type": "explainer",
+      "ref": "Jeremiah 31:2-6",
+      "title": "Three times God says \"again\"",
+      "body": "Jeremiah spoke while his nation fell apart. Jerusalem faced Babylon, and the northern tribes, called Samaria and Ephraim here, had been scattered by Assyria over a century before. Into that loss God recalls the wilderness after Egypt, where survivors found grace. Then he says \"again\" three times: again built, again dancing, again planting vineyards and eating the fruit. The north, long cut off, will one day call, \"Let us go up to Zion.\" The reason for all of it is not Israel's record. It is God's love, which has no expiry date.",
+      "passageText": "2 This is what the LORD says: “The people who survived the sword found favor in the wilderness when Israel went to find rest.” 3 The LORD appeared to us in the past, saying: “I have loved you with an everlasting love; therefore I have drawn you with loving devotion. 4 Again I will build you, and you will be rebuilt, O Virgin Israel. Again you will take up your tambourines and go out in joyful dancing. 5 Again you will plant vineyards on the hills of Samaria; the farmers will plant and enjoy the fruit. 6 For there will be a day when watchmen will call out on the hills of Ephraim, ‘Arise, let us go up to Zion, to the LORD our God!’”",
+      "translation": "BSB",
+      "group": "Jeremiah 31:2-6",
+      "theme": "God's love",
+      "release": "2027-01-01",
+      "passageTexts": {
+        "BSB": "2 This is what the LORD says: “The people who survived the sword found favor in the wilderness when Israel went to find rest.” 3 The LORD appeared to us in the past, saying: “I have loved you with an everlasting love; therefore I have drawn you with loving devotion. 4 Again I will build you, and you will be rebuilt, O Virgin Israel. Again you will take up your tambourines and go out in joyful dancing. 5 Again you will plant vineyards on the hills of Samaria; the farmers will plant and enjoy the fruit. 6 For there will be a day when watchmen will call out on the hills of Ephraim, ‘Arise, let us go up to Zion, to the LORD our God!’”",
+        "WEB": "2 The LORD says, “The people who survive the sword found favor in the wilderness; even Israel, when I went to cause him to rest.” 3 The LORD appeared of old to me, saying, “Yes, I have loved you with an everlasting love. Therefore I have drawn you with loving kindness. 4 I will build you again, and you will be built, O virgin of Israel. You will again be adorned with your tambourines, and will go out in the dances of those who make merry. 5 Again you will plant vineyards on the mountains of Samaria. The planters will plant, and will enjoy its fruit. 6 For there will be a day that the watchmen on the hills of Ephraim cry, ‘Arise! Let’s go up to Zion to the LORD our God.’”",
+        "KJV": "2 Thus saith the LORD, The people which were left of the sword found grace in the wilderness; even Israel, when I went to cause him to rest. 3 The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee. 4 Again I will build thee, and thou shalt be built, O virgin of Israel: thou shalt again be adorned with thy tabrets, and shalt go forth in the dances of them that make merry. 5 Thou shalt yet plant vines upon the mountains of Samaria: the planters shall plant, and shall eat them as common things. 6 For there shall be a day, that the watchmen upon the mount Ephraim shall cry, Arise ye, and let us go up to Zion unto the LORD our God.",
+        "ASV": "2 Thus saith Jehovah, The people that were left of the sword found favor in the wilderness; even Israel, when I went to cause him to rest. 3 Jehovah appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee. 4 Again will I build thee, and thou shalt be built, O virgin of Israel: again shalt thou be adorned with thy tabrets, and shalt go forth in the dances of them that make merry. 5 Again shalt thou plant vineyards upon the mountains of Samaria; the planters shall plant, and shall enjoy the fruit thereof. 6 For there shall be a day, that the watchmen upon the hills of Ephraim shall cry, Arise ye, and let us go up to Zion unto Jehovah our God.",
+        "YLT": "2 Thus said Jehovah: Found grace in the wilderness Hath a people remaining from the sword Going to cause it to rest — Israel. 3 From afar Jehovah hath appeared to me, With love age-during I have loved thee, Therefore I have drawn thee [with] kindness. 4 Again do I build thee, And thou hast been built, O virgin of Israel, Again thou puttest on thy tabrets, And hast gone out in the chorus of the playful. 5 Again thou dost plant vineyards In mountains of Samaria, Planters have planted, and made common. 6 For there is a day, Cried have watchmen on mount Ephraim, 'Rise, and we go up to Zion, unto Jehovah our God;"
+      }
+    },
+    {
+      "id": "2026-12-31-gods-love-reflect-13",
+      "ai": true,
+      "type": "reflect",
+      "ref": "Jeremiah 31:2-6",
+      "prompt": "As this year closes, where do you most need to hear God say \"again\" over your life?",
+      "group": "Jeremiah 31:2-6",
+      "theme": "God's love",
+      "release": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-gods-love-wordstudy-14",
+      "ai": true,
+      "type": "wordstudy",
+      "ref": "Jeremiah 31:2-6",
+      "englishWord": "drawn",
+      "original": "מָשַׁךְ",
+      "transliteration": "mashak",
+      "language": "Hebrew",
+      "strongs": "H4900",
+      "meaning": "to draw, pull; to prolong",
+      "body": "Mashak means to pull something toward you, like drawing a bow or lifting someone out of a pit. It can also mean to stretch something out over time. That's why some versions read \"I have continued my faithfulness to you.\" Both senses fit here. God's love pulls his people back to him, and it keeps going, year after year. Hosea uses the same verb when God leads Israel \"with cords of kindness.\"",
+      "group": "Jeremiah 31:2-6",
+      "theme": "God's love",
+      "release": "2027-01-01",
+      "translation": "BSB"
+    }
+  ],
+  "translations": [
+    "BSB",
+    "WEB",
+    "KJV",
+    "ASV",
+    "YLT"
+  ]
+}

@@ -55,12 +55,19 @@
     "John 1:1-14": "2026-12-29",
     "1 John 1:1-4": "2026-12-29",
     "Romans 5:1-11": "2026-12-29",
-    "Luke 2:36-38": "2026-12-29"
+    "Luke 2:36-38": "2026-12-29",
+    "Genesis 9:8-17": "2026-12-31",
+    "Isaiah 43:16-21": "2026-12-31",
+    "John 21:15-19": "2026-12-31",
+    "Psalm 90:1-12": "2026-12-31",
+    "Lamentations 3:19-26": "2026-12-31",
+    "Deuteronomy 8:1-5": "2026-12-31",
+    "Jeremiah 31:2-6": "2026-12-31"
   },
   "voices": {
-    "pascal-heart-reasons": "2026-12-16",
+    "pascal-heart-reasons": "2026-12-31",
     "anselm-believe": "2026-12-29",
-    "watts-survey": "2026-12-16",
+    "watts-survey": "2026-12-31",
     "lawrence-kitchen": "2026-12-17",
     "luther-fortress": "2026-12-17",
     "augustine-restless": "2026-12-17",
@@ -93,11 +100,13 @@
     "The shepherds and the angels": "2026-12-25",
     "The Magi: a King for the nations": "2026-12-27",
     "Purity of heart": "2026-12-27",
-    "Patience": "2026-12-29"
+    "Patience": "2026-12-29",
+    "New mercies and new beginnings": "2026-12-31",
+    "God's love": "2026-12-31"
   },
   "walk": {
     "book": "Mark",
-    "chapter": 10
+    "chapter": 11
   },
   "recentTitles": [
     "Two plants, two sources of water (Jeremiah 17:5-8)",
@@ -171,7 +180,15 @@
     "Eyewitnesses to eternal life (1 John 1:1-4)",
     "The long wait meets the Child (Luke 2:36-38)",
     "A daughter of a scattered tribe (Luke 2:36-38)",
-    "Decades of waiting, one moment of seeing (Luke 2:36-38)"
+    "Decades of waiting, one moment of seeing (Luke 2:36-38)",
+    "A short life with an eternal home (Psalm 90:1-12)",
+    "The only psalm credited to Moses (Psalm 90:1-12)",
+    "Two Requests on the Road to Jerusalem (Mark 10)",
+    "Look back over the whole road (Deuteronomy 8:1-5)",
+    "Jesus answered temptation with this verse (Deuteronomy 8:1-5)",
+    "Hope that starts with remembering (Lamentations 3:19-26)",
+    "Mercy that arrives before the new year (Lamentations 3:19-26)",
+    "Three times God says \"again\" (Jeremiah 31:2-6)"
   ],
-  "lastGenerated": "2026-12-29"
+  "lastGenerated": "2026-12-31"
 }

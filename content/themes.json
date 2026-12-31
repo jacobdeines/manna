@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T16:31:09.950Z",
+  "updatedAt": "2026-12-31T16:23:45.345Z",
   "themes": [
+    {
+      "theme": "New mercies and new beginnings",
+      "slug": "new-mercies-and-new-beginnings",
+      "dates": [
+        "2026-12-31"
+      ],
+      "cardCount": 9,
+      "deeperCount": 8,
+      "idPrefixes": [
+        "2026-12-31-new-mercies-and-new-beginnings-"
+      ]
+    },
+    {
+      "theme": "God's love",
+      "slug": "gods-love",
+      "dates": [
+        "2026-12-31"
+      ],
+      "cardCount": 8,
+      "deeperCount": 0,
+      "idPrefixes": [
+        "2026-12-31-gods-love-"
+      ]
+    },
     {
       "theme": "The Incarnation: God with us",
       "slug": "the-incarnation-god-with-us",
